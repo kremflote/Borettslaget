@@ -177,7 +177,7 @@ Pick the best-fitting row; if several fit, pick the higher. The time column is a
 
 ## 9. Roles and teamwork
 
-**Product Owner:** customer's voice; owns and prioritises the backlog; release content, ROI; accepts/rejects results; defines and verifies acceptance criteria; involved throughout; answers questions during estimation but doesn't set points. In this course the PO is the company contact or a delegated Kristiania assistant. [L1 p. 21; L3 slides 5–14]
+**Product Owner:** customer's voice; owns and prioritises the backlog; release content, ROI; accepts/rejects results; defines and verifies acceptance criteria; involved throughout; answers questions during estimation but doesn't set points. In this course the PO is the company contact or a delegated Kristiania assistant. [L1 p. 21; L3 slides 5–14] In practice the course has not provided a PO for any case, so groups choose their own (user, 2026-11-30; see section 10).
 
 **Scrum Master:** coach, servant leader, process authority, shield, impediment remover, change agent. Facilitates events, mediates, doesn't tell people what to do. Not necessarily full-time; may combine with developer/tester roles, **not** with PO. [L1 p. 22; L3 slides 3, 16–19]
 
@@ -203,6 +203,7 @@ Pick the best-fitting row; if several fit, pick the higher. The time column is a
 | Final submission | L1 p. 6 puts "Submission" in Sprint 3 (14–18 Dec); EXAM p. 2 says "according to Wiseflow" and names no date | Treat the date as unknown; check Wiseflow |
 | Sprint 3 documentation | EXAM gives Dokumentasjon 1–3 (Design Sprint, Sprint 1, Sprint 2); none for Sprint 3 | Interp: Sprint 3 is covered by the final process report. Keep the same records anyway |
 | Exam file name | File name says "h2025"; the text says H2026; the English heading says "PGR307" | Use the text (H2026, PRO203); likely leftovers in the name/heading [interp] |
+| PO provision | L1 p. 21 says the PO is the company contact or a delegated Kristiania assistant; per the user (30 Nov) the course has provided no PO for any case | Follow the user: the group picks its own PO (the SM can't be PO, L1 p. 22) |
 | Final reports | L1 p. 10 lists "written document"; EXAM p. 2 names two reports (result and process) plus a video | Follow EXAM |
 
 ## Change log

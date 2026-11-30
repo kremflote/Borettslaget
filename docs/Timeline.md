@@ -31,7 +31,7 @@ Outcome: concept "Best of both worlds" with sprint questions Q3, Q1, Q5 (`docs/d
 
 ### P3: Sprint 1, 30 Nov–4 Dec [IN PROGRESS]
 
-Goal: first increment that meets the DoD, and **Dokumentasjon 2** submitted by **Fri 4 Dec 15:00** [req, EXAM p. 1]. Sprint goal set at planning on 30 Nov (agenda: `docs/meetings/04-2026-11-30-sprint1-planning.md`). EIER AS can no longer act as PO; the group decides who stands in.
+Goal: first increment that meets the DoD, and **Dokumentasjon 2** submitted by **Fri 4 Dec 15:00** [req, EXAM p. 1]. Sprint goal set at planning on 30 Nov (agenda: `docs/meetings/04-2026-11-30-sprint1-planning.md`). The course provides no PO for any case; the group picks its own.
 
 Steps:
 1. Mon 30 Nov, planning: PO stand-in, tester feedback, DoD, sprint week, risk register, product backlog and sprint backlog in Scrumwise, sprint goal (L2 pp. 26–30). Minutes needed for Dok 2.
