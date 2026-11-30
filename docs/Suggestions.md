@@ -25,7 +25,8 @@ Status values: OPEN | APPLIED | REJECTED | DEFERRED
 - Target: `docs/course/CourseReference.md` section 5
 - Change: record the course's risk-assessment method if one is given; otherwise pick one and disclose it as outside knowledge.
 - Why: risk assessment is assessed (L1 p. 10) but no method is taught yet.
-- Decision:
+- Update 2026-11-30: the user proposed Alblas, "Managing risk" (scrum.org blog, 2018) as the outside method. Draft method and register in `docs/project/Risks.md`. Not added to `CourseReference.md`, since it is not course material.
+- Decision: open until the group agrees the method.
 
 ### S-003 [OPEN] GAP
 

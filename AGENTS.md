@@ -23,6 +23,7 @@ This setup is LLM-agnostic: any assistant pointed at this repo should follow thi
 | `docs/project/Epics.md` | Draft: epics for the rebuilt prototype, from v1 and test feedback |
 | `docs/project/Proposal.md` | Draft concept, MoSCoW and project plan from idea 1 + research (not agreed) |
 | `docs/project/SprintRoutine.md` | Draft: our sprint week and event timeboxes |
+| `docs/project/Risks.md` | Draft: risk method (scrum.org article) and risk register |
 | `docs/project/Architecture.md` | Draft: prototype and target architecture, domain model |
 | `docs/design-sprint/` | Design Sprint output: goals, sprint questions, HMWs, storyboard, prototype scope, wireframes, models. Start at its `README.md` |
 | `docs/research/` | User research: interview guide, anonymised findings, prototype v1 test feedback. `raw/` is git-ignored (personal data) |

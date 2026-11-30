@@ -15,7 +15,7 @@ Job: where the group stands **right now** and what to do next. Rewritten, not ap
 - Product goal (24 Nov): remove the need for megler contact; buyers should be sure enough to buy digitally. Savings = saved megler fees.
 - Remaining conflict: pre-qualification asks for income data that round-1 interviewees would not share (C3 in `docs/design-sprint/README.md`); test it with target users.
 - Earlier drafts still stand as background: `docs/research/Findings.md`, `docs/research/Malgrupper.md`, `docs/project/Proposal.md`.
-- **No PO is provided** by the course for any case (user, 30 Nov); the group picks its own. Not agreed yet: PO stand-in, DoD, risk register, team agreement. Scrumwise access is set up; the backlog is empty.
+- **No PO is provided** by the course for any case (user, 30 Nov); the group picks its own. Not agreed yet: PO stand-in, DoD, risk register (draft: `docs/project/Risks.md`), team agreement. Scrumwise access is set up; the backlog is empty.
 
 ## Next steps
 
