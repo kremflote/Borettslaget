@@ -1,6 +1,6 @@
 # PRO203 Smidig prosjekt: Course Reference
 
-Last updated: 2026-10-13. Version: 2.0.
+Last updated: 2026-11-30. Version: 2.1.
 Job: source of truth for **course facts** (requirements, schedule, assessment, Scrum as taught). Facts about our own group and case live in `docs/project/`.
 
 This is a source-grounded synthesis, not an official assignment brief. Written in English, keeping useful Norwegian terms. References are physical, one-based page/slide positions in the files (not printed slide numbers). Labels: **[req]** a stated course requirement; **[lecture]** lecture teaching or example; **[interp]** our interpretation; **[suggestion]** practical advice, not required.
@@ -15,6 +15,7 @@ This is a source-grounded synthesis, not an official assignment brief. Written i
 | L4 | `PRO203 - L4 Sprint execution, review, retrospective.pptm` | All 46 slides + notes (text; figures not inspected) | Sprint execution, flow, progress charts, review, retrospective |
 | ES | `Essential_Scrum_Rubin.pdf` | Indexed only, see `EssentialScrum.md` | Course textbook (Rubin 2012). Gap-filler, not primary context |
 | CASE | `docs/project/Case.md` | Full text | Our case: Boligvelgeren (EIER AS) |
+| EXAM | `Prosjekteksamen i emnet PRO203 Smidig prosjekt h2025 bokmål nynorsk engelsk.pdf` | All pages; bokmål pp. 1–2 cited, English version read for wording | Exam brief H2026: Dokumentasjon 1–3, final submission, assessment criteria |
 
 ## 2. What the course emphasises (read this first)
 
@@ -28,7 +29,8 @@ This is a source-grounded synthesis, not an official assignment brief. Written i
 - Split stories so they finish within a one-week sprint; estimate uncertainty and dependencies, not just effort. [L2 pp. 32–36]
 - Limit WIP; swarm to finish started work. [L2 pp. 15–16; L4 slide 9]
 - Review improves the product; retrospective improves the process. [L1 p. 33; L4 slide 20]
-- Exam project = Design Sprint + three one-week sprints. Design Sprint method and full submission requirements are **not yet supplied**.
+- Exam project = Design Sprint + three one-week sprints. **A PDF process document is due every Friday at 15:00** through Sprint 2 (section 5). [EXAM pp. 1–2]
+- Design Sprint method is not supplied by the course; ours came from the group's Miro board.
 - LeSS, SAFe and Scrum of Scrums are background topics; no requirement to adopt them. [L3 slides 26–31]
 
 ## 3. Course identity and reading
@@ -51,12 +53,12 @@ This is a source-grounded synthesis, not an official assignment brief. Written i
 | 28 Sep | Case-company presentations | Group establishment |
 | 5 Oct | Scrum workshop | Group speed-date |
 | 12 Oct | Scrumwise workshop | |
-| 23–27 Nov | Design Sprint | Exam project starts |
-| 30 Nov–4 Dec | Sprint 1 | |
-| 7–11 Dec | Sprint 2 | |
+| 23–27 Nov | Design Sprint | Exam project starts; Dokumentasjon 1 due Fri 27 Nov 15:00 [EXAM p. 1] |
+| 30 Nov–4 Dec | Sprint 1 | Dokumentasjon 2 due Fri 4 Dec 15:00 [EXAM p. 1] |
+| 7–11 Dec | Sprint 2 | Dokumentasjon 3 due Fri 11 Dec 15:00 [EXAM p. 2] |
 | 14–18 Dec | Sprint 3 | Submission |
 
-No precise submission time or exact October registration deadline is given. Do not infer them.
+The final submission deadline is "according to Wiseflow" [EXAM p. 2]; no date is given in the brief. No exact October registration deadline is given. Do not infer them.
 
 ### Group composition and registration
 
@@ -68,7 +70,7 @@ No precise submission time or exact October registration deadline is given. Do n
 
 ## 5. Assessment and deliverables
 
-Approximate weights; detailed delivery requirements "come later". [L1 p. 10]
+Approximate weights from L1 p. 10, repeated as "indicative" in the exam brief [EXAM p. 2]. Exam form: group portfolio exam, a project report plus a reflection video presenting the project; the weekly documents below are process documentation that feeds the final reports. [EXAM p. 1]
 
 | Category | Weight | Criteria |
 | --- | --- | --- |
@@ -76,11 +78,27 @@ Approximate weights; detailed delivery requirements "come later". [L1 p. 10]
 | Process | 50% | Understanding and use of Scrum; planning/management of time and resources; risk assessment; Scrumwise and version-control use; collaboration; shared reflection note; individual reflection note |
 | Presentation | 20% | Written document; oral presentation as video |
 
+### Weekly process documents [req]
+
+Each is **one PDF**, submitted by one member in Canvas, with the team name and all members. [EXAM pp. 1–2]
+
+| Deliverable | Due | Content |
+| --- | --- | --- |
+| Dokumentasjon 1 | Fri 27 Nov 15:00 | The group's reflections on the completed Remote Design Sprint: images from Miro (and Figma etc.) illustrating each step; reflection on what you learned: did you answer the sprint questions, what could you have done differently, what were you especially pleased with, what would you change in a similar sprint. Reflect as a team. [EXAM p. 1] |
+| Dokumentasjon 2 | Fri 4 Dec 15:00 | Describe and reflect on progress during the sprint: product backlog at sprint end; sprint goals and whether each was met; burndown chart image; image of the Scrumwise time list (menu *Tid*) with time per task; minutes from sprint planning and the review meeting(s); minutes from the retrospective. [EXAM p. 1] |
+| Dokumentasjon 3 | Fri 11 Dec 15:00 | Same content as Dokumentasjon 2, for the next sprint. [EXAM p. 2] |
+
+### Final submission [req]
+
+- Project result report, project process report and reflection video of the solution go in their own submission flow; details "given in the course". [EXAM p. 2]
+- Individual reflection note in its own flow (Canvas/Wiseflow). [EXAM p. 2]
+- Deadline according to Wiseflow. [EXAM p. 2]
+
 Other stated requirements:
 - Retrospective notes/minutes for **every** sprint retrospective. [L4 slide 45]
 - The case company expects a clickable design prototype and/or working frontend prototype plus a short concept presentation. See `docs/project/Case.md`. [CASE]
 
-Not yet supplied: full exam brief, formats/lengths, submission time, rubric, video length, AI-use rules, Design Sprint method and outputs, a risk-assessment method.
+Not yet supplied: final submission date, formats/lengths of the final reports, rubric beyond the criteria above, video length, AI-use rules, a risk-assessment method, and whether Sprint 3 gets its own process document.
 
 ## 6. Scrum concepts
 
@@ -181,9 +199,14 @@ Pick the best-fitting row; if several fit, pick the higher. The time column is a
 | Displaced speaker notes | L3 slides 2–6 | Attribute separately |
 | Contact address | L1 `nicolai.kjaernes@grundergarasjen.no`; L2 `nicolai@gründergarasjen.no`; L3 `nicolai@grundergarasjen.no` | Verify before use |
 | Retro length | L4 slide 30 gives 90 min for a two-week sprint; our sprints are one week | Scale down [interp]; no course figure for one-week sprints |
-| Dates and detailed requirements | L1 pp. 6, 9–10 | Await later material or Canvas info from the user |
+| Dates and detailed requirements | L1 pp. 6, 9–10; EXAM pp. 1–2 | Weekly document deadlines now given in EXAM. Final submission date still open (Wiseflow) |
+| Final submission | L1 p. 6 puts "Submission" in Sprint 3 (14–18 Dec); EXAM p. 2 says "according to Wiseflow" and names no date | Treat the date as unknown; check Wiseflow |
+| Sprint 3 documentation | EXAM gives Dokumentasjon 1–3 (Design Sprint, Sprint 1, Sprint 2); none for Sprint 3 | Interp: Sprint 3 is covered by the final process report. Keep the same records anyway |
+| Exam file name | File name says "h2025"; the text says H2026; the English heading says "PGR307" | Use the text (H2026, PRO203); likely leftovers in the name/heading [interp] |
+| Final reports | L1 p. 10 lists "written document"; EXAM p. 2 names two reports (result and process) plus a video | Follow EXAM |
 
 ## Change log
 
 - 2026-09-16, v1.0: Initial reference from L1, L2, L3.
+- 2026-11-30, v2.1: Added EXAM (exam brief H2026): weekly Dokumentasjon 1–3, final submission, exam form; new conflicts in section 10.
 - 2026-10-13, v2.0: Moved to `docs/course/`; LLM instructions moved to `AGENTS.md`; merged `COURSE_GUIDE.md` (section 2); added L4 (sprint execution, progress charts, review, retrospective, retro-minutes requirement); added ES and CASE sources; trimmed duplicated detail.

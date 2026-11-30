@@ -10,14 +10,14 @@ Status values: OPEN | APPLIED | REJECTED | DEFERRED
 - Group decisions (design intent, how we want to work) go to the user/group, not here.
 - Decided entries may be deleted once their phase is DONE; git history keeps them.
 
-### S-001 [OPEN] GAP
+### S-001 [APPLIED] GAP
 
 - Found in: bootstrap, 2026-10-13
 - Target: `docs/course/CourseReference.md` sections 5 and 7; `docs/Timeline.md` P2
 - Change: add the Design Sprint method, expected outputs and exam requirements when the course supplies them.
 - Why: assessed (L1 p. 10) but not taught in L1–L4; the textbook doesn't mention Design Sprints.
 - Update 2026-11-24: the group ran the sprint from a Miro template (Day 1 understand, Day 2 decide + storyboard, Day 3 prototype, Day 4 test). Whether the template is course material is unknown, so it is documented in `docs/design-sprint/` and not in `CourseReference.md`. Exam requirements still missing.
-- Decision:
+- Decision: 2026-11-30, exam brief added to `sources/` and `CourseReference.md` (EXAM). The Design Sprint method stays undocumented by the course; `docs/design-sprint/` remains the record.
 
 ### S-002 [OPEN] GAP
 
