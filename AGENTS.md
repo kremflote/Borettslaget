@@ -20,11 +20,12 @@ This setup is LLM-agnostic: any assistant pointed at this repo should follow thi
 | `docs/project/Team.md` | Members, programmes, roles, working agreements |
 | `docs/project/Tools.md` | Which tool holds what (Scrumwise, GitHub, Drive, Discord) |
 | `docs/project/Ideas.md` | Candidate solution ideas and feature wishes, before a direction is chosen |
+| `docs/project/Epics.md` | Draft: epics for the rebuilt prototype, from v1 and test feedback |
 | `docs/project/Proposal.md` | Draft concept, MoSCoW and project plan from idea 1 + research (not agreed) |
 | `docs/project/SprintRoutine.md` | Draft: our sprint week and event timeboxes |
 | `docs/project/Architecture.md` | Draft: prototype and target architecture, domain model |
 | `docs/design-sprint/` | Design Sprint output: goals, sprint questions, HMWs, storyboard, prototype scope, wireframes, models. Start at its `README.md` |
-| `docs/research/` | User research: interview guide, anonymised findings. `raw/` is git-ignored (personal data) |
+| `docs/research/` | User research: interview guide, anonymised findings, prototype v1 test feedback. `raw/` is git-ignored (personal data) |
 | `docs/meetings/` | Meeting minutes, copied verbatim (main copy on Drive) |
 | `docs/Timeline.md` | Course phases: goals, concrete steps, status |
 | `docs/Status.md` | Where we stand now and the next steps |

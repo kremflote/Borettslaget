@@ -2,6 +2,7 @@
 
 - Job: what the day-3 prototype contains and in what order, which HMWs and sprint questions it serves, and how day 4 tests it.
 - **Status:** Must is a [suggestion] by Claude from the storyboard. Should, Could and Not now were set by Marius Ellingsen on 2026-11-24. The product backlog itself lives in Scrumwise (`docs/project/Tools.md`).
+- **After the v1 test (30 Nov):** the group rebuilds the prototype from scratch, with advanced filters and sun in several views. This table describes v1; the rebuild is planned as epics in `docs/project/Epics.md`.
 - Ranked by: (1) answers a chosen sprint question (Q3, Q1, Q5 in `Goals.md`), (2) is on the storyboard, (3) cheap to build.
 
 ## Prototype scope (MoSCoW)

@@ -28,24 +28,24 @@ Suggestion: the third option.
 
 ### 2. What the testers told us
 
-Four people tested prototype v1. The main points:
+Four people tested prototype v1. The main points (full, corrected summary incl. an expert's feedback: `docs/research/PrototypeV1Feedback.md`):
 
-- **Withdraw interest:** all four wanted to undo a registered interest.
+- **Withdraw interest:** three of four wanted to undo a registered interest.
 - **Confirm before sending:** show which units the interest covers before the form is sent.
 - **Several units at once:** register interest on more than one unit, or straight from the building view.
 - **Favourites and comparison are confusing as two features:** merge them or put one inside the other. One tester said to fix this first.
 - **Remove button in comparison is hard to see.**
 - **Filter:** units outside the filter, and sold units, can still be clicked; "bare ledige" behaves oddly; one wanted more advanced filters.
 - **Too many steps** before you can see inside a unit.
-- **Landing page** felt odd to two testers.
-- **Sun:** split. Two liked it (one wanted it per room), two found it pointless.
+- **Landing page** felt odd to one tester (said twice).
+- **Sun:** split. About three positive (one wanted it per room, one cared only about sun for their own unit), one found it pointless.
 - **Worked well:** comparison, the overview once inside a unit, the design, and it worked on mobile. No bugs found.
 
 What the test didn't cover:
 - Pre-qualification, quick checkout and "Min bolig" were in the prototype but weren't asked about. So we still don't know if buying feels "as easy as a Tesla" (Q1) or if buyers feel kept up to date (Q5).
 - We don't know if the testers are actually looking at new-build homes.
 
-To decide: does sun stay a core feature, move to the unit page only, or get tested again first?
+Decided 30 Nov (reported by the user): advanced filters, sun in several views, and rebuild the prototype from scratch.
 
 ### 3. How we work
 

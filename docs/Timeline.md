@@ -27,11 +27,11 @@ Ended by date on 22 Nov. Outcome: case and team set up, interview round 1 proces
 
 ### P2: Design Sprint, 23–27 Nov [DONE]
 
-Outcome: concept "Best of both worlds" with sprint questions Q3, Q1, Q5 (`docs/design-sprint/README.md`); prototype v1 built in React (`mariusaellingsen/Boligvelger_prototypev1`) strictly from the Miro sprint work, on purpose; tested by 4 people (feedback summary in `docs/meetings/04-2026-11-30-sprint1-planning.md`); Dokumentasjon 1 delivered 27 Nov [EXAM p. 1]. Group's reading: later iterations build mainly on tester feedback. Loose ends: the test didn't ask about pre-qualification, checkout or Min bolig (Q1, Q5 open); testers' new-build interest unknown; Must list, DoD, risk register and team agreement not agreed before Sprint 1.
+Outcome: concept "Best of both worlds" with sprint questions Q3, Q1, Q5 (`docs/design-sprint/README.md`); prototype v1 built in React (`mariusaellingsen/Boligvelger_prototypev1`) strictly from the Miro sprint work, on purpose; tested by 4 people plus feedback from a property-development student (`docs/research/PrototypeV1Feedback.md`); Dokumentasjon 1 delivered 27 Nov [EXAM p. 1]. Group's reading: later iterations build mainly on tester feedback. Loose ends: the test didn't ask about pre-qualification, checkout or Min bolig (Q1, Q5 open); testers' new-build interest unknown; Must list, DoD, risk register and team agreement not agreed before Sprint 1.
 
 ### P3: Sprint 1, 30 Nov–4 Dec [IN PROGRESS]
 
-Goal: first increment that meets the DoD, and **Dokumentasjon 2** submitted by **Fri 4 Dec 15:00** [req, EXAM p. 1]. Sprint goal set at planning on 30 Nov (agenda: `docs/meetings/04-2026-11-30-sprint1-planning.md`). The course provides no PO for any case; the group picks its own.
+Goal: first increment that meets the DoD, and **Dokumentasjon 2** submitted by **Fri 4 Dec 15:00** [req, EXAM p. 1]. Sprint goal set at planning on 30 Nov (agenda: `docs/meetings/04-2026-11-30-sprint1-planning.md`). The course provides no PO for any case; the group picks its own. Decided 30 Nov: rebuild the prototype from scratch, with advanced filters and sun in several views; draft epics in `docs/project/Epics.md`.
 
 Steps:
 1. Mon 30 Nov, planning: PO stand-in, tester feedback, DoD, sprint week, risk register, product backlog and sprint backlog in Scrumwise, sprint goal (L2 pp. 26–30). Minutes needed for Dok 2.

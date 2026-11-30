@@ -39,7 +39,7 @@ Reported 24 Nov; the group's answers are in Decisions below.
 
 | # | Design Sprint says | Earlier doc says | Source | Status |
 | --- | --- | --- | --- | --- |
-| C1 | Sun and view are central (cells 2 and 4) | Solforhold mean rank 5.1, utsikt 6.6 | `docs/research/Findings.md` | **Decided:** keep sun; respondents were mostly not new-build seekers |
+| C1 | Sun and view are central (cells 2 and 4) | Solforhold mean rank 5.1, utsikt 6.6 | `docs/research/Findings.md` | **Decided:** keep sun; respondents were mostly not new-build seekers. After the v1 test (30 Nov): sun in several views (`docs/research/PrototypeV1Feedback.md`) |
 | C2 | Storyboard cell 6 ends in purchase with Vipps deposit | Case success = "melde interesse, eller sammenligne favoritter" | `docs/project/Case.md` [CASE] | **Decided:** register interest is the main next step; checkout only at salgsstart |
 | C3 | Pre-qualification: consent to salary info and credit check, upload lånebevis | 0 / 20 would share income or equity | `docs/research/Findings.md` | Open risk: voluntary, but test whether target users accept it |
 | C4 | Journey: allocation by ranking and ansiennitet | Not in case or research | board only | Not in the prototype; favourites list only |
