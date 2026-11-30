@@ -13,3 +13,6 @@ docs/research/raw/
 
 # Tester feedback with names and contact details (personal data; repo is public)
 sources/Tilbakemelding*.pdf
+
+# Local clone of the product code repo (mariusaellingsen/Boligvelger_prototypev1)
+Prototype1/
