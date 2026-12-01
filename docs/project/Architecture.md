@@ -2,7 +2,7 @@
 
 - Job: how the unit picker is built: (A) the prototype for the Design Sprint and sprints 1–3, and (B) a target picture for a real product.
 - **Status: [suggestion] by Claude, 2026-11-24. Not agreed by the group.** Extends the technical sketch in `Proposal.md` (same stack) with the Design Sprint result (`docs/design-sprint/README.md`). Technology choices are outside the course material.
-- Product code lives in a separate repo: `mariusaellingsen/Boligvelger_prototypev1` (decided 24 Nov). Prototype v1 follows section A; desktop first (1440 px), mobile second (decided 24 Nov). The group decided on 30 Nov to rebuild the prototype from scratch; where the new code lives is not recorded yet. Epics: `docs/project/Epics.md`.
+- Product code lives in a separate repo: `mariusaellingsen/Boligvelger_prototypev1` (decided 24 Nov). Prototype v1 follows section A; desktop first (1440 px), mobile second (decided 24 Nov). The group decided on 30 Nov to rebuild the prototype from scratch; it gets its own public repo `kremflote/BorettslagetPrototype2` (local clone `Prototype2/`) with the same stack, React + TypeScript + Vite, plain CSS, deployed on Vercel, and no code reused from v1 (decided 1 Dec). Its own `docs/Architecture.md` holds the code-level architecture. Epics: `docs/project/Epics.md`.
 
 ## A. Prototype
 

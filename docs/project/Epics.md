@@ -33,7 +33,7 @@
 
 - Small on purpose: likely 3–5 stories, most of it on day 1–2 of Sprint 1 [interp].
 - Alternative [suggestion]: drop E1 and put the setup as tasks under the first story of E4. Scrum backlogs usually hold user value; a separate technical epic is common but optional.
-- Open: same stack as v1 (React + TypeScript + Vite)? New repo or new branch? Which v1 parts may be reused (e.g. the sun model)?
+- Decided 1 Dec (user): same stack as v1 (React + TypeScript + Vite, plain CSS), own public repo `kremflote/BorettslagetPrototype2`, no v1 components reused, deploy on Vercel. Agent workflow: the new repo's `AGENTS.md`.
 
 ### E2
 **Name:** Flow and navigation

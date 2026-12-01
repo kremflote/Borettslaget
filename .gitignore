@@ -16,3 +16,6 @@ sources/Tilbakemelding*.pdf
 
 # Local clone of the product code repo (mariusaellingsen/Boligvelger_prototypev1)
 Prototype1/
+
+# Local clone of the rebuilt prototype repo (kremflote/BorettslagetPrototype2)
+Prototype2/
