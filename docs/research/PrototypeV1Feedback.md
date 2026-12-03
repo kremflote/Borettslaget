@@ -1,6 +1,6 @@
 # Prototype v1: test feedback
 
-- Job: anonymised feedback on prototype v1 (`mariusaellingsen/Boligvelger_prototypev1`) and the group's decisions on it. Input to `docs/project/Epics.md`.
+- Job: anonymised feedback on prototype v1 (`mariusaellingsen/Boligvelger_prototypev1`) and the group's decisions on it. Input to the epics and stories in Scrumwise.
 - Sources: a written form filled in by 4 testers after the Design Sprint (PDF kept locally, git-ignored: it has names and contact details), and written feedback from 1 property-development student (pasted by the user, 30 Nov). Names left out on purpose.
 - Testers are labelled T1–T4. The form lists each tester's answers as bullets, assumed to be in the same order in every question; links across questions are a likely reading, not certain [interp].
 
@@ -52,4 +52,4 @@
 
 1. **Advanced filters:** build more advanced filtering (answers T2; T3's "bare ledige" issue goes with it).
 2. **Sun in several views:** sun stays, shown in more than one view (answers T1, T2, X; T3's objection noted).
-3. **Rebuild the prototype from scratch** for the sprints, with v1 and this feedback as input. Epics: `docs/project/Epics.md`.
+3. **Rebuild the prototype from scratch** for the sprints, with v1 and this feedback as input. Epics: Scrumwise.

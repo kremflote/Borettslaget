@@ -10,7 +10,7 @@ Job: where the group stands **right now** and what to do next. Rewritten, not ap
 - Concept: **"Best of both worlds"**: building view → filter to top 3 → sun/view/plan per unit → compare → **meld interesse**; optional pre-qualification unlocks a Tesla-style quick checkout at salgsstart. The storyboard is the initial portal flow. Overview: `docs/design-sprint/README.md`.
 - Sprint questions chosen by the decider: no tutorial needed (Q3), as easy as buying a Tesla (Q1), keep buyers updated through a changing project (Q5). `docs/design-sprint/Goals.md`.
 - Decisions 24 Nov (Marius E): direct purchase, not ansiennitet; interest first, checkout only at salgsstart for voluntarily pre-qualified users (consent to salary info + credit check, lånebevis upload); sun stays core because round-1 interviewees were mostly not new-build seekers; Should/Could/Not now set in `docs/design-sprint/Priorities.md`.
-- **Decisions 30 Nov** (group, reported by the user): rebuild the prototype from scratch; advanced filters; sun in several views. Draft epics (12) for the rebuild: `docs/project/Epics.md`. The rebuild gets its own public repo `kremflote/BorettslagetPrototype2` (local `Prototype2/`) with an agent setup in its `AGENTS.md` (1 Dec).
+- **Decisions 30 Nov** (group, reported by the user): rebuild the prototype from scratch; advanced filters; sun in several views. Epics and stories for the rebuild live in Scrumwise. The rebuild gets its own public repo `kremflote/BorettslagetPrototype2` (local `Prototype2/`) with an agent setup in its `AGENTS.md` (1 Dec).
 - Drafts by Claude, not agreed: Must list and test plan (`docs/design-sprint/Priorities.md`), wireframes (`docs/design-sprint/Wireframes.md`), models (`docs/design-sprint/Models.md`), architecture (`docs/project/Architecture.md`).
 - Product goal (24 Nov): remove the need for megler contact; buyers should be sure enough to buy digitally. Savings = saved megler fees.
 - Remaining conflict: pre-qualification asks for income data that round-1 interviewees would not share (C3 in `docs/design-sprint/README.md`); test it with target users.
@@ -19,7 +19,7 @@ Job: where the group stands **right now** and what to do next. Rewritten, not ap
 
 ## Next steps
 
-1. Today (30 Nov): Sprint 1 planning, agenda `docs/meetings/04-2026-11-30-sprint1-planning.md`. Decide who is PO, DoD, sprint week, risk register, backlog and sprint goal in Scrumwise (empty so far). Enter the agreed epics from `docs/project/Epics.md` and split the top ones into stories.
+1. Today (30 Nov): Sprint 1 planning, agenda `docs/meetings/04-2026-11-30-sprint1-planning.md`. Decide who is PO, DoD, sprint week, risk register, backlog and sprint goal in Scrumwise (empty so far). Enter the epics in Scrumwise and split the top ones into stories.
 2. All week: log time in Scrumwise (*Tid*) and keep the burndown current. Both go into Dok 2.
 3. Review and retro, with minutes, before **Fri 4 Dec 15:00**, then submit Dokumentasjon 2 as one PDF (`docs/course/CourseReference.md` section 5).
 4. Plan a second test round that covers pre-qualification, checkout and Min bolig (Q1, Q5) with people looking at new-build projects.

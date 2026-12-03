@@ -20,7 +20,6 @@ This setup is LLM-agnostic: any assistant pointed at this repo should follow thi
 | `docs/project/Team.md` | Members, programmes, roles, working agreements |
 | `docs/project/Tools.md` | Which tool holds what (Scrumwise, GitHub, Drive, Discord) |
 | `docs/project/Ideas.md` | Candidate solution ideas and feature wishes, before a direction is chosen |
-| `docs/project/Epics.md` | Draft: epics for the rebuilt prototype, from v1 and test feedback |
 | `docs/project/Proposal.md` | Draft concept, MoSCoW and project plan from idea 1 + research (not agreed) |
 | `docs/project/SprintRoutine.md` | Draft: our sprint week and event timeboxes |
 | `docs/project/Risks.md` | Draft: risk method (scrum.org article) and risk register |
