@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Sprint 2 PBIs: order and dependencies</title>
+<style>
+:root{--bg:#fafaf8;--card:#fff;--tx:#1f1f1d;--tx2:#6b6a66;--bd:#dcdad3;--lane:#f1efe8;--s:#888780;--i:#D85A30;--hi:#185FA5;--hibg:#E6F1FB;--crit:#BA7517}
+@media (prefers-color-scheme:dark){:root{--bg:#1a1a19;--card:#242423;--tx:#ececea;--tx2:#a3a29d;--bd:#3a3a38;--lane:#202020;--s:#8c8b85;--i:#F0997B;--hi:#85B7EB;--hibg:#0C447C;--crit:#EF9F27}}
+body{margin:0;background:var(--bg);color:var(--tx);font:14px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+header{padding:20px 24px 8px}
+h1{font-size:20px;font-weight:500;margin:0 0 4px}
+.sub{color:var(--tx2);margin:0 0 12px;max-width:1100px}
+.legend{display:flex;flex-wrap:wrap;gap:18px;align-items:center;color:var(--tx2);font-size:13px}
+.legend svg{vertical-align:middle;margin-right:6px}
+button{font:inherit;font-size:13px;padding:5px 12px;border:1px solid var(--bd);background:var(--card);color:var(--tx);border-radius:8px;cursor:pointer}
+button.on{border-color:var(--crit);color:var(--crit)}
+#wrap{overflow-x:auto;padding:8px 24px 0}
+#info{margin:12px 24px 24px;padding:14px 18px;background:var(--card);border:1px solid var(--bd);border-radius:12px;max-width:1100px;min-height:60px}
+#info h2{font-size:16px;font-weight:500;margin:0 0 4px}
+#info ul{margin:6px 0 0;padding-left:18px}
+#info .k{font-size:12px;color:var(--tx2)}
+.box rect{fill:var(--card);stroke:var(--bd);stroke-width:1}
+.box text{fill:var(--tx);font-size:12px}
+.box .id{fill:var(--tx2);font-size:11px}
+.box{cursor:pointer}
+.box.sel rect{stroke:var(--hi);stroke-width:2;fill:var(--hibg)}
+.box.rel rect{stroke:var(--hi);stroke-width:1.5}
+.box.crit rect{stroke:var(--crit);stroke-width:2}
+.dim{opacity:.18}
+.edge{fill:none;stroke-width:1.3}
+.edge.S{stroke:var(--s)}
+.edge.I{stroke:var(--i);stroke-dasharray:5 4}
+.edge.x{stroke-width:2}
+.edge.hl{stroke-width:2.5;opacity:1}
+.lanebg{fill:var(--lane)}
+.lanelbl{fill:var(--tx);font-size:13px;font-weight:500}
+.lanesub{fill:var(--tx2);font-size:11px}
+.colhd{fill:var(--tx2);font-size:11px}
+.out{margin:0 24px 24px;color:var(--tx2);font-size:13px;max-width:1100px}
+</style>
+</head>
+<body>
+<header>
+<h1>Sprint 2 PBIs: order and dependencies</h1>
+<p class="sub">All 42 PBIs in Sprint 2 (Scrumwise export 7 Dec), one row per assignee. Left to right is the earliest order a PBI can start, given what it depends on: a column is a step, not a day. The export has no dates. Click a PBI to see what it waits on and what waits on it.</p>
+<div class="legend">
+<span><svg width="40" height="10"><line x1="0" y1="5" x2="40" y2="5" stroke="var(--s)" stroke-width="1.5"/></svg>Linked in Scrumwise</span>
+<span><svg width="40" height="10"><line x1="0" y1="5" x2="40" y2="5" stroke="var(--i)" stroke-width="1.5" stroke-dasharray="5 4"/></svg>Missing link, inferred from the PBI texts</span>
+<span><svg width="40" height="10"><line x1="0" y1="5" x2="40" y2="5" stroke="var(--s)" stroke-width="2.5"/></svg>Thicker: between two people</span>
+<button id="critbtn" type="button">Show longest chain</button>
+<button id="clr" type="button">Clear</button>
+</div>
+</header>
+<div id="wrap"><svg id="g" xmlns="http://www.w3.org/2000/svg"></svg></div>
+<div id="info"><span class="k">Click a PBI.</span></div>
+<p class="out" id="outside"></p>
+<script>
+const D = {"pbis": [{"id": "64056", "name": "Mock Data Update", "pts": 5, "who": "Peder", "epic": "(no epic)"}, {"id": "64340", "name": "Add weight to top 3 chosen items", "pts": 5, "who": "Jakob", "epic": "Advanced search and filter"}, {"id": "64335", "name": "Sorting", "pts": 2, "who": "Jakob", "epic": "Advanced search and filter"}, {"id": "63938", "name": "Intuitive landing page", "pts": 8, "who": "Marius André", "epic": "Project page and surroundings"}, {"id": "63939", "name": "2D Map", "pts": 8, "who": "Marius André", "epic": "Project page and surroundings"}, {"id": "63940", "name": "3D building model", "pts": 8, "who": "Marius André", "epic": "Building view"}, {"id": "63943", "name": "Facade with all units", "pts": 8, "who": "Marius André", "epic": "Building view"}, {"id": "63944", "name": "Status at a glance", "pts": 5, "who": "Marius André", "epic": "Building view"}, {"id": "64367", "name": "Make 3D model interactive", "pts": 8, "who": "Marius André", "epic": "Building view"}, {"id": "63895", "name": "Create comparison page", "pts": 5, "who": "Peder", "epic": "Shortlist"}, {"id": "63896", "name": "Adding and removing a property via a heart or star button", "pts": 3, "who": "Peder", "epic": "Shortlist"}, {"id": "63899", "name": "Compare 3 properties side by side", "pts": 5, "who": "Peder", "epic": "Shortlist"}, {"id": "63897", "name": "Clear \"Remove\" button", "pts": 2, "who": "Peder", "epic": "Shortlist"}, {"id": "63908", "name": "Multiple interest choice", "pts": 5, "who": "Jakob", "epic": "Register interest"}, {"id": "63910", "name": "Confirm before sending", "pts": 3, "who": "Jakob", "epic": "Register interest"}, {"id": "63911", "name": "Receipt", "pts": 3, "who": "Jakob", "epic": "Register interest"}, {"id": "63912", "name": "Withdraw interest", "pts": 2, "who": "Jakob", "epic": "Register interest"}, {"id": "64511", "name": "Remove Kjøp step from Velg bolig timeline", "pts": 1, "who": "Jakob", "epic": "(no epic)"}, {"id": "64337", "name": "Implement tailwind", "pts": 1, "who": "Jakob", "epic": "Refactor code"}, {"id": "64338", "name": "Create reusable tailwind components", "pts": 5, "who": "Jakob", "epic": "Refactor code"}, {"id": "64339", "name": "Fix header layout placement", "pts": 2, "who": "Bendik", "epic": "Refactor code"}, {"id": "63915", "name": "Understand the offer", "pts": 2, "who": "Bendik", "epic": "Pre-qualification"}, {"id": "63916", "name": "Give consent", "pts": 3, "who": "Bendik", "epic": "Pre-qualification"}, {"id": "63917", "name": "Upload lånebevis", "pts": 2, "who": "Bendik", "epic": "Pre-qualification"}, {"id": "63918", "name": "Get a result and withdraw consent", "pts": 3, "who": "Bendik", "epic": "Pre-qualification"}, {"id": "63921", "name": "Open checkout at salgsstart", "pts": 3, "who": "Kaspar", "epic": "Checkout at salgsstart"}, {"id": "63922", "name": "Choose tilvalg", "pts": 5, "who": "Kaspar", "epic": "Checkout at salgsstart"}, {"id": "64581", "name": "Create pictures for tilvalg", "pts": 8, "who": "Kaspar", "epic": "Checkout at salgsstart"}, {"id": "63923", "name": "See the summary", "pts": 3, "who": "Kaspar", "epic": "Checkout at salgsstart"}, {"id": "63924", "name": "Pay the deposit", "pts": 3, "who": "Kaspar", "epic": "Checkout at salgsstart"}, {"id": "63925", "name": "Get a receipt", "pts": 3, "who": "Kaspar", "epic": "Checkout at salgsstart"}, {"id": "63928", "name": "See my status", "pts": 3, "who": "Jakob", "epic": "Min bolig"}, {"id": "63963", "name": "Shared sun calculation", "pts": 8, "who": "Marius", "epic": "Sun and view"}, {"id": "63887", "name": "See sun at a chosen time", "pts": 5, "who": "Marius", "epic": "Sun and view"}, {"id": "63891", "name": "Sun around the project", "pts": 8, "who": "Marius", "epic": "Sun and view"}, {"id": "63888", "name": "Sun and view from the balcony", "pts": 8, "who": "Marius", "epic": "Sun and view"}, {"id": "63889", "name": "Sun per room", "pts": 8, "who": "Marius", "epic": "Sun and view"}, {"id": "63892", "name": "Keep sun out of the way", "pts": 3, "who": "Marius", "epic": "Sun and view"}, {"id": "64326", "name": "Deploying solution", "pts": 2, "who": "Peder", "epic": "User testing: Order flow, information presentation and landing page intuitiveness."}, {"id": "63933", "name": "User test 2 people", "pts": 8, "who": "Peder", "epic": "User testing: Order flow, information presentation and landing page intuitiveness."}, {"id": "64324", "name": "User test 2 people", "pts": 8, "who": "Bendik", "epic": "User testing: Order flow, information presentation and landing page intuitiveness."}, {"id": "64323", "name": "User test 2 people", "pts": 8, "who": "Kaspar", "epic": "User testing: Order flow, information presentation and landing page intuitiveness."}], "edges": [{"a": "63938", "b": "63939", "k": "S", "r": "The map opens from the landing page (63939 AC)."}, {"a": "63940", "b": "64367", "k": "S", "r": "Interaction needs the 3D model first."}, {"a": "63943", "b": "64367", "k": "S", "r": "Clicking a building opens the building view (63943) (64367 AC)."}, {"a": "63943", "b": "63944", "k": "S", "r": "Status colours are drawn on the facade."}, {"a": "63940", "b": "63891", "k": "S", "r": "Sun path is drawn in the 3D view (63891 AC)."}, {"a": "63896", "b": "63895", "k": "S", "r": "The combined list needs saved homes."}, {"a": "63895", "b": "63899", "k": "S", "r": "Compare picks homes from the combined list (63895 AC)."}, {"a": "63895", "b": "63897", "k": "S", "r": "Remove button lives in the list and comparison view."}, {"a": "63908", "b": "63910", "k": "S", "r": "Confirm comes after choosing units."}, {"a": "63910", "b": "63911", "k": "S", "r": "Receipt comes after confirming."}, {"a": "63911", "b": "63912", "k": "S", "r": "Receipt links to where you withdraw (63911 AC)."}, {"a": "63911", "b": "63915", "k": "S", "r": "Pre-qualification starts from the interest receipt (63915 AC)."}, {"a": "63911", "b": "63921", "k": "S", "r": "Checkout starts from a unit you registered interest in (63921 AC)."}, {"a": "63911", "b": "63928", "k": "S", "r": "Min bolig lists registered units."}, {"a": "63916", "b": "63918", "k": "S", "r": "Result comes after consent."}, {"a": "63917", "b": "63918", "k": "S", "r": "Result comes after upload."}, {"a": "63918", "b": "63921", "k": "S", "r": "Checkout is only open to pre-qualified buyers (63921 AC)."}, {"a": "63918", "b": "63928", "k": "S", "r": "Min bolig shows the pre-qualification status (63918 AC)."}, {"a": "63921", "b": "63922", "k": "S", "r": "Tilvalg is the first checkout step."}, {"a": "63922", "b": "64581", "k": "S", "r": "Pictures are implemented into the tilvalg page (64581 AC)."}, {"a": "63922", "b": "63923", "k": "S", "r": "Summary lists the chosen tilvalg."}, {"a": "63923", "b": "63924", "k": "S", "r": "Pay after seeing the summary."}, {"a": "63924", "b": "63925", "k": "S", "r": "Receipt after payment."}, {"a": "63963", "b": "63887", "k": "S", "r": "All sun views use the shared calculation (63963 AC)."}, {"a": "63963", "b": "63888", "k": "S", "r": "All sun views use the shared calculation (63963 AC)."}, {"a": "63963", "b": "63889", "k": "S", "r": "All sun views use the shared calculation (63963 AC)."}, {"a": "63963", "b": "63891", "k": "S", "r": "All sun views use the shared calculation (63963 AC)."}, {"a": "63963", "b": "63899", "k": "S", "r": "Compare shows balcony sun hours from the shared calculation (63899, 63963 AC)."}, {"a": "63887", "b": "63888", "k": "S", "r": "Sun views follow the chosen time."}, {"a": "63887", "b": "63889", "k": "S", "r": "Sun views follow the chosen time."}, {"a": "63887", "b": "63891", "k": "S", "r": "Sun follows the chosen time (63891 AC)."}, {"a": "64326", "b": "63933", "k": "S", "r": "Testers need the deployed solution."}, {"a": "64326", "b": "64323", "k": "S", "r": "Testers need the deployed solution."}, {"a": "64326", "b": "64324", "k": "S", "r": "Testers need the deployed solution."}, {"a": "63928", "b": "63933", "k": "S", "r": "Linked in Scrumwise: the test covers Min bolig."}, {"a": "64056", "b": "63938", "k": "I", "r": "Landing page shows the expected completion date and what is for sale now; those dates come from the Mock Data Update."}, {"a": "64056", "b": "63911", "k": "I", "r": "Receipt shows the salgsstart date, which is added by the Mock Data Update."}, {"a": "64056", "b": "63921", "k": "I", "r": "Checkout shows the opening date before salgsstart; that date is added by the Mock Data Update."}, {"a": "64056", "b": "63888", "k": "I", "r": "Balcony view needs to know balcony or terrace, a field added by the Mock Data Update."}, {"a": "64337", "b": "64338", "k": "I", "r": "Tailwind must be installed before reusable Tailwind components can be made."}, {"a": "64338", "b": "64339", "k": "I", "r": "64338 removes all CSS files; fixing the header in the old CSS first would be redone."}, {"a": "63895", "b": "63908", "k": "I", "r": "Interest is chosen from the favorites list (63908 AC), which 63895 creates."}, {"a": "63896", "b": "63908", "k": "I", "r": "Units are added to the interest selection from the same saved list the heart button fills."}, {"a": "63938", "b": "63940", "k": "I", "r": "The 3D model sits on the project/landing page (63940 AC, sprint goal)."}, {"a": "64511", "b": "63911", "k": "I", "r": "Both change the Velg bolig step timeline; the receipt lives in step 2 (63911 AC)."}, {"a": "63915", "b": "63916", "k": "I", "r": "Consent comes after the page that explains the offer."}, {"a": "63915", "b": "63917", "k": "I", "r": "Upload comes after the page that explains the offer."}, {"a": "63944", "b": "63924", "k": "I", "r": "After payment the unit must show as reserved everywhere (63924 AC), including the facade status."}, {"a": "63925", "b": "63928", "k": "I", "r": "Min bolig shows the bought unit after purchase (63928 AC)."}, {"a": "63928", "b": "63912", "k": "I", "r": "Withdraw must work from Min bolig (63912 AC)."}, {"a": "63888", "b": "63892", "k": "I", "r": "Keeping sun in the background can only be checked once the sun views exist."}, {"a": "63889", "b": "63892", "k": "I", "r": "Keeping sun in the background can only be checked once the sun views exist."}, {"a": "63891", "b": "63892", "k": "I", "r": "Keeping sun in the background can only be checked once the sun views exist."}, {"a": "63925", "b": "64326", "k": "I", "r": "The user tests are about becoming ready to buy, so the full order flow should be deployed first."}, {"a": "63938", "b": "64326", "k": "I", "r": "The tests cover landing page intuitiveness (epic name), so the landing page should be deployed first."}], "outside": [["63945", "Quick preview", "referenced by 63908"], ["63946", "Sold and reserved units: notify", "referenced by 63908, 63944"], ["63947", "Units outside the filter faded", "referenced by 63943"], ["63890", "Sun in the building view", "referenced by 63963"], ["63929", "(next checkout step)", "referenced by 63925"]]};
+const LANES = ["Marius André","Marius","Peder","Jakob","Bendik","Kaspar"];
+const NS = "http://www.w3.org/2000/svg";
+const P = Object.fromEntries(D.pbis.map(p => [p.id, p]));
+const inE = {}, outE = {};
+D.pbis.forEach(p => { inE[p.id] = []; outE[p.id] = []; });
+D.edges.forEach(e => { outE[e.a].push(e); inE[e.b].push(e); });
+const depth = {};
+function dep(id){ if (depth[id] !== undefined) return depth[id]; depth[id] = 0; let d = 0; inE[id].forEach(e => d = Math.max(d, dep(e.a) + 1)); return depth[id] = d; }
+D.pbis.forEach(p => dep(p.id));
+const ncol = Math.max(...Object.values(depth)) + 1;
+const LW = 150, BW = 150, BH = 46, CW = 178, VG = 10, LP = 14, TOP = 26;
+const pos = {}; let y = TOP; const laneBoxes = [];
+LANES.forEach(l => {
+  const items = D.pbis.filter(p => p.who === l);
+  const per = {}; items.forEach(p => (per[depth[p.id]] = per[depth[p.id]] || []).push(p));
+  let maxN = 1; Object.values(per).forEach(a => maxN = Math.max(maxN, a.length));
+  const h = LP * 2 + maxN * BH + (maxN - 1) * VG;
+  Object.entries(per).forEach(([c, a]) => a.forEach((p, i) => pos[p.id] = { x: LW + c * CW, y: y + LP + i * (BH + VG) }));
+  laneBoxes.push({ l, y, h, pts: items.reduce((s, p) => s + p.pts, 0), n: items.length });
+  y += h + 6;
+});
+const W = LW + ncol * CW, H = y;
+const svg = document.getElementById("g");
+svg.setAttribute("width", W); svg.setAttribute("height", H); svg.setAttribute("viewBox", `0 0 ${W} ${H}`);
+const el = (t, a, p = svg) => { const n = document.createElementNS(NS, t); for (const k in a) n.setAttribute(k, a[k]); p.appendChild(n); return n; };
+el("defs", {}).innerHTML = '<marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="context-stroke" stroke-width="1.5"/></marker>';
+laneBoxes.forEach(b => {
+  el("rect", { class: "lanebg", x: 0, y: b.y, width: W, height: b.h, rx: 8 });
+  el("text", { class: "lanelbl", x: 12, y: b.y + 24 }).textContent = b.l;
+  el("text", { class: "lanesub", x: 12, y: b.y + 42 }).textContent = `${b.n} PBIs, ${b.pts} points`;
+});
+for (let c = 0; c < ncol; c++) el("text", { class: "colhd", x: LW + c * CW + BW / 2, y: 16, "text-anchor": "middle" }).textContent = `Step ${c + 1}`;
+const eg = el("g", {}), bg = el("g", {});
+const edgeEls = D.edges.map(e => {
+  const a = pos[e.a], b = pos[e.b];
+  const x1 = a.x + BW, y1 = a.y + BH / 2, x2 = b.x - 2, y2 = b.y + BH / 2, dx = Math.max(40, (x2 - x1) / 2);
+  const cross = P[e.a].who !== P[e.b].who;
+  const p = el("path", { class: `edge ${e.k}${cross ? " x" : ""}`, d: `M${x1} ${y1} C${x1 + dx} ${y1} ${x2 - dx} ${y2} ${x2} ${y2}`, "marker-end": "url(#ar)" }, eg);
+  el("title", {}, p).textContent = `${e.a} → ${e.b}: ${e.r}`;
+  return { e, p };
+});
+const trunc = (s, n) => s.length > n ? s.slice(0, n - 1) + "…" : s;
+const boxEls = {};
+D.pbis.forEach(p => {
+  const q = pos[p.id];
+  const g = el("g", { class: "box", transform: `translate(${q.x},${q.y})`, tabindex: 0 }, bg);
+  el("rect", { width: BW, height: BH, rx: 6 }, g);
+  el("text", { class: "id", x: 8, y: 16 }, g).textContent = `${p.id} · ${p.pts} p`;
+  el("text", { x: 8, y: 34 }, g).textContent = trunc(p.name, 22);
+  el("title", {}, g).textContent = `${p.name} (${p.epic})`;
+  g.addEventListener("click", ev => { ev.stopPropagation(); select(p.id); });
+  boxEls[p.id] = g;
+});
+function walk(id, dir, acc) { (dir ? outE : inE)[id].forEach(e => { const n = dir ? e.b : e.a; if (!acc.has(n)) { acc.add(n); walk(n, dir, acc); } }); return acc; }
+function reset() {
+  Object.values(boxEls).forEach(g => g.setAttribute("class", "box"));
+  edgeEls.forEach(({ e, p }) => p.setAttribute("class", `edge ${e.k}${P[e.a].who !== P[e.b].who ? " x" : ""}`));
+  document.getElementById("critbtn").classList.remove("on");
+}
+function select(id) {
+  reset();
+  const up = walk(id, false, new Set()), down = walk(id, true, new Set()), keep = new Set([id, ...up, ...down]);
+  Object.entries(boxEls).forEach(([k, g]) => g.setAttribute("class", "box" + (k === id ? " sel" : keep.has(k) ? " rel" : " dim")));
+  edgeEls.forEach(({ e, p }) => { const on = keep.has(e.a) && keep.has(e.b); p.classList.add(on ? "hl" : "dim"); });
+  const p = P[id];
+  const li = (arr, f) => arr.length ? "<ul>" + arr.map(f).join("") + "</ul>" : "<div class='k'>None</div>";
+  const fmt = (o, e) => `<li><b>${o}</b> ${P[o].name} (${P[o].who})${e.k === "I" ? " <span style='color:var(--i)'>[inferred]</span>" : ""}<br><span class='k'>${e.r}</span></li>`;
+  document.getElementById("info").innerHTML =
+    `<h2>${p.id} ${p.name}</h2><div class="k">${p.who} · ${p.pts} points · epic: ${p.epic} · step ${depth[id] + 1} of ${ncol}</div>` +
+    `<p style="margin:10px 0 0"><b>Waits on</b></p>${li(inE[id], e => fmt(e.a, e))}` +
+    `<p style="margin:10px 0 0"><b>Blocks</b></p>${li(outE[id], e => fmt(e.b, e))}`;
+}
+function crit() {
+  reset();
+  let end = D.pbis.reduce((m, p) => depth[p.id] > depth[m] ? p.id : m, D.pbis[0].id);
+  const chain = [end];
+  while (inE[end].length) { end = inE[end].reduce((m, e) => depth[e.a] > depth[m.a] ? e : m).a; chain.unshift(end); }
+  const s = new Set(chain);
+  Object.entries(boxEls).forEach(([k, g]) => g.setAttribute("class", "box" + (s.has(k) ? " crit" : " dim")));
+  edgeEls.forEach(({ e, p }) => p.classList.add(s.has(e.a) && s.has(e.b) && depth[e.b] === depth[e.a] + 1 ? "hl" : "dim"));
+  const people = [...new Set(chain.map(i => P[i].who))];
+  document.getElementById("info").innerHTML = `<h2>Longest chain: ${chain.length} PBIs in a row</h2><div class="k">${people.length} people: ${people.join(", ")} · ${chain.reduce((t, i) => t + P[i].pts, 0)} points</div><p style="margin:8px 0 0">${chain.map(i => `${i} ${P[i].name}`).join(" → ")}</p>`;
+  document.getElementById("critbtn").classList.add("on");
+}
+document.getElementById("critbtn").onclick = crit;
+document.getElementById("clr").onclick = () => { reset(); document.getElementById("info").innerHTML = "<span class='k'>Click a PBI.</span>"; };
+document.getElementById("outside").textContent = "Not in Sprint 2 but referenced by Sprint 2 PBIs (left out of the chart): " + D.outside.map(o => `${o[0]} ${o[1]} (${o[2]})`).join("; ") + ". Sprint 1 items (62374 floor plans, 63065 mock data) are treated as done.";
+</script>
+</body>
+</html>
