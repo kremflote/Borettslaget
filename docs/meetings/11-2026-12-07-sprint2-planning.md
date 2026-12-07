@@ -3,7 +3,7 @@
 - Date: 2026-12-07 (Mon)
 - Author: Peder (referent); timekeeper Marius E
 - Copied verbatim on 2026-12-07 from the Word file "07. Des Sprint Planning.docx" (main copy on Drive). Converted to Markdown; text unchanged.
-- Notes from the Maintainer (the minutes below are unchanged): the heading says "Sprint 1", but the date and content are Sprint 2. The minutes list Mock Data Update as 62056; Scrumwise has 64056. 63940 is listed twice. Section 5 is empty in the original. Points and assignees are filled in only partly; the Scrumwise export of the same day (`exports/2026-12-07-scrumwise-sprint2.csv`) has the sprint backlog with points and assignees. Differences from that export: only in the minutes: 63945, 63946, 63947, 63909; only in the export: 64511 (Remove Kjøp step from Velg bolig timeline), 64581 (Create pictures for tilvalg), 63928 (See my status); 63895 is called "Create comparison page" in the export.
+- Notes from the Maintainer (the minutes below are unchanged): the heading says "Sprint 1", but the date and content are Sprint 2. The minutes list Mock Data Update as 62056; Scrumwise has 64056. 63940 is listed twice. Section 5 is empty in the original. Points and assignees are filled in only partly; the Scrumwise export of the same day (`exports/2026-12-07-scrumwise-sprint2.csv`) has the sprint backlog with points and assignees. The export is the agreed Sprint 2 backlog (user, 7 Dec); where the minutes differ, follow the export. Differences: only in the minutes: 63945, 63946, 63947, 63909; only in the export: 64511 (Remove Kjøp step from Velg bolig timeline), 64581 (Create pictures for tilvalg), 63928 (See my status); 63895 is called "Create comparison page" in the export.
 
 ---
 
