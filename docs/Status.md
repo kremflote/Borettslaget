@@ -1,6 +1,6 @@
 # Status
 
-Last updated: 2026-11-30, start of Sprint 1 (P3). Design Sprint done, Dokumentasjon 1 delivered 27 Nov.
+Last updated: 2026-12-07, start of Sprint 2 (P4). Sprint 1 goal met (review 4 Dec); Sprint 2 planned 7 Dec.
 Job: where the group stands **right now** and what to do next. Rewritten, not appended; keep under ~100 lines.
 
 ## Current state
@@ -15,14 +15,16 @@ Job: where the group stands **right now** and what to do next. Rewritten, not ap
 - Product goal (24 Nov): remove the need for megler contact; buyers should be sure enough to buy digitally. Savings = saved megler fees.
 - Remaining conflict: pre-qualification asks for income data that round-1 interviewees would not share (C3 in `docs/design-sprint/README.md`); test it with target users.
 - Earlier drafts still stand as background: `docs/research/Findings.md`, `docs/research/Malgrupper.md`, `docs/project/Proposal.md`.
-- **No PO is provided** by the course for any case (user, 30 Nov); the group picks its own. Not agreed yet: PO stand-in, DoD, risk register (draft: `docs/project/Risks.md`), team agreement. Scrumwise access is set up; the backlog is empty.
+- **Sprint 2** (`docs/meetings/11-2026-12-07-sprint2-planning.md`): goal is a rudimentary full order flow (find a unit, register interest), comparison, and the landing page with a 3D model and sun. 42 items, 198 points in Scrumwise (`exports/2026-12-07-scrumwise-sprint2.csv`), against 72 points in Sprint 1. The minutes and the export differ on some items (listed in the minutes' header).
+- **PO:** EIER AS is not available during the sprints, so Marius Kristensen acts as vara-PO (`docs/project/Team.md`). The DoD requires a review by the PO. Risk register: `docs/project/Risks.md`; R2, R4, R6 and R8 were reviewed at the Sprint 1 retro (4 Dec). Not agreed yet: team agreement.
 
 ## Next steps
 
-1. Today (30 Nov): Sprint 1 planning, agenda `docs/meetings/04-2026-11-30-sprint1-planning.md`. Decide who is PO, DoD, sprint week, risk register, backlog and sprint goal in Scrumwise (empty so far). Enter the epics in Scrumwise and split the top ones into stories.
-2. All week: log time in Scrumwise (*Tid*) and keep the burndown current. Both go into Dok 2.
-3. Review and retro, with minutes, before **Fri 4 Dec 15:00**, then submit Dokumentasjon 2 as one PDF (`docs/course/CourseReference.md` section 5).
-4. Plan a second test round that covers pre-qualification, checkout and Min bolig (Q1, Q5) with people looking at new-build projects.
+1. Run Sprint 2 by the retro commitments: refinement and acceptance criteria before starting work (MK); dependency chains with one person (ME); move cards and log time as you go so the burndown is accurate (`docs/meetings/10-2026-12-04-sprint1-retrospective.md`).
+2. Check the sprint scope against Sprint 1: 198 points is almost three times the 72 delivered, and 13 items are estimated 8, which L2 p. 34 marks as a size to split [L2 p. 34] (R1 in `docs/project/Risks.md`). Interpretation by Claude, not a group decision.
+3. Fill in the missing parts of the planning minutes (acceptance criteria section, points, assignees) before they go into Dok 3.
+4. User tests this sprint (64326 deploy, then 63933, 64323, 64324): cover pre-qualification, checkout and Min bolig (Q1, Q5), with people looking at new-build units (R3).
+5. Review and retro with minutes, then submit Dokumentasjon 3 as one PDF by **Fri 11 Dec 15:00** (`docs/course/CourseReference.md` section 5).
 
 ## Open questions
 

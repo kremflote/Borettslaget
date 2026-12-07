@@ -65,7 +65,7 @@ Dates from L1 p. 6; may change. Phases as in `docs/Timeline.md`.
 | P4, Sprint 2, 7–11 Dec | *"The buyer can compare and share"* | Favourites, comparison, shareable link, sun per room, profile and match score |
 | P5, Sprint 3, 14–18 Dec | *"The buyer takes the next step"* + submission | AI assistant with sources or PDF export, test round 2, presentation, reflection notes |
 
-Possible split (the group decides): FMU (Marius K, Marius E) on frontend and 3D; cyber (Jacob, Peder, Kaspar) on privacy, the LLM function, security and testing; Bendik on cost/finance content, developer value and the presentation. Everyone takes part in user testing (T-shaped, L1 pp. 23–24).
+Possible split (the group decides): FMU (Marius K, Marius E) on frontend and 3D; cyber (Jakob, Peder, Kaspar) on privacy, the LLM function, security and testing; Bendik on cost/finance content, developer value and the presentation. Everyone takes part in user testing (T-shaped, L1 pp. 23–24).
 
 **Risks for the register:** 3D scope overruns the sprints · no real data · the LLM answers wrongly · no UX student · one-week sprints · Christmas exams.
 

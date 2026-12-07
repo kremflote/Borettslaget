@@ -13,7 +13,7 @@ Status values: PLANNED | IN PROGRESS | DONE | DROPPED
 
 ## Current phase
 
-P3: Sprint 1
+P4: Sprint 2
 
 ## Phases
 
@@ -29,21 +29,21 @@ Ended by date on 22 Nov. Outcome: case and team set up, interview round 1 proces
 
 Outcome: concept "Best of both worlds" with sprint questions Q3, Q1, Q5 (`docs/design-sprint/README.md`); prototype v1 built in React (`mariusaellingsen/Boligvelger_prototypev1`) strictly from the Miro sprint work, on purpose; tested by 4 people plus feedback from a property-development student (`docs/research/PrototypeV1Feedback.md`); Dokumentasjon 1 delivered 27 Nov [EXAM p. 1]. Group's reading: later iterations build mainly on tester feedback. Loose ends: the test didn't ask about pre-qualification, checkout or Min bolig (Q1, Q5 open); testers' new-build interest unknown; Must list, DoD, risk register and team agreement not agreed before Sprint 1.
 
-### P3: Sprint 1, 30 Nov–4 Dec [IN PROGRESS]
+### P3: Sprint 1, 30 Nov–4 Dec [DONE]
 
-Goal: first increment that meets the DoD, and **Dokumentasjon 2** submitted by **Fri 4 Dec 15:00** [req, EXAM p. 1]. Sprint goal set at planning on 30 Nov (agenda: `docs/meetings/04-2026-11-30-sprint1-planning.md`). The course provides no PO for any case; the group picks its own. Decided 30 Nov: rebuild the prototype from scratch, with advanced filters and sun in several views; epics and stories are in Scrumwise.
+Outcome: planning Tue 1 Dec (`docs/meetings/05-2026-12-01-sprint1-planning.md`); sprint goal = the epics Technical foundation (62158), Flow and navigation (62255), Advanced search and filter (62291) and Unit page (62316), 15 stories, 72 points; met (review, `docs/meetings/09-2026-12-04-sprint1-review.md`). Stand-ups 2–4 Dec (`06`–`08`), retro 4 Dec (`10-2026-12-04-sprint1-retrospective.md`): Marius Kristensen acts as vara-PO; retro commitments for Sprint 2 are refinement (MK) and keeping dependency chains with one person (ME). Dokumentasjon 2 was due Fri 4 Dec 15:00 [EXAM p. 1]; whether it was submitted is not recorded here.
+
+### P4: Sprint 2, 7–11 Dec [IN PROGRESS]
+
+Goal: next increment; apply retro actions from Sprint 1; **Dokumentasjon 3** by Fri 11 Dec 15:00, same content as Dok 2 [req, EXAM p. 2]. Planning held Mon 7 Dec (`docs/meetings/11-2026-12-07-sprint2-planning.md`). Sprint goal (minutes, paraphrased): a rudimentary full order flow so a user can find a unit and register interest, plus a comparison function and the main landing page with a 3D model of the building and its sun conditions. Sprint backlog at planning: 42 items, 198 points (`exports/2026-12-07-scrumwise-sprint2.csv`; Scrumwise is the source of truth). Includes pre-qualification, checkout, Min bolig and three user tests of 2 people each, so Q1 and Q5 can be tested this sprint.
 
 Steps:
-1. Mon 30 Nov, planning: PO stand-in, tester feedback, DoD, sprint week, risk register, product backlog and sprint backlog in Scrumwise, sprint goal (L2 pp. 26–30). Minutes needed for Dok 2.
-2. Every day: daily scrum; log time in Scrumwise (*Tid*); update the board and the hour-based burndown (L4 slides 14–17). Expect a flat start; split large stories and test early (L4 slide 17 notes).
-3. Before Fri 15:00: sprint review (L4 slides 22–25) and retrospective (L4 slide 45), both with minutes. The draft routine's Friday-afternoon slot is too late for the deadline.
-4. Compile Dok 2 as one PDF: team name and members, backlog at sprint end, sprint goals and whether met, burndown image, time-list image, planning + review + retro minutes [EXAM p. 1]. One member submits in Canvas.
+1. Every day: daily scrum; log time in Scrumwise (*Tid*); keep the board and burndown current (retro: update progress on long PBIs) (L4 slides 14–17).
+2. Midweek: deploy and run the user tests (64326, 63933, 64323, 64324); recruit people looking at new-build units (R3).
+3. Before Fri 15:00: sprint review (L4 slides 22–25) and retrospective (L4 slide 45), both with minutes.
+4. Compile Dok 3 as one PDF: team name and members, backlog at sprint end, sprint goals and whether met, burndown image, time-list image, planning + review + retro minutes [EXAM p. 2]. One member submits in Canvas.
 
-Done when: Dok 2 submitted, increment reviewed, retro actions recorded for Sprint 2.
-
-### P4: Sprint 2, 7–11 Dec [PLANNED]
-
-Goal: next increment; apply retro actions from Sprint 1; **Dokumentasjon 3** by Fri 11 Dec 15:00, same content as Dok 2 [req, EXAM p. 2]. [suggestion] Sprint goal: *"The buyer can register interest and be ready at salgsstart"* (interest, optional pre-qualification, quick checkout at salgsstart, Min bolig with updates; Q1 and Q5), plus test round 2.
+Done when: Dok 3 submitted, increment reviewed, retro actions recorded for Sprint 3.
 
 ### P5: Sprint 3 + submission, 14–18 Dec [PLANNED]
 

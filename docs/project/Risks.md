@@ -28,13 +28,13 @@ Owner = the Scrum role that holds the control. Names are added once the group as
 | ID | Type | Risk | Scrum control | Owner | Status | Last reviewed |
 | --- | --- | --- | --- | --- | --- | --- |
 | R1 | Financial (time) | Too much scope for three one-week sprints, especially 3D with sun (`docs/project/Proposal.md`) | Sprint goal and MoSCoW (`docs/design-sprint/Priorities.md`); after each sprint, check whether 3D still earns its place | PO | Open | — |
-| R2 | Financial (time) | Christmas exams and document deadlines (Dok 2 4 Dec, Dok 3 11 Dec) squeeze review and retro | Capacity per person at sprint planning; book review and retro times early | SM | Open | — |
+| R2 | Financial (time) | Christmas exams and document deadlines (Dok 2 4 Dec, Dok 3 11 Dec) squeeze review and retro | Capacity per person at sprint planning; book review and retro times early | SM | Open | 2026-12-04 |
 | R3 | Business | Testers aren't our target group (`docs/research/PrototypeV1Feedback.md`) | Recruit testers looking at new-build units for each Sprint Review test; pivot or persevere on the results | PO | Open | — |
-| R4 | Business | No external PO, so priorities drift and nobody represents the buyer | Internal PO stand-in with the final say on backlog order; show the increment to EIER AS if possible | PO | Open | — |
+| R4 | Business | No external PO, so priorities drift and nobody represents the buyer | Internal PO stand-in with the final say on backlog order: Marius Kristensen acts as vara-PO, because EIER AS is not available during the sprints; show the increment to EIER AS if possible | PO | Open | 2026-12-04 |
 | R5 | Business | Target users won't share income data for pre-qualification (C3 in `docs/design-sprint/README.md`) | Test it in the next round; keep pre-qualification optional | PO | Open | — |
-| R6 | Technical | Uneven React experience in the team | Pair programming; put a simple story first | Developers | Open | — |
+| R6 | Technical | Uneven React experience in the team | Pair programming; put a simple story first. Sprint 1: Bendik was given a pair-programming partner at planning; this turned out not to be needed, given AI-assisted implementation and detailed acceptance criteria (retro, 4 Dec) | Developers | Open | 2026-12-04 |
 | R7 | Technical | 3D/sun calculation may not be feasible in time | Timeboxed spike as its own backlog item | Developers | Open | — |
-| R8 | Technical | Rushed code breaks the prototype before review | Definition of Done covers testing and review by one other member | Developers | Open | — |
+| R8 | Technical | Rushed code breaks the prototype before review | Definition of Done requires a review by the PO (Marius Kristensen), who usually reviews the other members' work | Developers, PO | Open | 2026-12-04 |
 | R9 | Technical | Nobody studies UX/interaction design (`docs/project/Case.md`) | Share UX work across the team (T-shaped, [L1 pp. 23–24]) | Developers | Open | — |
 
 ## Routine
