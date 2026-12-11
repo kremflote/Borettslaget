@@ -25,6 +25,7 @@ Job: where the group stands **right now** and what to do next. Rewritten, not ap
 3. Fill in the missing parts of the planning minutes (acceptance criteria section, points, assignees) before they go into Dok 3.
 4. User tests run (64323, 64324, 63933): 3 real + 3 AI-simulated testers, compiled in `docs/research/Sprint2UserTests.md`. **Decided 11 Dec:** take forward U2 (find the 3D model), U4 (comparison, renamed "Sammenlign"), U5 (sun date), U7 (Min bolig preview, maybe a generated thumbnail once an interior-model PBI exists; not planned yet), U10 (browse intro), remember the map/3D toggle in local storage, and a simple outside 3D render on the unit page. Still to do: create these PBIs in Scrumwise; decide how to report the simulated tests; the way to Kjøp and the lånebevis result are fixed in later versions, so retest "ready to buy" end to end; recruit new-build seekers for Sprint 3 (R3).
 5. Review and retro with minutes, then submit Dokumentasjon 3 as one PDF by **Fri 11 Dec 15:00** (`docs/course/CourseReference.md` section 5).
+6. **Sprint 3 (14–18 Dec) is the last week**: final increment, a **leveransetest** run by the PO or a stand-in before the final report [LT p. 3], the result and process reports, the video and individual reflection notes [EXAM p. 2]. Plan per day in `docs/Timeline.md` P5; checklist, evidence map and test plan in `docs/project/FinalDelivery.md` (draft). Before Monday: decide who tests (EIER AS, another group, or the vara-PO) and book them; check the Wiseflow deadline.
 
 ## Open questions
 
@@ -35,4 +36,5 @@ Job: where the group stands **right now** and what to do next. Rewritten, not ap
 ## Known issues and gotchas
 
 - Repo is public: the textbook PDF and `docs/research/raw/` are git-ignored. Drive links are not copied into the repo. Think before committing case material, Scrumwise exports, or personal data.
-- The Design Sprint method comes from the group's Miro board, not from course material; exam requirements are still not supplied (S-001).
+- The Design Sprint method comes from the group's Miro board, not from course material. Exam brief (EXAM) and leveransetest slides (LT) are in `sources/`; report formats and the final deadline are still not supplied.
+- The example process report (EX) is another group's work: git-ignored, and an example only, not a template.

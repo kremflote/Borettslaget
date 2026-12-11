@@ -92,3 +92,11 @@ Status values: OPEN | APPLIED | REJECTED | DEFERRED
 - Change: record in minutes the group's approval of AI-simulated testers (Bendik's form says it was given), and decide how simulated tests are labelled in Dok 3. Also record a commit hash per test, as the form asks.
 - Why: 3 of 6 testers were simulated, and the approval isn't in any minutes in this repo. The tests ran on different versions, which produced conflicting O5 results.
 - Decision:
+
+### S-011 [OPEN] GAP
+
+- Found in: processing the leveransetest slides and example report, 2026-12-11
+- Target: `docs/meetings/`; `docs/project/FinalDelivery.md` section 2
+- Change: add the Sprint 2 review and retro minutes when held, and process the loose minutes in the repo root (`01. Des Sprint Planning.docx`, `02.`–`04. Des Daily Standup.docx`, `04. Des Sprint Review/Retrospective.docx`, `07. Des Sprint Planning.docx`): copy any not yet in `docs/meetings/` (the 2–4 Dec stand-ups may be missing), then remove the .docx files from the root.
+- Why: the process report needs every sprint's minutes [L4 slide 45], and loose files in the root risk being committed to the public repo.
+- Decision:

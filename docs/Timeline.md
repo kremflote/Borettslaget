@@ -47,4 +47,14 @@ Done when: Dok 3 submitted, increment reviewed, retro actions recorded for Sprin
 
 ### P5: Sprint 3 + submission, 14–18 Dec [PLANNED]
 
-Goal: final increment and testing; project result report, project process report and reflection video, each in its own submission flow; individual reflection note in Canvas/Wiseflow [EXAM p. 2]; shared reflection note (L1 p. 10); the case's concept presentation (CASE). Deadline "according to Wiseflow", not yet known; the brief has no process document for Sprint 3 (`docs/course/CourseReference.md` section 10).
+Goal: final increment and testing; project result report, project process report and reflection video, each in its own submission flow; individual reflection note in Canvas/Wiseflow [EXAM p. 2]; shared reflection note (L1 p. 10); the case's concept presentation (CASE). Deadline "according to Wiseflow", not yet known; the brief has no process document for Sprint 3 (`docs/course/CourseReference.md` section 10). New this week: a **leveransetest** run by the PO or a stand-in before the final report [req, LT p. 3]. Working checklist, evidence map and test plan: `docs/project/FinalDelivery.md` (draft).
+
+Steps (suggested order; owners not set):
+1. Mon: check the Wiseflow deadline and formats; decide who tests the leveransetest and book them (EIER AS, another group, or the vara-PO, stated in the docs) [LT pp. 3–4]; sprint planning with the leveransetest and the reports as sprint backlog items, and split anything estimated 8 or more [L2 p. 34].
+2. Mon–Tue: finish the increment; add the 11 Dec user-test PBIs; feature freeze early enough to write the test script.
+3. Tue–Wed: write the leveransetest script from Done items, dry-run it as a team, cut it to ~15 min [LT pp. 2, 4–5].
+4. Wed–Thu: run the leveransetest, note + / −, get PO approval [LT pp. 3, 5]; fix what you can and record what was fixed.
+5. All week, in parallel: draft the process report section by section using the evidence map; draft the result report; record the video once the product is frozen; each member writes their individual reflection note [EXAM p. 2].
+6. End of sprint: review and retro with minutes [L4 slide 45], then put the Sprint 3 story and the leveransetest into the process report; submit each part in its flow.
+
+Done when: every row in `FinalDelivery.md` section 1 is submitted.

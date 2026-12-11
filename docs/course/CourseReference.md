@@ -1,6 +1,6 @@
 # PRO203 Smidig prosjekt: Course Reference
 
-Last updated: 2026-11-30. Version: 2.1.
+Last updated: 2026-12-11. Version: 2.2.
 Job: source of truth for **course facts** (requirements, schedule, assessment, Scrum as taught). Facts about our own group and case live in `docs/project/`.
 
 This is a source-grounded synthesis, not an official assignment brief. Written in English, keeping useful Norwegian terms. References are physical, one-based page/slide positions in the files (not printed slide numbers). Labels: **[req]** a stated course requirement; **[lecture]** lecture teaching or example; **[interp]** our interpretation; **[suggestion]** practical advice, not required.
@@ -16,6 +16,8 @@ This is a source-grounded synthesis, not an official assignment brief. Written i
 | ES | `Essential_Scrum_Rubin.pdf` | Indexed only, see `EssentialScrum.md` | Course textbook (Rubin 2012). Gap-filler, not primary context |
 | CASE | `docs/project/Case.md` | Full text | Our case: Boligvelgeren (EIER AS) |
 | EXAM | `Prosjekteksamen i emnet PRO203 Smidig prosjekt h2025 bokmål nynorsk engelsk.pdf` | All pages; bokmål pp. 1–2 cited, English version read for wording | Exam brief H2026: Dokumentasjon 1–3, final submission, assessment criteria |
+| LT | `PRO203 - L5 Leveransetest.pdf` | All 6 pages (dated 9 Dec 2026, Eivind Brevik). The Wikipedia link on p. 2 was not opened | The delivery (acceptance) test in Sprint 3 |
+| EX | `Example - PRO-200 process report (anonymised).pdf` (git-ignored: another group's work) | All 21 pages | An earlier group's process report (PRO-200, 2019), shared as an example of what a report can look like. **Not a requirement or template** |
 
 ## 2. What the course emphasises (read this first)
 
@@ -30,6 +32,7 @@ This is a source-grounded synthesis, not an official assignment brief. Written i
 - Limit WIP; swarm to finish started work. [L2 pp. 15–16; L4 slide 9]
 - Review improves the product; retrospective improves the process. [L1 p. 33; L4 slide 20]
 - Exam project = Design Sprint + three one-week sprints. **A PDF process document is due every Friday at 15:00** through Sprint 2 (section 5). [EXAM pp. 1–2]
+- **Leveransetest (delivery/acceptance test) in Sprint 3**, before the final report: a step-by-step test script run by the PO or someone simulating the PO, max 30 min, + / − feedback, PO approval (section 5). [LT pp. 2–5]
 - Design Sprint method is not supplied by the course; ours came from the group's Miro board.
 - LeSS, SAFe and Scrum of Scrums are background topics; no requirement to adopt them. [L3 slides 26–31]
 
@@ -94,11 +97,30 @@ Each is **one PDF**, submitted by one member in Canvas, with the team name and a
 - Individual reflection note in its own flow (Canvas/Wiseflow). [EXAM p. 2]
 - Deadline according to Wiseflow. [EXAM p. 2]
 
+### Leveransetest (delivery test) [req, LT]
+
+An acceptance test, written as a point-by-point list the tester works through. [LT p. 2]
+- **Content:** all the functionality you have built, or the core functionality if you built a lot. Think about what to start with and a sensible flow through the test. [LT p. 2]
+- **When:** before the final report is submitted, in the last project week (Sprint 3). [LT p. 3]
+- **Who tests:** the PO if possible (book early), or a team member who simulates the PO; **say which in the documentation**. Another group may also act as PO, as in earlier sprint reviews. [LT pp. 3–4]
+- **Run:** note feedback as **+ and −**. You may fix errors and gaps after the test. [LT p. 3]
+- **Format:** can be printed in two copies, one for the tester and one for the person noting +/− and comments. Can be fully digital if attendance is a problem. [LT p. 4]
+- **Prepare:** writing the test takes time, and the group must have run through it itself beforehand. [LT p. 4]
+- **Length:** at most 30 minutes in total, the test itself about 15. Shorter is allowed; 5 minutes is better than nothing. [LT p. 5]
+- **Approval:** the PO should sign or approve the result, i.e. the copy with the test content and its results (+, −, comments). It is enough for the group to state that the PO approved. [LT p. 5]
+
+### Example report (EX) [lecture example, not a template]
+
+An anonymised process report from PRO-200 (2019: groups of 6–8, five sprints of one to two weeks, another case company). Outline: introduction (customer, problem statement, task, target group, vision, motivation) → about us → steering documents (risk plan, radar test of skills, group contract; full versions as appendices) → Design Sprint (ideas considered, why they were dropped) → one section per sprint (goal, what happened, PO/supervisor feedback, what changed next sprint; sprint documentation as appendices) → method (roles, sprint rhythm, each Scrum event, how the use of Scrum changed, reflection) → the road ahead (further development, what we learned, what we're pleased with, what we'd do differently) → conclusion → sources → appendices incl. prototype links. [EX pp. 2–3, 5, 21]
+- Its last sprint included the leveransetest, and it points to a separate result document for further development, matching the result/process split in EXAM p. 2. [EX pp. 13, 18]
+- Its reflections name concrete changes and why, e.g. moving the daily stand-up from 09:15 to 10:00 so late arrivals didn't hold up the others, and rewriting tasks as user stories. [EX pp. 16–17]
+- [interp] Weak spots not to copy: every sprint's appendix caption says "første sprint"; only three sources, one of them the textbook; "the burndown charts show we got better at estimating" is claimed without showing them. [EX pp. 9–13, 16, 21]
+
 Other stated requirements:
 - Retrospective notes/minutes for **every** sprint retrospective. [L4 slide 45]
 - The case company expects a clickable design prototype and/or working frontend prototype plus a short concept presentation. See `docs/project/Case.md`. [CASE]
 
-Not yet supplied: final submission date, formats/lengths of the final reports, rubric beyond the criteria above, video length, AI-use rules, a risk-assessment method, and whether Sprint 3 gets its own process document.
+Not yet supplied: final submission date, formats/lengths of the final reports, a required report outline (EX is only an example), rubric beyond the criteria above, video length, AI-use rules, a risk-assessment method, and whether Sprint 3 gets its own process document.
 
 ## 6. Scrum concepts
 
@@ -204,10 +226,13 @@ Pick the best-fitting row; if several fit, pick the higher. The time column is a
 | Sprint 3 documentation | EXAM gives Dokumentasjon 1–3 (Design Sprint, Sprint 1, Sprint 2); none for Sprint 3 | Interp: Sprint 3 is covered by the final process report. Keep the same records anyway |
 | Exam file name | File name says "h2025"; the text says H2026; the English heading says "PGR307" | Use the text (H2026, PRO203); likely leftovers in the name/heading [interp] |
 | PO provision | L1 p. 21 says the PO is the company contact or a delegated Kristiania assistant; per the user (30 Nov) the course has provided no PO for any case | Follow the user: the group picks its own PO (the SM can't be PO, L1 p. 22) |
+| Leveransetest tester | LT pp. 3–4 prefer the real PO; ours (EIER AS) is not available and the vara-PO (Marius Kristensen) is a team member | Allowed by LT p. 3 if stated in the documentation; booking EIER AS or another group is the stronger option [interp] |
+| Example vs this course | EX is PRO-200 (2019), five sprints, other rules | Use it for structure and tone only; EXAM and LT win where they differ |
 | Final reports | L1 p. 10 lists "written document"; EXAM p. 2 names two reports (result and process) plus a video | Follow EXAM |
 
 ## Change log
 
 - 2026-09-16, v1.0: Initial reference from L1, L2, L3.
+- 2026-12-11, v2.2: Added LT (leveransetest slides, 9 Dec) and EX (example process report, git-ignored); new subsections in section 5; two conflicts in section 10.
 - 2026-11-30, v2.1: Added EXAM (exam brief H2026): weekly Dokumentasjon 1–3, final submission, exam form; new conflicts in section 10.
 - 2026-10-13, v2.0: Moved to `docs/course/`; LLM instructions moved to `AGENTS.md`; merged `COURSE_GUIDE.md` (section 2); added L4 (sprint execution, progress charts, review, retrospective, retro-minutes requirement); added ES and CASE sources; trimmed duplicated detail.
