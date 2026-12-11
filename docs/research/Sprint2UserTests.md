@@ -86,13 +86,29 @@ Claude's reading [interp]: *find, compare and register interest* work for real u
 
 ## For the review: open items
 
-1. **Findings to PBIs.** Each form's AC says every finding becomes a PBI or is rejected with a reason. Bendik: done on paper, PBI IDs pending. Kaspar: proposed, IDs pending, AC box unticked. Peder: no decisions, results, ease, P1 SUS or background yet, so 63933's AC isn't met. Overlapping findings (U1–U9) could become one PBI each instead of one per form [suggestion]; see Suggested PBIs below.
+1. **Findings to PBIs.** Each form's AC says every finding becomes a PBI or is rejected with a reason. Bendik: done on paper, PBI IDs pending. Kaspar: proposed, IDs pending, AC box unticked. Peder: no decisions, results, ease, P1 SUS or background yet, so 63933's AC isn't met. Overlapping findings (U1–U9) could become one PBI each instead of one per form [suggestion]; see the group decision and draft PBIs below.
 2. **Simulated testers.** Half the data is AI-simulated. Decide how to label it in Dok 3 and whether Sprint 3 repeats the simulated-only findings (U5, U6) with real users, as Bendik's form recommends.
 3. **Same version.** Record which commit each test ran on, and merge 63918 before the next test so O5 can be tested end to end.
 4. **Target group (R3).** Of the 3 real testers, K2 is a first-time buyer planning to buy; K1 isn't buying; P1's background is unknown. None is stated to be looking at new-build units.
 5. Q1 (Tesla-easy) and Q5 (keep buyers updated) from `docs/design-sprint/Goals.md` were now partly tested: checkout and Min bolig were reached, but via the demo switches.
 
-## Suggested PBIs (draft by Claude, not agreed)
+## Group decision: findings taken forward (11 Dec)
+
+Reported by the user on 11 Dec: the group goes further with these findings, "somewhat modified". The modifications are the group's own words, lightly edited. The draft PBI numbers refer to Claude's draft below.
+
+| Theme | Finding (raised by; form IDs) | What the group will do | Draft PBI |
+| --- | --- | --- | --- |
+| U2 | 3D model / facade hard to find on the landing page (K1, P1, B2*; K-F2, P-F5) | Taken forward as found: a button to it, or start on the facade | 2 |
+| U4 | Comparison liked but hard to find and read (K1, K2, P2*; K-F4, K-F7, P-F6) | Taken forward; **rename the page to "Sammenlign"** | 4, 5, 63897 |
+| U5 | Sun date fixed at 10 May; time slider hard to set to 18:00 (B1*, B2*, P2*; B-F3, P-F8) | Taken forward as found | 10 |
+| U7 | Min bolig unclear: units hard to tell apart, wants a preview (K2, P2*; K-F6, K-F8, P-F7) | Taken forward; **maybe a generated thumbnail of each unit, after the interior-model PBI** | 6 |
+| U10 | Intro slideshow can't be browsed by hand (K1, P1; K-F1) | Taken forward as found | 9 |
+| – | Going back resets the project page to the map, not the 3D model (K2; K-F5) | **Remember the selected toggle in local storage** | 3 |
+| – | Show where the unit is in the building (P1) | **A simple 3D render of the building from outside on the unit page** | 13 |
+
+Not on the group's list, and not stated as rejected: U1 (way to Kjøp), U3 (no result after lånebevis), U6 (priority), U8 (purchase receipt), U9 (tilvalg pictures), the U7 parts about "Ledig" status and the receipt after withdrawal, neighbouring buildings, consent texts, design, EIER, and the real-user retest (16). Several of these are existing Sprint 2 items (63918, 63921, 63925, 63928, 64581) that may simply be unfinished; Scrumwise shows their status. New PBI IDs: not yet reported.
+
+## Claude's draft PBIs (input to the decision above)
 
 These are written in the backlog's own style, for the group and PO to accept, change or reject at the review. They are checked against the Sprint 2 export (`exports/2026-12-07-scrumwise-sprint2.csv`). That export is from 7 Dec, so it doesn't show what got done; Scrumwise is the source of truth. Estimates are left to the team. The order is a suggestion [interp]: grade first, then how many **real** testers hit it.
 
