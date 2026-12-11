@@ -47,14 +47,14 @@ Done when: Dok 3 submitted, increment reviewed, retro actions recorded for Sprin
 
 ### P5: Sprint 3 + submission, 14–18 Dec [PLANNED]
 
-Goal: final increment and testing; project result report, project process report and reflection video, each in its own submission flow; individual reflection note in Canvas/Wiseflow [EXAM p. 2]; shared reflection note (L1 p. 10); the case's concept presentation (CASE). Deadline "according to Wiseflow", not yet known; the brief has no process document for Sprint 3 (`docs/course/CourseReference.md` section 10). New this week: a **leveransetest** run by the PO or a stand-in before the final report [req, LT p. 3]. Working checklist, evidence map and test plan: `docs/project/FinalDelivery.md` (draft).
+Goal: final increment, a **leveransetest** [req, LT p. 3], and the final submission on **Fri 18 Dec** [RP p. 4]: result report and process report (separate PDFs), group reflection note and video in Wiseflow; individual reflection notes in Canvas [RP pp. 4–8]. Rules: `docs/course/CourseReference.md` section 5. Checklist, evidence maps, test and video plan: `docs/project/FinalDelivery.md` (draft). No process document for Sprint 3; it goes into the process report.
 
-Steps (suggested order; owners not set):
-1. Mon: check the Wiseflow deadline and formats; decide who tests the leveransetest and book them (EIER AS, another group, or the vara-PO, stated in the docs) [LT pp. 3–4]; sprint planning with the leveransetest and the reports as sprint backlog items, and split anything estimated 8 or more [L2 p. 34].
-2. Mon–Tue: finish the increment; add the 11 Dec user-test PBIs; feature freeze early enough to write the test script.
-3. Tue–Wed: write the leveransetest script from Done items, dry-run it as a team, cut it to ~15 min [LT pp. 2, 4–5].
-4. Wed–Thu: run the leveransetest, note + / −, get PO approval [LT pp. 3, 5]; fix what you can and record what was fixed.
-5. All week, in parallel: draft the process report section by section using the evidence map; draft the result report; record the video once the product is frozen; each member writes their individual reflection note [EXAM p. 2].
-6. End of sprint: review and retro with minutes [L4 slide 45], then put the Sprint 3 story and the leveransetest into the process report; submit each part in its flow.
+Steps (suggested; owners not set). The deadline is Friday, so the sprint's review and retro have to happen by Thursday:
+1. **Mon 14:** sprint planning with the leveransetest, both reports, both reflection notes and the video as sprint backlog items, each with an owner; split anything estimated 8 or more [L2 p. 34]. Book the leveransetest tester (EIER AS, another group, or the vara-PO, stated in the docs) [LT pp. 3–4]. Check the deadline time in Wiseflow. Agree what the AI declaration says [RP p. 4].
+2. **Mon–Tue:** finish the increment, including the user-test PBIs chosen 11 Dec. **Feature freeze Tue evening** [suggestion]. Start the process report now: sections 1–2 can be written from existing docs.
+3. **Tue–Wed:** write the leveransetest script from Done items, dry-run it, cut it to ~15 min [LT pp. 2, 4–5]. Run it Wed; note + / −; get PO approval [LT pp. 3, 5]. Fix what you can.
+4. **Wed–Thu:** write the result report (solution, leveransetest, own assessment, described appendices) [RP p. 5]. Plan and record the video: 15–20 min, 8–10 min demo, product and process, everyone takes part [RP p. 8].
+5. **Thu 17:** sprint review and retro with minutes [L4 slide 45]; group reflection note (≥ 400 words) [RP p. 7]. Each member writes their own note (≥ 150 words) [RP p. 7].
+6. **Fri 18:** final pass on both reports (table of contents, reference list, AI declaration, citations to course material) [RP p. 4]; submit the reports, video and group note in Wiseflow; everyone submits their individual note in Canvas.
 
 Done when: every row in `FinalDelivery.md` section 1 is submitted.

@@ -24,7 +24,7 @@ This setup is LLM-agnostic: any assistant pointed at this repo should follow thi
 | `docs/project/SprintRoutine.md` | Draft: our sprint week and event timeboxes |
 | `docs/project/Risks.md` | Draft: risk method (scrum.org article) and risk register |
 | `docs/project/Architecture.md` | Draft: prototype and target architecture, domain model |
-| `docs/project/FinalDelivery.md` | Draft: final-week checklist, process-report evidence map, leveransetest plan |
+| `docs/project/FinalDelivery.md` | Draft: final-submission checklist, evidence maps for both reports, leveransetest and video plan |
 | `docs/design-sprint/` | Design Sprint output: goals, sprint questions, HMWs, storyboard, prototype scope, wireframes, models. Start at its `README.md` |
 | `docs/research/` | User research: interview guide, anonymised findings, prototype v1 test feedback, Sprint 2 user tests. `raw/` is git-ignored (personal data) |
 | `docs/meetings/` | Meeting minutes, copied verbatim (main copy on Drive) |

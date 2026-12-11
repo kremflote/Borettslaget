@@ -1,6 +1,6 @@
 # PRO203 Smidig prosjekt: Course Reference
 
-Last updated: 2026-12-11. Version: 2.2.
+Last updated: 2026-12-11. Version: 2.3.
 Job: source of truth for **course facts** (requirements, schedule, assessment, Scrum as taught). Facts about our own group and case live in `docs/project/`.
 
 This is a source-grounded synthesis, not an official assignment brief. Written in English, keeping useful Norwegian terms. References are physical, one-based page/slide positions in the files (not printed slide numbers). Labels: **[req]** a stated course requirement; **[lecture]** lecture teaching or example; **[interp]** our interpretation; **[suggestion]** practical advice, not required.
@@ -17,12 +17,14 @@ This is a source-grounded synthesis, not an official assignment brief. Written i
 | CASE | `docs/project/Case.md` | Full text | Our case: Boligvelgeren (EIER AS) |
 | EXAM | `Prosjekteksamen i emnet PRO203 Smidig prosjekt h2025 bokmål nynorsk engelsk.pdf` | All pages; bokmål pp. 1–2 cited, English version read for wording | Exam brief H2026: Dokumentasjon 1–3, final submission, assessment criteria |
 | LT | `PRO203 - L5 Leveransetest.pdf` | All 6 pages (dated 9 Dec 2026, Eivind Brevik). The Wikipedia link on p. 2 was not opened | The delivery (acceptance) test in Sprint 3 |
+| RP | `PRO203 - L6 Rapportskriving og muntlig presentasjon.pdf` | All 12 pages (Eivind Brevik). Library links on pp. 2–3, the AI declaration link on p. 4 and the techradar link on p. 11 were not opened | Final submission: deadline, formal requirements, assessment criteria, outlines of both reports, reflection notes, video |
 | EX | `Example - PRO-200 process report (anonymised).pdf` (git-ignored: another group's work) | All 21 pages | An earlier group's process report (PRO-200, 2019), shared as an example of what a report can look like. **Not a requirement or template** |
 
 ## 2. What the course emphasises (read this first)
 
 - **Process weighs most:** ~50% process, 30% result, 20% presentation. Be able to explain decisions, collaboration, risks and improvements, not just the product. [L1 p. 10]
 - **Keep evidence as you go** for the shared and individual reflection notes. [suggestion]
+- **Final submission Fri 18 Dec 2026**: result report and process report (separate PDFs), group reflection note and video in Wiseflow; individual reflection notes in Canvas. Reports are graded on use of course theory and concepts, practical relevance, several properly cited sources, structure and formal requirements, and must include an AI-use declaration (section 5). [RP pp. 4–8]
 - **Scrumwise and version control use are explicitly assessed.** [L1 p. 10]
 - **Retrospective notes/minutes must be submitted for every sprint retrospective.** [req, L4 slide 45]
 - Work across disciplines (T-shaped); don't only pick tasks from your own programme. Reflections on knowledge sharing and learning "will be well received in the final report". [L1 pp. 23–24; L3 slide 25; L4 slide 12]
@@ -59,9 +61,9 @@ This is a source-grounded synthesis, not an official assignment brief. Written i
 | 23–27 Nov | Design Sprint | Exam project starts; Dokumentasjon 1 due Fri 27 Nov 15:00 [EXAM p. 1] |
 | 30 Nov–4 Dec | Sprint 1 | Dokumentasjon 2 due Fri 4 Dec 15:00 [EXAM p. 1] |
 | 7–11 Dec | Sprint 2 | Dokumentasjon 3 due Fri 11 Dec 15:00 [EXAM p. 2] |
-| 14–18 Dec | Sprint 3 | Submission |
+| 14–18 Dec | Sprint 3 | Submission **18 Dec** [RP p. 4] |
 
-The final submission deadline is "according to Wiseflow" [EXAM p. 2]; no date is given in the brief. No exact October registration deadline is given. Do not infer them.
+Final submission date: 18 Dec 2026 [RP p. 4], confirmed by the user (11 Dec). No time of day is given; check Wiseflow. No exact October registration deadline is given; don't infer it.
 
 ### Group composition and registration
 
@@ -93,9 +95,34 @@ Each is **one PDF**, submitted by one member in Canvas, with the team name and a
 
 ### Final submission [req]
 
-- Project result report, project process report and reflection video of the solution go in their own submission flow; details "given in the course". [EXAM p. 2]
-- Individual reflection note in its own flow (Canvas/Wiseflow). [EXAM p. 2]
-- Deadline according to Wiseflow. [EXAM p. 2]
+The exam brief only names the parts [EXAM p. 2]; the details are in RP.
+
+**Formal requirements (reports):** due **18 Dec 2026**, PDF, no word limit ("good, precise descriptions"). Each must contain an **AI-use self-declaration (egenerklæring om bruk av KI)**, a table of contents and a reference list at the end. [RP p. 4]
+
+**Assessment criteria (reports):** [RP p. 4]
+- *Faglig innhold:* use the curriculum's theories and concepts in the right context, and discuss problems with them.
+- *Praktisk relevans:* show the theory applied to and understood through practical examples.
+- *Kildebruk:* several sources, cited by the current rules (library pages list APA, Chicago, Vancouver, IEEE and Zotero [RP p. 3]; no style is mandated).
+- *Hensiktsmessig struktur* and *overholder formelle krav*.
+
+**Part 1, result report (prosjektresultat), own PDF:** [RP p. 5]
+1. Description of the solution: functional, visual, technical; how to find it if it is available; how to build it from the source code (to be attached), with development-environment requirements.
+2. Result of the leveransetest: a description, with the test itself as an appendix.
+3. Own assessment of the result: what the group is pleased with, what could be better; "this is where you show insight and understanding".
+4. Appendices: the solution (source code etc.), the leveransetest, and other artefacts (sketches, analyses, prototypes, user research, communication strategies), each **described** and attached.
+
+**Part 2, process report (prosjektrapport), own PDF:** [RP p. 6]
+1. Introduction: the assignment, vision, what you set out to achieve, target group, other thoughts.
+2. Iterations: the Design Sprint's main achievements, with images (fuller description as an appendix); a short description of each Scrum sprint, mostly from the sprint summaries.
+3. Process: how you used Scrum, how that changed, the choices you made, **where you deviated from recommendations and why**, reflections on the process. Refer to and attach backlogs, burndown charts, user stories, DoD, git use, time use etc.
+4. The road ahead.
+
+**Part 3, reflection notes:** [RP p. 7]
+- *Group note:* communication (good/bad), division of work, how far the solution reflects your current skills, what you'd do differently next project, the three most important things learned, other. **Min. 400 words. One member submits for the group in Wiseflow.**
+- *Individual note:* in its own **Canvas** flow, **not Wiseflow**, one per student. A reflection, not a list of what the group did; examiners can often "read" from it who took part and contributed. What was good about the group, what could be better, what was positive for you, what you'll improve next project, other. **Min. 150 words.**
+
+**Part 4, video presentation:** submitted in Wiseflow with the reports. About **15–20 min**, including a **demo of about 8–10 min**; present both the product and the process (your use of Scrum); the solution must be demonstrated; everyone should take part, in a format you choose. [RP p. 8]
+- Tips [lecture]: plan before recording; plan the demo carefully; be creative; **it is not a pitch**; the audience is the examiners, not the case company; don't lose the big picture: what did you make and how. Zoom can record with everyone present; use an editing tool. [RP pp. 9–11]
 
 ### Leveransetest (delivery test) [req, LT]
 
@@ -120,7 +147,7 @@ Other stated requirements:
 - Retrospective notes/minutes for **every** sprint retrospective. [L4 slide 45]
 - The case company expects a clickable design prototype and/or working frontend prototype plus a short concept presentation. See `docs/project/Case.md`. [CASE]
 
-Not yet supplied: final submission date, formats/lengths of the final reports, a required report outline (EX is only an example), rubric beyond the criteria above, video length, AI-use rules, a risk-assessment method, and whether Sprint 3 gets its own process document.
+Not yet supplied: time of day for the 18 Dec deadline, the content of the AI declaration form (link on RP p. 4 not opened), a risk-assessment method, and whether Sprint 3 gets its own process document (RP has none).
 
 ## 6. Scrum concepts
 
@@ -221,18 +248,24 @@ Pick the best-fitting row; if several fit, pick the higher. The time column is a
 | Displaced speaker notes | L3 slides 2–6 | Attribute separately |
 | Contact address | L1 `nicolai.kjaernes@grundergarasjen.no`; L2 `nicolai@gründergarasjen.no`; L3 `nicolai@grundergarasjen.no` | Verify before use |
 | Retro length | L4 slide 30 gives 90 min for a two-week sprint; our sprints are one week | Scale down [interp]; no course figure for one-week sprints |
-| Dates and detailed requirements | L1 pp. 6, 9–10; EXAM pp. 1–2 | Weekly document deadlines now given in EXAM. Final submission date still open (Wiseflow) |
-| Final submission | L1 p. 6 puts "Submission" in Sprint 3 (14–18 Dec); EXAM p. 2 says "according to Wiseflow" and names no date | Treat the date as unknown; check Wiseflow |
-| Sprint 3 documentation | EXAM gives Dokumentasjon 1–3 (Design Sprint, Sprint 1, Sprint 2); none for Sprint 3 | Interp: Sprint 3 is covered by the final process report. Keep the same records anyway |
+| Dates and detailed requirements | L1 pp. 6, 9–10; EXAM pp. 1–2; RP p. 4 | Weekly deadlines in EXAM; final date in RP |
+| Final submission | L1 p. 6 puts "Submission" in Sprint 3; EXAM p. 2 says "according to Wiseflow"; RP p. 4 gives 18 Dec 2026 | Resolved: 18 Dec (RP, confirmed by the user 11 Dec). Time of day still unknown |
+| Individual reflection flow | EXAM p. 2 says "Canvas/Wiseflow"; RP p. 7 says Canvas, **not** Wiseflow | Follow RP (later, more specific) |
+| Shared reflection note | L1 p. 10 lists it under process; EXAM doesn't name it; RP p. 7 makes it a separate group note in Wiseflow | Follow RP; the user confirms reflections are delivered separately from the reports (11 Dec) |
+| Leveransetest placement | EX puts it in the process report; RP p. 5 puts it in the result report | Follow RP |
+| Report outline | EX's outline differs from RP pp. 5–6 | RP is the required outline; EX only for tone and depth |
+| Concept presentation | CASE expects a short concept presentation for the company; RP p. 10 says the video is not a pitch and its audience is the examiners | Treat them as two different things [interp]; the exam video comes first |
+| Sprint 3 documentation | EXAM gives Dokumentasjon 1–3; none for Sprint 3; RP adds none | Interp: Sprint 3 is covered in the process report. Keep the same records anyway |
 | Exam file name | File name says "h2025"; the text says H2026; the English heading says "PGR307" | Use the text (H2026, PRO203); likely leftovers in the name/heading [interp] |
 | PO provision | L1 p. 21 says the PO is the company contact or a delegated Kristiania assistant; per the user (30 Nov) the course has provided no PO for any case | Follow the user: the group picks its own PO (the SM can't be PO, L1 p. 22) |
 | Leveransetest tester | LT pp. 3–4 prefer the real PO; ours (EIER AS) is not available and the vara-PO (Marius Kristensen) is a team member | Allowed by LT p. 3 if stated in the documentation; booking EIER AS or another group is the stronger option [interp] |
 | Example vs this course | EX is PRO-200 (2019), five sprints, other rules | Use it for structure and tone only; EXAM and LT win where they differ |
-| Final reports | L1 p. 10 lists "written document"; EXAM p. 2 names two reports (result and process) plus a video | Follow EXAM |
+| Final reports | L1 p. 10 lists "written document"; EXAM p. 2 names two reports (result and process) plus a video; RP pp. 5–8 details them | Follow RP |
 
 ## Change log
 
 - 2026-09-16, v1.0: Initial reference from L1, L2, L3.
+- 2026-12-11, v2.3: Added RP (report writing and oral presentation): deadline 18 Dec, formal requirements, assessment criteria, report outlines, reflection notes, video; resolved the deadline conflict, added five more.
 - 2026-12-11, v2.2: Added LT (leveransetest slides, 9 Dec) and EX (example process report, git-ignored); new subsections in section 5; two conflicts in section 10.
 - 2026-11-30, v2.1: Added EXAM (exam brief H2026): weekly Dokumentasjon 1–3, final submission, exam form; new conflicts in section 10.
 - 2026-10-13, v2.0: Moved to `docs/course/`; LLM instructions moved to `AGENTS.md`; merged `COURSE_GUIDE.md` (section 2); added L4 (sprint execution, progress charts, review, retrospective, retro-minutes requirement); added ES and CASE sources; trimmed duplicated detail.
