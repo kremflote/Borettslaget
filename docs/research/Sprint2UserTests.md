@@ -86,8 +86,109 @@ Claude's reading [interp]: *find, compare and register interest* work for real u
 
 ## For the review: open items
 
-1. **Findings to PBIs.** Each form's AC says every finding becomes a PBI or is rejected with a reason. Bendik: done on paper, PBI IDs pending. Kaspar: proposed, IDs pending, AC box unticked. Peder: no decisions, results, ease, P1 SUS or background yet, so 63933's AC isn't met. Overlapping findings (U1–U9) could become one PBI each instead of one per form [suggestion].
+1. **Findings to PBIs.** Each form's AC says every finding becomes a PBI or is rejected with a reason. Bendik: done on paper, PBI IDs pending. Kaspar: proposed, IDs pending, AC box unticked. Peder: no decisions, results, ease, P1 SUS or background yet, so 63933's AC isn't met. Overlapping findings (U1–U9) could become one PBI each instead of one per form [suggestion]; see Suggested PBIs below.
 2. **Simulated testers.** Half the data is AI-simulated. Decide how to label it in Dok 3 and whether Sprint 3 repeats the simulated-only findings (U5, U6) with real users, as Bendik's form recommends.
 3. **Same version.** Record which commit each test ran on, and merge 63918 before the next test so O5 can be tested end to end.
 4. **Target group (R3).** Of the 3 real testers, K2 is a first-time buyer planning to buy; K1 isn't buying; P1's background is unknown. None is stated to be looking at new-build units.
 5. Q1 (Tesla-easy) and Q5 (keep buyers updated) from `docs/design-sprint/Goals.md` were now partly tested: checkout and Min bolig were reached, but via the demo switches.
+
+## Suggested PBIs (draft by Claude, not agreed)
+
+These are written in the backlog's own style, for the group and PO to accept, change or reject at the review. They are checked against the Sprint 2 export (`exports/2026-12-07-scrumwise-sprint2.csv`). That export is from 7 Dec, so it doesn't show what got done; Scrumwise is the source of truth. Estimates are left to the team. The order is a suggestion [interp]: grade first, then how many **real** testers hit it.
+
+### A. Finish or fix existing items (no new PBI)
+
+| Item | What the tests showed | Suggested change |
+| --- | --- | --- |
+| **63918** Get a result and withdraw consent | P1 and P2* got stuck after uploading the lånebevis: no button onward, no result (U3, P-F1, grade 4). Bendik's branch had it; main didn't | Merge it before the next test. Add an AC: "After uploading the lånebevis, a clear button sends it, and the page shows what happens next." |
+| **63928** See my status | P2* saw "Ledig" in Min bolig instead of "Interesse meldt" (P-F7). The AC already asks for status | Treat as a bug against the existing AC |
+| **63925** Get a receipt | The purchase receipt only says "kommer snart" (U8, P-F3) | Finish to its AC |
+| **64581** Create pictures for tilvalg / **63922** | No pictures on tilvalg (U9, P1 + P2*; also the v1 expert) | Finish to its AC |
+| **63897** Clear "Remove" button | Two "Fjern" buttons that do different things confused P2* (P-F6) | Add an AC: labels say what they remove: "Fjern fra sammenligning" and "Fjern fra favoritter" |
+
+### B. New PBIs
+
+**Must, before the next user test**
+
+1. **Clear way to Kjøp when sales open** (U1; B-F2, P-F2; K1, P1, B1*, B2*, P2*)
+   As a pre-qualified buyer, I want to find Kjøp where I look for it when sales open, so that I can buy without help.
+   AC: When sales are open and I'm pre-qualified, Min bolig shows a Kjøp button on each unit I can buy, at the top of the page. The unit page shows Kjøp next to my interest. Before salgsstart, both places show the opening date and what I still need (pre-qualified yes/no). The header shows when sales are open, with a link to Min bolig.
+   Note: relates to 64511 (moves Kjøp out of the Velg bolig timeline). Testers looked for Kjøp in the status bar, so check that 64511 doesn't make it harder to find.
+
+2. **Find the 3D model from the top of the landing page** (U2; K-F2, P-F5; K1, P1, B2*)
+   As a buyer, I want to reach the building model straight from the top of the page, so that I can start picking units at once.
+   AC: A visible button above the fold jumps to the 3D model and facade. The project page opens on the facade tab, not the area map (P1). The facade's units look clickable (B2*).
+
+3. **Remember the view on the project page** (K-F5; K2)
+   As a buyer, I want the project page to open where I left it, so that I don't lose my place after looking at a unit.
+   AC: After going back from a unit page, the project page shows the same tab (map, 3D or facade) and camera angle as before.
+   Could be merged with 2.
+
+**Should**
+
+4. **Make the comparison easy to find** (U4; K-F4; K1)
+   As a buyer, I want to find the comparison from anywhere, so that I can use it without help.
+   AC: The menu has an item named "Sammenlign" (or "Favoritter og sammenligning") showing how many units are saved. After I tap the heart, a short message links to the comparison.
+
+5. **Show which unit each comparison column is** (U4; K-F7; K2)
+   As a buyer, I want to see at a glance which unit each column is, so that I don't mix them up.
+   AC: Each column header shows the unit ID, floor, direction and a small floor-plan or facade thumbnail. The header stays visible when I scroll.
+
+6. **Unit preview in Min bolig** (U7; K-F6; K2)
+   As a buyer, I want a small preview of each unit in Min bolig, so that I can tell them apart.
+   AC: Each unit shows a floor-plan thumbnail or image, floor, size, price and my status (interest, pre-qualified, bought).
+   Could go into 63928 as an AC instead.
+
+7. **Show withdrawn interests** (U7; K-F8; K2)
+   As a buyer, I want to see which interests I have withdrawn, so that I know what is still active.
+   AC: Min bolig marks withdrawn units with the date. The original receipt is kept as a record of what was sent, with a note that one or more interests were later withdrawn.
+
+8. **Neighbouring buildings don't hide the block** (K-F3; K1)
+   As a buyer, I want neighbouring buildings out of the way in the 3D model, so that I can see every side of the block.
+   AC: Neighbouring buildings turn transparent when they are between the camera and the block, or can be hidden with a toggle.
+
+9. **Browse the intro images by hand** (U10; K-F1; K1, P1)
+   As a buyer, I want to go forward and back through the intro images, so that I can look longer at one without waiting.
+   AC: Arrows and clickable dots, plus swipe on mobile. Auto-play pauses when I use them.
+   Note: 63938 asks for an intro that runs by itself (v1 tester T2). This adds manual control; it doesn't replace auto-play.
+
+**Could, or confirm with real users first** (raised only by simulated testers, or by one tester)
+
+10. **Choose the date for the sun** (U5; B-F3, P-F8; B1*, B2*, P2*)
+    As a buyer, I want to choose the date or season for the sun, so that I can check a summer evening or a winter morning.
+    AC: A season choice (for example winter, spring, summer, autumn, each with a set date) or a date picker. All sun views use it, and the date shown matches. The time slider snaps to whole and half hours.
+    Note: all three real testers did O2 without help, so confirm the need before building.
+
+11. **Prioritise interests** (U6; B-F1, P-F7; B1*, B2*, P2*)
+    As a buyer, I want to rank the units I register interest in, so that the seller knows which one I want most.
+    AC: I can change the order of units in the registration. The receipt and Min bolig show the order (1, 2, 3). Withdrawing one keeps the others' order.
+    **Product decision needed first:** no PBI in the backlog includes priority, but test task O4 asked for it. Does priority affect who gets a unit? The 24 Nov decision is direct purchase, not ansiennitet. If priority affects nothing, remove it from the test task instead.
+
+12. **Shorter consent texts** (B-F5; B2*, grade 1)
+    As a buyer, I want a short summary of each consent with details on request, so that I can decide quickly.
+    AC: Each consent opens with one or two lines (what, why, who sees it); the full text expands. The 63916 AC stays.
+
+13. **Show the unit's place in the building on the unit page** (P1, extra comment)
+    As a buyer, I want to see where the unit sits in the building while I look at it, so that I can picture it.
+    AC: The unit page has a small facade or 3D view with the unit highlighted.
+
+14. **Softer visual design** (P1, extra comment)
+    As a buyer, I want a more inviting site, so that it feels like a finished product.
+    AC to be set by the group (for example softer lines, colour, spacing). Fits with the Tailwind work (64337, 64338).
+
+15. **Say who EIER is** (P2*): a short "Selges av EIER" line with one sentence in the header or footer. Small; could go into 63938.
+
+**Process: next user test** (from open items 2–4)
+
+16. **User test with real buyers** (like 63933)
+    As the team, we want real buyers to retest what only simulated testers found, so that we know whether to build it.
+    AC: Two real people, at least one looking at new-build units (R3). Every test runs on the same recorded commit, with 63918 merged. The test lead sets the demo switches between O5 and O6, as the form says. Tasks cover the sun date (10) and priority (11, if kept). Each finding becomes a PBI or is rejected with a reason.
+
+### C. Not suggested as PBIs
+
+| Finding | Why |
+| --- | --- |
+| K-F9, B-F6: demo panel is confusing | Rejected in the forms: it's the test lead's tool. Fix the test script instead (see 16) |
+| B-F4: task asks for a "testkort" | Rejected in the form: fix the task text, not the page |
+| K-F10: compare prices outside the building | Rejected in the form: needs real market data; one tester, who isn't buying |
+| P1: short time between salgsstart and completion | A mock-data value (64056), not a feature. Check the dates in the mock data |
