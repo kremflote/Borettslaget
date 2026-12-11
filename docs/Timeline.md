@@ -39,7 +39,7 @@ Goal: next increment; apply retro actions from Sprint 1; **Dokumentasjon 3** by 
 
 Steps:
 1. Every day: daily scrum; log time in Scrumwise (*Tid*); keep the board and burndown current (retro: update progress on long PBIs) (L4 slides 14–17).
-2. Midweek: deploy and run the user tests (64326, 63933, 64323, 64324); recruit people looking at new-build units (R3).
+2. Midweek: deploy and run the user tests (64326, 63933, 64323, 64324); recruit people looking at new-build units (R3). Run around 10 Dec: 3 real and 3 AI-simulated testers, findings in `docs/research/Sprint2UserTests.md`; no tester was stated to be looking at new-build units.
 3. Before Fri 15:00: sprint review (L4 slides 22–25) and retrospective (L4 slide 45), both with minutes.
 4. Compile Dok 3 as one PDF: team name and members, backlog at sprint end, sprint goals and whether met, burndown image, time-list image, planning + review + retro minutes [EXAM p. 2]. One member submits in Canvas.
 

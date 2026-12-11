@@ -1,6 +1,6 @@
 # Status
 
-Last updated: 2026-12-07, start of Sprint 2 (P4). Sprint 1 goal met (review 4 Dec); Sprint 2 planned 7 Dec.
+Last updated: 2026-12-11, end of Sprint 2 (P4): user tests compiled. Sprint 1 goal met (review 4 Dec); Sprint 2 planned 7 Dec.
 Job: where the group stands **right now** and what to do next. Rewritten, not appended; keep under ~100 lines.
 
 ## Current state
@@ -23,7 +23,7 @@ Job: where the group stands **right now** and what to do next. Rewritten, not ap
 1. Run Sprint 2 by the retro commitments: refinement and acceptance criteria before starting work (MK); dependency chains with one person (ME); move cards and log time as you go so the burndown is accurate (`docs/meetings/10-2026-12-04-sprint1-retrospective.md`).
 2. Check the sprint scope against Sprint 1: 198 points is almost three times the 72 delivered, and 13 items are estimated 8, which L2 p. 34 marks as a size to split [L2 p. 34] (R1 in `docs/project/Risks.md`). Interpretation by Claude, not a group decision.
 3. Fill in the missing parts of the planning minutes (acceptance criteria section, points, assignees) before they go into Dok 3.
-4. User tests this sprint (64326 deploy, then 63933, 64323, 64324): cover pre-qualification, checkout and Min bolig (Q1, Q5), with people looking at new-build units (R3).
+4. User tests run (64323, 64324, 63933): 3 real + 3 AI-simulated testers, compiled in `docs/research/Sprint2UserTests.md`. At the review: turn the findings into PBIs (Peder's form is incomplete), decide how to report the simulated tests, merge 63918 so "ready to buy" can be tested end to end, and recruit new-build seekers for Sprint 3 (R3).
 5. Review and retro with minutes, then submit Dokumentasjon 3 as one PDF by **Fri 11 Dec 15:00** (`docs/course/CourseReference.md` section 5).
 
 ## Open questions

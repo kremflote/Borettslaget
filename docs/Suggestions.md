@@ -84,3 +84,11 @@ Status values: OPEN | APPLIED | REJECTED | DEFERRED
 - Change: decide whether the raw Miro export (CSV 35 KB, PDF 5 MB) goes in the repo, e.g. `sources/design-sprint/`.
 - Why: it is the source for `docs/design-sprint/`. The CSV holds only sticky-note text and member initials; the PDF holds template stock photos and a photo of people at a whiteboard, which may not be ours to publish in a public repo. Not committed for now.
 - Decision: PDF not committed (group, 24 Nov: the icebreaker section with member photos isn't needed). CSV still open.
+
+### S-010 [OPEN] GAP
+
+- Found in: compiling the Sprint 2 user tests, 2026-12-11
+- Target: `docs/research/Sprint2UserTests.md`; meeting minutes
+- Change: record in minutes the group's approval of AI-simulated testers (Bendik's form says it was given), and decide how simulated tests are labelled in Dok 3. Also record a commit hash per test, as the form asks.
+- Why: 3 of 6 testers were simulated, and the approval isn't in any minutes in this repo. The tests ran on different versions, which produced conflicting O5 results.
+- Decision:

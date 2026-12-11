@@ -25,7 +25,7 @@ This setup is LLM-agnostic: any assistant pointed at this repo should follow thi
 | `docs/project/Risks.md` | Draft: risk method (scrum.org article) and risk register |
 | `docs/project/Architecture.md` | Draft: prototype and target architecture, domain model |
 | `docs/design-sprint/` | Design Sprint output: goals, sprint questions, HMWs, storyboard, prototype scope, wireframes, models. Start at its `README.md` |
-| `docs/research/` | User research: interview guide, anonymised findings, prototype v1 test feedback. `raw/` is git-ignored (personal data) |
+| `docs/research/` | User research: interview guide, anonymised findings, prototype v1 test feedback, Sprint 2 user tests. `raw/` is git-ignored (personal data) |
 | `docs/meetings/` | Meeting minutes, copied verbatim (main copy on Drive) |
 | `docs/Timeline.md` | Course phases: goals, concrete steps, status |
 | `docs/Status.md` | Where we stand now and the next steps |
