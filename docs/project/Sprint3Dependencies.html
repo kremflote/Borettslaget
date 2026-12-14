@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sprint 3 PBIs: recommended owners and dependencies</title>
+<meta name="claude:search" content="Interactive dependency chart for Sprint 3 of the Boligvelgeren student project. One row per member, columns from Monday 14 to Friday 18 December, with arrows for what waits on what. Click an item to see what it waits on and blocks, or show the longest chain. Includes a workload table and things to agree on.">
+<style>
+:root{--bg:#fafaf8;--card:#fff;--tx:#1f1f1d;--tx2:#6b6a66;--bd:#dcdad3;--lane:#f1efe8;--s:#888780;--i:#D85A30;--hi:#185FA5;--hibg:#E6F1FB;--crit:#BA7517}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#1a1a19;--card:#242423;--tx:#ececea;--tx2:#a3a29d;--bd:#3a3a38;--lane:#202020;--s:#8c8b85;--i:#F0997B;--hi:#85B7EB;--hibg:#0C447C;--crit:#EF9F27}}
+:root[data-theme=dark]{--bg:#1a1a19;--card:#242423;--tx:#ececea;--tx2:#a3a29d;--bd:#3a3a38;--lane:#202020;--s:#8c8b85;--i:#F0997B;--hi:#85B7EB;--hibg:#0C447C;--crit:#EF9F27}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:14px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+header{padding:20px 24px 8px}
+h1{font-size:20px;font-weight:500;margin:0 0 4px}
+.sub{color:var(--tx2);margin:0 0 12px;max-width:1100px}
+.legend{display:flex;flex-wrap:wrap;gap:18px;align-items:center;color:var(--tx2);font-size:13px}
+.legend svg{vertical-align:middle;margin-right:6px}
+button{font:inherit;font-size:13px;padding:5px 12px;border:1px solid var(--bd);background:var(--card);color:var(--tx);border-radius:8px;cursor:pointer}
+button.on{border-color:var(--crit);color:var(--crit)}
+#wrap{overflow-x:auto;padding:8px 24px 0}
+#info{margin:12px 24px 24px;padding:14px 18px;background:var(--card);border:1px solid var(--bd);border-radius:12px;max-width:1100px;min-height:60px}
+#info h2{font-size:16px;font-weight:500;margin:0 0 4px}
+#info ul{margin:6px 0 0;padding-left:18px}
+#info .k{font-size:12px;color:var(--tx2)}
+.box rect{fill:var(--card);stroke:var(--bd);stroke-width:1}
+.box text{fill:var(--tx);font-size:12px}
+.box .id{fill:var(--tx2);font-size:11px}
+.box{cursor:pointer}
+.box.sel rect{stroke:var(--hi);stroke-width:2;fill:var(--hibg)}
+.box.rel rect{stroke:var(--hi);stroke-width:1.5}
+.box.crit rect{stroke:var(--crit);stroke-width:2}
+.dim{opacity:.18}
+.edge{fill:none;stroke-width:1.3}
+.edge.S{stroke:var(--s)}
+.edge.I{stroke:var(--i);stroke-dasharray:5 4}
+.edge.x{stroke-width:2}
+.edge.hl{stroke-width:2.5;opacity:1}
+.lanebg{fill:var(--lane)}
+.lanelbl{fill:var(--tx);font-size:13px;font-weight:500}
+.lanesub{fill:var(--tx2);font-size:11px}
+.colhd{fill:var(--tx2);font-size:11px}
+.colhd.day{fill:var(--tx);font-size:13px;font-weight:500}
+.daysep{stroke:var(--bd);stroke-width:1;stroke-dasharray:2 4}
+.box.ms rect{stroke-dasharray:5 3;stroke:var(--tx2)}
+section{margin:0 24px 28px;max-width:1100px}
+section h2{font-size:16px;font-weight:500;margin:0 0 8px}
+section li{margin:0 0 6px}
+.tw{overflow-x:auto}
+table{border-collapse:collapse;width:100%;min-width:760px;background:var(--card)}
+th,td{border:1px solid var(--bd);padding:7px 10px;text-align:left;vertical-align:top}
+th{font-weight:500;color:var(--tx2);font-size:13px}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+.out{margin:0 24px 24px;color:var(--tx2);font-size:13px;max-width:1100px}
+</style>
+</head>
+<body>
+<header>
+<h1>Sprint 3 PBIs: recommended owners and dependencies</h1>
+<p class="sub">All 41 PBIs in Sprint 3 (Scrumwise export 14 Dec, 158 points), one row per member. <b>The owners and days are a suggestion from Claude, not agreed by the group:</b> the export has no owners. Columns show the day a PBI should be done by. Product freeze: Monday evening. Filming: Tuesday from 08:00 (decided 14 Dec). Click a PBI to see what it waits on and what waits on it.</p>
+<div class="legend">
+<span><svg width="40" height="10"><line x1="0" y1="5" x2="40" y2="5" stroke="var(--s)" stroke-width="1.5"/></svg>Stated in the PBI texts</span>
+<span><svg width="40" height="10"><line x1="0" y1="5" x2="40" y2="5" stroke="var(--i)" stroke-width="1.5" stroke-dasharray="5 4"/></svg>Inferred by Claude</span>
+<span><svg width="40" height="10"><line x1="0" y1="5" x2="40" y2="5" stroke="var(--s)" stroke-width="2.5"/></svg>Thicker: between two people</span>
+<button id="critbtn" type="button">Show longest chain</button>
+<button id="clr" type="button">Clear</button>
+</div>
+</header>
+<div id="wrap"><svg id="g" xmlns="http://www.w3.org/2000/svg"></svg></div>
+<div id="info"><span class="k">Click a PBI.</span></div>
+<section><h2>Workload, in points per "done by" day</h2>
+<div class="tw"><table><thead><tr><th>Member</th><th class="n">Points</th><th class="n">Mon</th><th class="n">Tue</th><th class="n">Wed</th><th class="n">Thu</th><th class="n">Fri</th><th>Chain</th></tr></thead><tbody>
+<tr><td style="white-space:nowrap"><b>Marius E</b></td><td class="n">19</td><td class="n">9</td><td class="n">–</td><td class="n">–</td><td class="n">10</td><td class="n">–</td><td><b>Landing page to mobile fixes</b>, all today. Then <b>retro to group note</b>, as Scrum Master.</td></tr>
+<tr><td style="white-space:nowrap"><b>Marius K</b></td><td class="n">20</td><td class="n">7</td><td class="n">–</td><td class="n">3</td><td class="n">10</td><td class="n">–</td><td><b>Sun</b> and <b>live site</b> (owns the Vercel account). Then report theory. <b>Also reviews PRs</b>, which has no points.</td></tr>
+<tr><td style="white-space:nowrap"><b>Peder</b></td><td class="n">24</td><td class="n">7</td><td class="n">3</td><td class="n">3</td><td class="n">7</td><td class="n">4</td><td><b>Freeze to submission:</b> frozen version, description, zip, proofreading, delivery. Two small product items first.</td></tr>
+<tr><td style="white-space:nowrap"><b>Jakob</b></td><td class="n">22</td><td class="n">8</td><td class="n">–</td><td class="n">3</td><td class="n">11</td><td class="n">–</td><td><b>Sold, reserved and faded units</b>, built on their Sprint 2 work. Then <b>Scrumwise evidence to Sprint 3 write-up</b>.</td></tr>
+<tr><td style="white-space:nowrap"><b>Bendik</b></td><td class="n">27</td><td class="n">1</td><td class="n">5</td><td class="n">8</td><td class="n">13</td><td class="n">–</td><td><b>The whole leveransetest</b>, from booking the tester to the write-up and our own assessment.</td></tr>
+<tr><td style="white-space:nowrap"><b>Kaspar</b></td><td class="n">20</td><td class="n">7</td><td class="n">–</td><td class="n">–</td><td class="n">13</td><td class="n">–</td><td><b>Documents</b>, built on their checkout. Then <b>the whole video</b>, from plan to finished file.</td></tr>
+<tr><td><b>Total</b></td><td class="n">132</td><td class="n">39</td><td class="n">8</td><td class="n">17</td><td class="n">64</td><td class="n">4</td><td></td></tr></tbody></table></div>
+<p class="sub" style="margin-top:8px">The two recordings on Tuesday (65863 and 65866, 26 points) are left out of this table because all six take part. They are in Kaspar's row in the chart. Each member's points include their own reflection note (5 points). The notes are placed on Thursday, as in the planning minutes, but can be written any day.</p></section>
+<section><h2>Agree on these first</h2><ul>
+<li><b>Set a time this afternoon when feature PRs must be merged.</b> The mobile fixes need the other features in place, and the freeze needs the mobile fixes.</li>
+<li><b>Spread the PR reviews.</b> Nine product PBIs are to be reviewed and merged today. If Marius E reviews some, Marius K isn't the bottleneck.</li>
+<li><b>Marius K presses merge on every PR until 65877 is solved.</b> Vercel blocks deploys when anyone else merges. Marius E's merge of PR 64 today isn't live for that reason.</li>
+<li><b>Product items not merged by the freeze tonight leave the sprint.</b> They go under "Veien videre" in the process report.</li>
+<li><b>After the freeze, only critical findings are fixed.</b> The dry-run and the leveransetest come after filming, so the video shows the version from before any fixes. The other findings get a reason and go in the result report.</li>
+<li><b>Update the freeze in Scrumwise.</b> 65888 and 65893 still say Thursday 17 Dec at midday.</li>
+<li><b>Hold the review and retro on Thursday morning,</b> and record a short clip about Sprint 3 afterwards.</li>
+</ul></section>
+<section><h2>Where work still passes between people</h2><ul>
+<li><b>Everyone with product items to Marius E:</b> the mobile check needs the features merged this afternoon.</li>
+<li><b>Marius E and Marius K to Peder:</b> mobile fixes and a working live site come before the freeze tonight.</li>
+<li><b>Peder to Kaspar and Bendik:</b> filming at 08:00 and the dry-run after it use the frozen version.</li>
+<li><b>Everyone to Peder:</b> the report parts are done by Thursday evening, ready for proofreading on Friday.</li>
+<li><b>Same page, any order:</b> 63946 and 63929 both change Min bolig (Jakob, Kaspar). 63946 and 65828 both change the comparison page (Jakob, Peder). 63947 and 65827 both change the facade (Jakob, Marius E). Whoever merges last sorts out the conflicts.</li>
+</ul></section>
+<script>
+const D = {"pbis":[{"id":"65821","name":"Browse the intro images by hand","pts":2,"who":"Peder","day":0,"epic":"Project page and surroundings","note":"Moved from Marius E, who already has the other landing page items and the mobile fixes today."},{"id":"65827","name":"Find the 3D model from the top","pts":2,"who":"Marius E","day":0,"epic":"Project page and surroundings","note":"Partly done: PR 64 (merged 14 Dec) already opens the area window on the 3D model. The button at the top and the \"clickable\" hints are left."},{"id":"65822","name":"Remember the map/3D choice","pts":2,"who":"Marius E","day":0,"epic":"Project page and surroundings"},{"id":"65824","name":"Mobile fixes","pts":5,"who":"Marius E","day":1,"epic":"(no epic)","note":"Last product item before the freeze, because it checks every page. Start with the pages nobody else is changing, and take the rest as the other PRs are merged."},{"id":"65862","name":"Write the group reflection note","pts":5,"who":"Marius E","day":5,"epic":"Reflection","note":"Talk it through at the retro, which Marius E leads. Everyone approves it."},{"id":"65829","name":"Choose the date for the sun","pts":5,"who":"Marius K","day":0,"epic":"Sun and view","note":"Built by the vara-PO, so someone else reviews the PR."},{"id":"65877","name":"Get the live site up to date","pts":2,"who":"Marius K","day":0,"epic":"Submission","note":"Cause found: Vercel only deploys merges made by Marius K, who owns the repo and the Vercel account (docs/features/Deployment.md). Marius E merged PR 64 today, and that deploy was blocked."},{"id":"65911","name":"Explain our deviations and DoD","pts":3,"who":"Marius K","day":4,"epic":"Process report"},{"id":"65916","name":"Strengthen the theory and sources","pts":5,"who":"Marius K","day":5,"epic":"Process report","note":"Waits for nothing. Can start on Wednesday, the group’s process report day."},{"id":"65828","name":"Comparison renamed \"Sammenlign\"","pts":2,"who":"Peder","day":0,"epic":"Shortlist"},{"id":"65874","name":"Check the delivery rules","pts":1,"who":"Peder","day":0,"epic":"Submission","note":"Find the time of day for the deadline, and the file rules for the video."},{"id":"65893","name":"Freeze the final version","pts":2,"who":"Peder","day":1,"epic":"Submission","note":"Monday evening. After this, only critical fixes go in. The text in Scrumwise still says Thursday."},{"id":"65868","name":"Finish the description of the solution","pts":3,"who":"Peder","day":3,"epic":"Result report","note":"Tuesday is the group’s result report day."},{"id":"65876","name":"Package the source code","pts":2,"who":"Peder","day":4,"epic":"Submission","note":"If a critical fix goes in after the test, make the zip again."},{"id":"65881","name":"Agree on the AI declaration","pts":1,"who":"Peder","day":4,"epic":"Submission"},{"id":"65896","name":"Collect and describe appendices","pts":2,"who":"Peder","day":5,"epic":"Result report"},{"id":"65867","name":"Proofread both reports, export PDF","pts":3,"who":"Peder","day":6,"epic":"Submission","note":"Nobody proofreads their own text: Peder reads the process report, Marius K the result report."},{"id":"65869","name":"Submit the delivery","pts":1,"who":"Peder","day":6,"epic":"Submission"},{"id":"63947","name":"Units outside the filter fade out","pts":3,"who":"Jakob","day":0,"epic":"Project page and surroundings"},{"id":"63946","name":"Sold and reserved: get notified","pts":5,"who":"Jakob","day":0,"epic":"Project page and surroundings","note":"The biggest product chain today (8 points with 63947). If it isn’t merged by the freeze tonight, it leaves the sprint."},{"id":"65913","name":"Finish the Sprint 2 write-up","pts":1,"who":"Jakob","day":4,"epic":"Process report"},{"id":"65917","name":"Add the Design Sprint pictures","pts":2,"who":"Jakob","day":4,"epic":"Process report"},{"id":"65914","name":"Collect the Scrumwise evidence","pts":3,"who":"Jakob","day":5,"epic":"Process report","note":"Everyone must have updated cards and hours first. The Sprint 1 and Sprint 2 parts can be collected on Wednesday."},{"id":"65915","name":"Write up Sprint 3","pts":3,"who":"Jakob","day":5,"epic":"Process report"},{"id":"65872","name":"Book the tester","pts":1,"who":"Bendik","day":0,"epic":"Leveransetest","note":"Ask EIER AS today. If the vara-PO ends up as the tester, Marius K can’t help with the dry-run."},{"id":"65879","name":"Dry-run and finish the test script","pts":5,"who":"Bendik","day":3,"epic":"Leveransetest","note":"Correct the script today and run it on Tuesday after filming, on the frozen version. Needs two members."},{"id":"65883","name":"Run the leveransetest","pts":5,"who":"Bendik","day":4,"epic":"Leveransetest","note":"Runs on the frozen version. One member leads, another takes notes."},{"id":"65888","name":"Handle the findings from the test","pts":3,"who":"Bendik","day":4,"epic":"Leveransetest","note":"Only critical findings are fixed, since the version is frozen. The rest get a reason. The text in Scrumwise still says fixes go in before a Thursday freeze."},{"id":"65890","name":"Write up the leveransetest","pts":3,"who":"Bendik","day":5,"epic":"Result report"},{"id":"65894","name":"Write our own assessment","pts":5,"who":"Bendik","day":5,"epic":"Result report","note":"The whole group discusses the draft."},{"id":"63929","name":"Open my documents","pts":5,"who":"Kaspar","day":0,"epic":"Min bolig"},{"id":"65861","name":"Plan the video","pts":2,"who":"Kaspar","day":0,"epic":"Presentation video","note":"Must be ready today, since filming starts tomorrow at 08:00. Includes the one-minute sound and picture test."},{"id":"65866","name":"Record the demo","pts":13,"who":"Kaspar","day":2,"epic":"Presentation video","note":"Everyone takes part; Kaspar organises. From 08:00 on the frozen version. Run through it once before recording."},{"id":"65863","name":"Record the process part","pts":13,"who":"Kaspar","day":2,"epic":"Presentation video","note":"Everyone takes part; Kaspar organises. From 08:00. The Sprint 3 retro hasn’t been held yet, so record what you say about Sprint 3 as a short clip on Thursday."},{"id":"65870","name":"Edit and export the video","pts":8,"who":"Kaspar","day":5,"epic":"Presentation video","note":"Wednesday and Thursday. Someone else must watch all of it."},{"id":"65865","name":"Own reflection note","pts":5,"who":"Marius E","day":5,"epic":"Reflection","note":"Waits for nothing, so it can be written any day. Delivered in Canvas by each member."},{"id":"65880","name":"Own reflection note","pts":5,"who":"Marius K","day":5,"epic":"Reflection","note":"Waits for nothing, so it can be written any day. Delivered in Canvas by each member."},{"id":"65884","name":"Own reflection note","pts":5,"who":"Peder","day":5,"epic":"Reflection","note":"Waits for nothing, so it can be written any day. Delivered in Canvas by each member."},{"id":"65885","name":"Own reflection note","pts":5,"who":"Jakob","day":5,"epic":"Reflection","note":"Waits for nothing, so it can be written any day. Delivered in Canvas by each member."},{"id":"65886","name":"Own reflection note","pts":5,"who":"Bendik","day":5,"epic":"Reflection","note":"Waits for nothing, so it can be written any day. Delivered in Canvas by each member."},{"id":"65887","name":"Own reflection note","pts":5,"who":"Kaspar","day":5,"epic":"Reflection","note":"Waits for nothing, so it can be written any day. Delivered in Canvas by each member."},{"id":"retro","name":"Sprint 3 review and retro","pts":0,"who":"Marius E","day":5,"epic":"Milestone, not a PBI","note":"Hold it Thursday morning, so it gets into the process report and the group note."}],"edges":[{"a":"65827","b":"65822","k":"S","r":"The first visit opens on the 3D model (65822 points to 65827)."},{"a":"63947","b":"63946","k":"S","r":"Sold units can be clicked unless a filter excludes them (63946 points to 63947)."},{"a":"65821","b":"65824","k":"I","r":"The swipe on the intro images is checked on a phone."},{"a":"65822","b":"65824","k":"I","r":"Both change the project page’s area window."},{"a":"65828","b":"65824","k":"I","r":"Sammenlign is on the list of pages to check."},{"a":"65829","b":"65824","k":"I","r":"The sun controls must fit a phone."},{"a":"63946","b":"65824","k":"I","r":"The new notify button and list must fit a phone."},{"a":"63929","b":"65824","k":"I","r":"Min bolig is on the list of pages to check."},{"a":"65877","b":"65879","k":"S","r":"The dry-run is on the live site (Needs: D23 = 65877)."},{"a":"65824","b":"65893","k":"I","r":"All product work is merged before the freeze, or moved out of the sprint."},{"a":"65893","b":"65879","k":"I","r":"The script is tried on the version that will be tested."},{"a":"65877","b":"65893","k":"S","r":"The live site shows the frozen commit."},{"a":"65872","b":"65883","k":"S","r":"Needs: Book the tester."},{"a":"65879","b":"65883","k":"S","r":"Needs: Dry-run and finish the test script."},{"a":"65883","b":"65888","k":"S","r":"Needs: Run the leveransetest and get approval."},{"a":"65888","b":"65890","k":"S","r":"It sums up what was fixed and what wasn’t."},{"a":"65883","b":"65894","k":"S","r":"Each point is backed by a test, an interview or the product."},{"a":"65893","b":"65868","k":"S","r":"Functions, numbers and screenshots are from the frozen version."},{"a":"65893","b":"65866","k":"S","r":"The demo shows the frozen version."},{"a":"65893","b":"65876","k":"S","r":"The zip is made from the frozen version."},{"a":"65874","b":"65881","k":"S","r":"65874 finds out whether the school has its own AI declaration form."},{"a":"65874","b":"65870","k":"S","r":"The file meets the delivery rules (D22 = 65874)."},{"a":"65861","b":"65863","k":"S","r":"All planned parts are recorded."},{"a":"65861","b":"65866","k":"I","r":"The running order sets what the demo shows and for how long."},{"a":"65863","b":"65870","k":"I","r":"The process part is edited into the video."},{"a":"65866","b":"65870","k":"I","r":"The demo is edited into the video."},{"a":"retro","b":"65915","k":"S","r":"The main points from the retro are included."},{"a":"retro","b":"65862","k":"S","r":"The retro is a good time to talk it through."},{"a":"retro","b":"65914","k":"I","r":"The Sprint 3 burndown and hours are complete once the sprint is closed."},{"a":"65914","b":"65915","k":"I","r":"What was delivered is read from the final Scrumwise numbers."},{"a":"65868","b":"65867","k":"I","r":"Part of the result report, so it must be finished before proofreading."},{"a":"65890","b":"65867","k":"I","r":"Part of the result report, so it must be finished before proofreading."},{"a":"65894","b":"65867","k":"I","r":"Part of the result report, so it must be finished before proofreading."},{"a":"65896","b":"65867","k":"I","r":"Part of the result report, so it must be finished before proofreading."},{"a":"65911","b":"65867","k":"I","r":"Part of the process report, so it must be finished before proofreading."},{"a":"65914","b":"65867","k":"I","r":"Part of the process report, so it must be finished before proofreading."},{"a":"65916","b":"65867","k":"I","r":"Part of the process report, so it must be finished before proofreading."},{"a":"65913","b":"65867","k":"I","r":"Part of the process report, so it must be finished before proofreading."},{"a":"65915","b":"65867","k":"I","r":"Part of the process report, so it must be finished before proofreading."},{"a":"65917","b":"65867","k":"I","r":"Part of the process report, so it must be finished before proofreading."},{"a":"65881","b":"65867","k":"I","r":"The declaration goes into both reports with the same text."},{"a":"65867","b":"65869","k":"S","r":"Both reports are in Wiseflow."},{"a":"65870","b":"65869","k":"S","r":"The video is in Wiseflow."},{"a":"65862","b":"65869","k":"S","r":"The group note is in Wiseflow."},{"a":"65876","b":"65869","k":"I","r":"The source code is delivered with the appendices."},{"a":"65865","b":"65869","k":"S","r":"All six confirm that their individual note is in Canvas."},{"a":"65880","b":"65869","k":"S","r":"All six confirm that their individual note is in Canvas."},{"a":"65884","b":"65869","k":"S","r":"All six confirm that their individual note is in Canvas."},{"a":"65885","b":"65869","k":"S","r":"All six confirm that their individual note is in Canvas."},{"a":"65886","b":"65869","k":"S","r":"All six confirm that their individual note is in Canvas."},{"a":"65887","b":"65869","k":"S","r":"All six confirm that their individual note is in Canvas."}]};
+const DAYS = ["Mon 14 Dec","Mon 14 Dec, evening","Tue 15 Dec, 08:00 filming","Tue 15 Dec, after filming","Wed 16 Dec","Thu 17 Dec","Fri 18 Dec"];
+const LANES = ["Marius E","Marius K","Peder","Jakob","Bendik","Kaspar"];
+const NS = "http://www.w3.org/2000/svg";
+const P = Object.fromEntries(D.pbis.map(p => [p.id, p]));
+const inE = {}, outE = {};
+D.pbis.forEach(p => { inE[p.id] = []; outE[p.id] = []; });
+D.edges.forEach(e => { outE[e.a].push(e); inE[e.b].push(e); });
+const depth = {};
+function dep(id){ if (depth[id] !== undefined) return depth[id]; depth[id] = 0; let d = 0; inE[id].forEach(e => d = Math.max(d, dep(e.a) + 1)); return depth[id] = d; }
+D.pbis.forEach(p => dep(p.id));
+const loc = {};
+function ld(id){ if (loc[id] !== undefined) return loc[id]; let d = 0; inE[id].forEach(e => { if (P[e.a].day === P[id].day) d = Math.max(d, ld(e.a) + 1); }); return loc[id] = d; }
+D.pbis.forEach(p => ld(p.id));
+const dayStart = []; let ncol = 0;
+DAYS.forEach((_, d) => { dayStart[d] = ncol; ncol += Math.max(...D.pbis.filter(p => p.day === d).map(p => loc[p.id])) + 1; });
+const colOf = id => dayStart[P[id].day] + loc[id];
+const LW = 150, BW = 150, BH = 62, CW = 178, VG = 10, LP = 14, TOP = 26;
+const pos = {}; let y = TOP; const laneBoxes = [];
+LANES.forEach(l => {
+  const items = D.pbis.filter(p => p.who === l);
+  const per = {}; items.forEach(p => (per[colOf(p.id)] = per[colOf(p.id)] || []).push(p));
+  let maxN = 1; Object.values(per).forEach(a => maxN = Math.max(maxN, a.length));
+  const h = LP * 2 + maxN * BH + (maxN - 1) * VG;
+  Object.entries(per).forEach(([c, a]) => a.forEach((p, i) => pos[p.id] = { x: LW + c * CW, y: y + LP + i * (BH + VG) }));
+  laneBoxes.push({ l, y, h, pts: items.reduce((s, p) => s + p.pts, 0), n: items.filter(p => p.pts).length });
+  y += h + 6;
+});
+const W = LW + ncol * CW, H = y;
+const svg = document.getElementById("g");
+svg.setAttribute("width", W); svg.setAttribute("height", H); svg.setAttribute("viewBox", `0 0 ${W} ${H}`);
+const el = (t, a, p = svg) => { const n = document.createElementNS(NS, t); for (const k in a) n.setAttribute(k, a[k]); p.appendChild(n); return n; };
+el("defs", {}).innerHTML = '<marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="context-stroke" stroke-width="1.5"/></marker>';
+laneBoxes.forEach(b => {
+  el("rect", { class: "lanebg", x: 0, y: b.y, width: W, height: b.h, rx: 8 });
+  el("text", { class: "lanelbl", x: 12, y: b.y + 24 }).textContent = b.l;
+  el("text", { class: "lanesub", x: 12, y: b.y + 42 }).textContent = `${b.n} PBIs, ${b.pts} points`;
+});
+DAYS.forEach((t, d) => {
+  const x = LW + dayStart[d] * CW;
+  el("text", { class: "colhd day", x, y: 16 }).textContent = t;
+  if (d) el("line", { class: "daysep", x1: x - 14, y1: 4, x2: x - 14, y2: H });
+});
+const eg = el("g", {}), bg = el("g", {});
+const edgeEls = D.edges.map(e => {
+  const a = pos[e.a], b = pos[e.b];
+  const x1 = a.x + BW, y1 = a.y + BH / 2, x2 = b.x - 2, y2 = b.y + BH / 2, dx = Math.max(40, (x2 - x1) / 2);
+  const cross = P[e.a].who !== P[e.b].who;
+  const p = el("path", { class: `edge ${e.k}${cross ? " x" : ""}`, d: `M${x1} ${y1} C${x1 + dx} ${y1} ${x2 - dx} ${y2} ${x2} ${y2}`, "marker-end": "url(#ar)" }, eg);
+  el("title", {}, p).textContent = `${e.a} → ${e.b}: ${e.r}`;
+  return { e, p };
+});
+const wrap = s => { const l = [""]; s.split(" ").forEach(w => (l[l.length - 1] + " " + w).trim().length > 23 && l[l.length - 1] ? l.push(w) : l[l.length - 1] = (l[l.length - 1] + " " + w).trim()); return l; };
+const boxEls = {};
+const base = id => P[id].pts ? "box" : "box ms";
+D.pbis.forEach(p => {
+  const q = pos[p.id];
+  const g = el("g", { class: base(p.id), transform: `translate(${q.x},${q.y})`, tabindex: 0 }, bg);
+  el("rect", { width: BW, height: BH, rx: 6 }, g);
+  el("text", { class: "id", x: 8, y: 16 }, g).textContent = p.pts ? `${p.id} · ${p.pts} p` : "Milestone";
+  wrap(p.name).forEach((s, i) => el("text", { x: 8, y: 34 + i * 16 }, g).textContent = s);
+  el("title", {}, g).textContent = `${p.name} (${p.epic})`;
+  g.addEventListener("click", ev => { ev.stopPropagation(); select(p.id); });
+  g.addEventListener("keydown", ev => { if (ev.key === "Enter" || ev.key === " ") { ev.preventDefault(); select(p.id); } });
+  boxEls[p.id] = g;
+});
+function walk(id, dir, acc) { (dir ? outE : inE)[id].forEach(e => { const n = dir ? e.b : e.a; if (!acc.has(n)) { acc.add(n); walk(n, dir, acc); } }); return acc; }
+function reset() {
+  Object.entries(boxEls).forEach(([k, g]) => g.setAttribute("class", base(k)));
+  edgeEls.forEach(({ e, p }) => p.setAttribute("class", `edge ${e.k}${P[e.a].who !== P[e.b].who ? " x" : ""}`));
+  document.getElementById("critbtn").classList.remove("on");
+}
+function select(id) {
+  reset();
+  const up = walk(id, false, new Set()), down = walk(id, true, new Set()), keep = new Set([id, ...up, ...down]);
+  Object.entries(boxEls).forEach(([k, g]) => g.setAttribute("class", base(k) + (k === id ? " sel" : keep.has(k) ? " rel" : " dim")));
+  edgeEls.forEach(({ e, p }) => { const on = keep.has(e.a) && keep.has(e.b); p.classList.add(on ? "hl" : "dim"); });
+  const p = P[id];
+  const li = (arr, f) => arr.length ? "<ul>" + arr.map(f).join("") + "</ul>" : "<div class='k'>None</div>";
+  const fmt = (o, e) => `<li>${P[o].pts ? `<b>${o}</b> ` : ""}${P[o].name} (${P[o].who})${e.k === "I" ? " <span style='color:var(--i)'>[inferred]</span>" : ""}<br><span class='k'>${e.r}</span></li>`;
+  document.getElementById("info").innerHTML =
+    `<h2>${p.pts ? p.id + " " : ""}${p.name}</h2><div class="k">${p.who} · ${p.pts ? p.pts + " points · epic: " : ""}${p.epic} · done by ${DAYS[p.day]}</div>` + (p.note ? `<p style="margin:8px 0 0">${p.note}</p>` : "") +
+    `<p style="margin:10px 0 0"><b>Waits on</b></p>${li(inE[id], e => fmt(e.a, e))}` +
+    `<p style="margin:10px 0 0"><b>Blocks</b></p>${li(outE[id], e => fmt(e.b, e))}`;
+}
+function crit() {
+  reset();
+  let end = D.pbis.reduce((m, p) => depth[p.id] > depth[m] ? p.id : m, D.pbis[0].id);
+  const chain = [end];
+  while (inE[end].length) { end = inE[end].reduce((m, e) => depth[e.a] > depth[m.a] ? e : m).a; chain.unshift(end); }
+  const s = new Set(chain);
+  Object.entries(boxEls).forEach(([k, g]) => g.setAttribute("class", base(k) + (s.has(k) ? " crit" : " dim")));
+  edgeEls.forEach(({ e, p }) => p.classList.add(s.has(e.a) && s.has(e.b) && depth[e.b] === depth[e.a] + 1 ? "hl" : "dim"));
+  const people = [...new Set(chain.map(i => P[i].who))];
+  document.getElementById("info").innerHTML = `<h2>Longest chain: ${chain.length} PBIs in a row</h2><div class="k">${people.length} people: ${people.join(", ")} · ${chain.reduce((t, i) => t + P[i].pts, 0)} points</div><p style="margin:8px 0 0">${chain.map(i => `${i} ${P[i].name}`).join(" → ")}</p>`;
+  document.getElementById("critbtn").classList.add("on");
+}
+document.getElementById("critbtn").onclick = crit;
+document.getElementById("clr").onclick = () => { reset(); document.getElementById("info").innerHTML = "<span class='k'>Click a PBI.</span>"; };
+</script>
+</body>
+</html>

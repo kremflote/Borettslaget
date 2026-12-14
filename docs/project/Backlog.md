@@ -45,6 +45,7 @@ The export leaves out work that was finished earlier. It isn't deleted or cancel
 - **Waiting on the interior model (65825):** 63888 and, per the 10 Dec stand-up, the tilvalg pictures (64581).
 - **64725** has an empty list of acceptance criteria, and its purpose overlaps with the finished checkout (63921–63925).
 - **65827** moves the first view to the 3D model, and **65822** remembers the last view. They touch the same toggle, so build them together or in that order.
+- **The freeze day in the texts is out of date.** The Leveransetest epic, 65888 and 65893 say Thursday 17 Dec at midday; the user moved the freeze to Monday evening on 14 Dec (`DeliveryPBIs.md`). The texts below are verbatim, so they are unchanged until Scrumwise is.
 - **Rehearsing the demo** (D17 in `DeliveryPBIs.md`) has no item in Scrumwise.
 
 ## Open items

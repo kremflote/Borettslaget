@@ -6,10 +6,11 @@ Job: where the group stands **right now** and what to do next. Rewritten, not ap
 ## Current state
 
 - Group of 6; SM = Marius Ellingsen, vara-PO = Marius Kristensen (EIER AS isn't available during the sprints). See `docs/project/Team.md`, also for the Definition of Done.
-- **Backlog:** `docs/project/Backlog.md`, from the Scrumwise export of 14 Dec. 51 open items: 18 product, 32 exam delivery, and 1 mobile fix across pages. All have points (134 in total), but 43 of the estimates were added in the doc on 14 Dec and must still be entered in Scrumwise. **None is in a sprint, and 50 have no owner.**
+- **Backlog:** `docs/project/Backlog.md`, from the Scrumwise export of 14 Dec. 51 open items: 18 product, 32 exam delivery, and 1 mobile fix across pages. All have points (134 in total), with 43 of the estimates added in the doc on 14 Dec; the later export has its own, partly different points. That export is from before the Sprint 3 items were picked (see below).
 - **Sprint 2 done:** 187 of 198 planned points (41 items), 115 hours; velocity 75 → 187. The product now covers the landing page with 3D model, facade, map and sun; comparison; interest; pre-qualification; checkout with receipt; and Min bolig status. Numbers and the group's own account: `docs/project/Sprint2Results.md`. Minutes: `docs/meetings/11`–`17`.
-- **Sprint 3 planning** was held today, but the minutes are incomplete: no sprint goal, backlog or owners (`docs/meetings/18-2026-12-14-sprint3-planning.md`). Day plan in the minutes: Mon prototype, Tue result report, Wed process report, Thu video and reflection note.
-- **Product freeze: Thu 17 Dec at midday** (user, 14 Dec).
+- **Sprint 3 planning** was held today, but the minutes are incomplete: no sprint goal, backlog or owners (`docs/meetings/18-2026-12-14-sprint3-planning.md`). Day plan in the minutes: Mon prototype, Tue result report, Wed process report, Thu video and reflection note (the video has since moved to Tuesday).
+- **Product freeze: Mon 14 Dec, evening**, after the mobile fixes (65824). **Filming: Tue 15 Dec from 08:00** (both user, 14 Dec; they replace the Thursday freeze and the Thursday video).
+- **Sprint 3 backlog picked** (Scrumwise export of 14 Dec, later than the one in `exports/`): 41 items, 158 points, no owners yet. Suggested owners, days and dependencies: `docs/project/Sprint3Dependencies.html` (draft).
 - **User tests (Sprint 2):** 7 findings taken forward, now PBIs 65821–65823 and 65827–65830 (`docs/research/Sprint2UserTests.md`).
 - **Retro commitments for Sprint 3:** a "done by" day on every PBI (Bendik); closer contact on shared dependencies (Jakob).
 - Word drafts of the reports, the test script and the reflection notes are in `leveranse/` (local, not in git).
@@ -22,11 +23,11 @@ Product direction, unchanged:
 
 ## Next steps
 
-1. **Finish the planning** [suggestion]: agree the sprint goal, choose which product items fit before Thursday midday, and give each item a sprint, owner and day in Scrumwise, and enter the points from `Backlog.md` (S-013). Then fill in the minutes.
-2. **Today, or first thing Tuesday:** book the leveransetest tester (65872), check the delivery rules and the deadline's time of day (65874), and get the live site up to date (65877). Later steps wait for these.
-3. **Product:** the seven user-test items come from real decisions, so they go first [suggestion]. 65825 (3D interiors, 8+) is a candidate for "Veien videre"; its own text says so. 63888 waits for it.
-4. **Leveransetest Wed 16 Dec** (65883), then fix the findings before the freeze.
-5. **Reports, video, reflection, submission:** order and dependencies in `docs/project/DeliveryPBIs.md`; requirements and evidence in `docs/project/FinalDelivery.md`. Note that parts of the result report (test result, final screenshots) can't be finished on Tuesday.
+1. **Finish the planning** [suggestion]: agree the sprint goal, and give each item an owner and a day in Scrumwise (S-013). Change the freeze day in 65888 and 65893, which still say Thursday. Then fill in the minutes.
+2. **Today:** plan the video (65861), book the leveransetest tester (65872), check the delivery rules and the deadline's time of day (65874), and get the live site up to date (65877). Later steps wait for these.
+3. **Product, all today:** merge the nine product items before the freeze; what is left goes under "Veien videre". The user-test items come from real decisions, so they go first [suggestion]. 65825 (3D interiors, 8+) is a candidate for "Veien videre"; its own text says so. 63888 waits for it.
+4. **Leveransetest Wed 16 Dec** (65883) on the frozen version; the dry-run is Tuesday after filming. Only critical findings are fixed.
+5. **Reports, video, reflection, submission:** order and dependencies in `docs/project/DeliveryPBIs.md`; requirements and evidence in `docs/project/FinalDelivery.md`. Note that parts of the result report (the test result and our own assessment) can't be finished on Tuesday.
 6. Hold the Sprint 3 review and retro by Thursday, so they get into the process report.
 
 ## Open questions
