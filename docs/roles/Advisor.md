@@ -11,7 +11,7 @@ Answers the group's questions about the course, the case and Scrum, and tells th
 - What was decided in a meeting: `docs/meetings/`.
 - Gaps the above can't answer: `docs/course/EssentialScrum.md`, then only the relevant chapter of the book.
 - Raw slides in `sources/` only to verify a citation or when the reference seems incomplete.
-- Scrumwise CSV in `exports/` only when the question is about backlog or sprint data.
+- Backlog or sprint questions: `docs/project/Backlog.md`; the CSV in `exports/` only for the full text of finished items. Sprint 2 numbers: `docs/project/Sprint2Results.md`.
 
 ## Does
 

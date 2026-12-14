@@ -12,7 +12,9 @@ Job: which tool holds what, so nothing is recorded twice. Source: `docs/meetings
 
 ## Getting Scrumwise data to an LLM
 
-Scrumwise is not readable by agents directly. Export to CSV and place it in `exports/` (e.g. `exports/2026-12-04-scrumwise.csv`) when you want analysis, a status check, or material for the final report. Exports are point-in-time snapshots; Scrumwise stays the source of truth for the backlog. Check that the export contains nothing you don't want public before committing.
+Scrumwise is not readable by agents directly. The repo holds one snapshot at a time: the raw export in `exports/YYYY-MM-DD-scrumwise-backlog.csv`, and `docs/project/Backlog.md`, the readable version made from it. Read `Backlog.md` first. Scrumwise stays the source of truth; the snapshot's date says how old it is.
+
+To refresh: export the backlog from Scrumwise to CSV, check that it contains nothing you don't want public, shorten full names the way the current file does, replace the old CSV, and rebuild `Backlog.md` in the same format (item text verbatim). Delete the old snapshot (user, 14 Dec); git history keeps it. The export may leave out items from completed epics, so say which ones are missing.
 
 ## Meeting minutes
 

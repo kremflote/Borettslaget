@@ -93,10 +93,26 @@ Status values: OPEN | APPLIED | REJECTED | DEFERRED
 - Why: 3 of 6 testers were simulated, and the approval isn't in any minutes in this repo. The tests ran on different versions, which produced conflicting O5 results.
 - Decision:
 
-### S-011 [OPEN] GAP
+### S-011 [APPLIED] GAP
 
 - Found in: processing the leveransetest slides and example report, 2026-12-11
 - Target: `docs/meetings/`; `docs/project/FinalDelivery.md` section 2
 - Change: add the Sprint 2 review and retro minutes when held, and process the loose minutes in the repo root (`01. Des Sprint Planning.docx`, `02.`–`04. Des Daily Standup.docx`, `04. Des Sprint Review/Retrospective.docx`, `07. Des Sprint Planning.docx`): copy any not yet in `docs/meetings/` (the 2–4 Dec stand-ups may be missing), then remove the .docx files from the root.
 - Why: the process report needs every sprint's minutes [L4 slide 45], and loose files in the root risk being committed to the public repo.
+- Decision: APPLIED 2026-12-14. Sprint 2 stand-ups, review and retro are in `docs/meetings/12`–`17`. All seven loose .docx files in the root were checked line by line: they are already in `docs/meetings/05`–`11`. They are still in the root, untracked, until the user deletes them.
+
+### S-012 [OPEN] GAP
+
+- Found in: processing Dokumentasjon 3 and the Sprint 2 minutes, 2026-12-14
+- Target: main copies on Drive; `docs/meetings/16-2026-12-11-sprint2-review.md`
+- Change: before the minutes go into the process report, fix the Sprint 2 review: the placeholder "XX" for the sprint questions, and section 2, which is the same text as in the Sprint 1 review and doesn't mention what Sprint 2 built. Also correct the heading "Sprint 1" in the Sprint 2 planning minutes.
+- Why: the minutes are an appendix the examiners read [RP p. 6; L4 slide 45], and they undersell the sprint.
+- Decision:
+
+### S-013 [OPEN] GAP
+
+- Found in: processing the Scrumwise export of 14 Dec, 2026-12-14
+- Target: Scrumwise; `docs/project/Backlog.md`
+- Change: put the Sprint 3 items in a sprint, with owner, estimate and a "done by" day; add "Rehearse the demo"; fill in the acceptance criteria of 64725 or close it; replace "PBI 1", "PBI 3" and so on with Scrumwise IDs.
+- Why: no open item is in a sprint and only 8 of 51 are estimated, so Scrumwise can't draw a meaningful Sprint 3 burndown, which the process report needs (65914). The retro also promised a day on every item.
 - Decision:

@@ -112,11 +112,11 @@ Findings not on the list (user, 11 Dec):
 - **Already fixed:** the other U7 findings, "Ledig" shown instead of interest registered (P-F7) and the receipt not updating after withdrawal (K-F8).
 - **No decision recorded:** U6 (priority), U8 (purchase receipt), U9 (tilvalg pictures), neighbouring buildings, consent texts, design, EIER, and the real-user retest (16).
 
-New PBI IDs: not yet reported.
+**PBIs in Scrumwise** (export 14 Dec; full text in `docs/project/Backlog.md`): U2 → 65827, U4 → 65828, U5 → 65829, U7 → 65830, U10 → 65821, map/3D toggle (K-F5) → 65822, building from outside (P1) → 65823. The interior model that U7 mentions now exists as 65825. U9 (tilvalg pictures) is the open item 64581. U8 (purchase receipt) is covered by 63925, finished in Sprint 2 but not retested.
 
 ## Claude's draft PBIs (input to the decision above)
 
-These are written in the backlog's own style, for the group and PO to accept, change or reject at the review. They are checked against the Sprint 2 export (`exports/2026-12-07-scrumwise-sprint2.csv`). That export is from 7 Dec, so it doesn't show what got done; Scrumwise is the source of truth. Estimates are left to the team. The order is a suggestion [interp]: grade first, then how many **real** testers hit it.
+These are written in the backlog's own style, for the group and PO to accept, change or reject at the review. They were checked against the Scrumwise export of 7 Dec (now only in git history), so they don't show what got done since; for the current backlog see `docs/project/Backlog.md`. Estimates are left to the team. The order is a suggestion [interp]: grade first, then how many **real** testers hit it.
 
 ### A. Finish or fix existing items (no new PBI)
 

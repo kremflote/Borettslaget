@@ -21,7 +21,7 @@ Keeps the repo current when new material, minutes, decisions or exports arrive. 
 
 **Phase change:** collapse the finished phase in `Timeline.md` to an outcome line, detail the next phases, rewrite `Status.md`.
 
-**Scrumwise export:** save to `exports/YYYY-MM-DD-scrumwise.csv`; summarise only what's asked; never treat it as more current than Scrumwise.
+**Scrumwise export:** replace the CSV in `exports/` and rebuild `docs/project/Backlog.md`, as described in `docs/project/Tools.md`. Keep only the newest snapshot; never treat it as more current than Scrumwise.
 
 **Out-of-scope findings:** file in `Suggestions.md` and decide them (APPLIED / REJECTED / DEFERRED) unless they need the group's input.
 
