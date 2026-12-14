@@ -6,7 +6,7 @@ Job: where the group stands **right now** and what to do next. Rewritten, not ap
 ## Current state
 
 - Group of 6; SM = Marius Ellingsen, vara-PO = Marius Kristensen (EIER AS isn't available during the sprints). See `docs/project/Team.md`, also for the Definition of Done.
-- **Backlog:** `docs/project/Backlog.md`, from the Scrumwise export of 14 Dec. 51 open items: 18 product, 32 exam delivery, and 1 mobile fix across pages. **None is in a sprint, 50 have no owner, and only 8 are estimated.**
+- **Backlog:** `docs/project/Backlog.md`, from the Scrumwise export of 14 Dec. 51 open items: 18 product, 32 exam delivery, and 1 mobile fix across pages. All have points (134 in total), but 43 of the estimates were added in the doc on 14 Dec and must still be entered in Scrumwise. **None is in a sprint, and 50 have no owner.**
 - **Sprint 2 done:** 187 of 198 planned points (41 items), 115 hours; velocity 75 → 187. The product now covers the landing page with 3D model, facade, map and sun; comparison; interest; pre-qualification; checkout with receipt; and Min bolig status. Numbers and the group's own account: `docs/project/Sprint2Results.md`. Minutes: `docs/meetings/11`–`17`.
 - **Sprint 3 planning** was held today, but the minutes are incomplete: no sprint goal, backlog or owners (`docs/meetings/18-2026-12-14-sprint3-planning.md`). Day plan in the minutes: Mon prototype, Tue result report, Wed process report, Thu video and reflection note.
 - **Product freeze: Thu 17 Dec at midday** (user, 14 Dec).
@@ -22,7 +22,7 @@ Product direction, unchanged:
 
 ## Next steps
 
-1. **Finish the planning** [suggestion]: agree the sprint goal, choose which product items fit before Thursday midday, and give each item a sprint, owner, estimate and day in Scrumwise (S-013). Then fill in the minutes.
+1. **Finish the planning** [suggestion]: agree the sprint goal, choose which product items fit before Thursday midday, and give each item a sprint, owner and day in Scrumwise, and enter the points from `Backlog.md` (S-013). Then fill in the minutes.
 2. **Today, or first thing Tuesday:** book the leveransetest tester (65872), check the delivery rules and the deadline's time of day (65874), and get the live site up to date (65877). Later steps wait for these.
 3. **Product:** the seven user-test items come from real decisions, so they go first [suggestion]. 65825 (3D interiors, 8+) is a candidate for "Veien videre"; its own text says so. 63888 waits for it.
 4. **Leveransetest Wed 16 Dec** (65883), then fix the findings before the freeze.

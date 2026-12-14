@@ -113,6 +113,6 @@ Status values: OPEN | APPLIED | REJECTED | DEFERRED
 
 - Found in: processing the Scrumwise export of 14 Dec, 2026-12-14
 - Target: Scrumwise; `docs/project/Backlog.md`
-- Change: put the Sprint 3 items in a sprint, with owner, estimate and a "done by" day; add "Rehearse the demo"; fill in the acceptance criteria of 64725 or close it; replace "PBI 1", "PBI 3" and so on with Scrumwise IDs.
-- Why: no open item is in a sprint and only 8 of 51 are estimated, so Scrumwise can't draw a meaningful Sprint 3 burndown, which the process report needs (65914). The retro also promised a day on every item.
+- Change: put the Sprint 3 items in a sprint, with owner, points (from `Backlog.md`) and a "done by" day; add "Rehearse the demo"; fill in the acceptance criteria of 64725 or close it; replace "PBI 1", "PBI 3" and so on with Scrumwise IDs.
+- Why: no open item is in a sprint and only 8 of 51 are estimated in Scrumwise, so Scrumwise can't draw a meaningful Sprint 3 burndown, which the process report needs (65914). The retro also promised a day on every item.
 - Decision:

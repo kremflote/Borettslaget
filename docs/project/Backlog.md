@@ -3,29 +3,30 @@
 Job: the product backlog in a form agents can read: what is finished, what is open, and the full text of every open item. Generated on 2026-12-14 from `exports/2026-12-14-scrumwise-backlog.csv`, the **only backlog snapshot that counts**; it replaces all earlier ones (user, 14 Dec). Scrumwise stays the source of truth. To refresh, see `Tools.md`.
 
 - Item text is copied verbatim from Scrumwise; only line breaks and bullets are added. Where Scrumwise had no bullets, each sentence is its own bullet, so one criterion can span several. Owners are shown as in `Team.md`.
-- "No estimate" and "–" mean the field is empty in the export, not that the group decided so.
+- **Points marked "added 14 Dec"** (43 items) are not in the CSV. Claude suggested them and the user decided to use them on 14 Dec, with 65828 changed from 5 to 2. They weren't set with planning poker. Enter them in Scrumwise before the next export, or they are lost when this file is rebuilt.
+- "–" means the field is empty in the export.
 - Full text of finished items: look the ID up in the CSV.
 
 ## Overview
 
-76 items in 13 epics: **25 finished** (125 points, all Sprint 2) and **51 open**. No open item is in a sprint yet, and 50 of 51 have no owner. Only 8 open items are estimated (39 points).
+76 items in 13 epics: **25 finished** (125 points, all Sprint 2) and **51 open**. No open item is in a sprint yet, and 50 of 51 have no owner. The open items add up to **134 points**: 39 from the export and 95 added afterwards (see above).
 
-| Epic | ID | Finished | Open | Epic status |
-| --- | --- | --- | --- | --- |
-| Project page and surroundings | 63906 | 2 | 5 | In progress |
-| Building view (under Project page and surroundings) | 63907 | 4 | 0 | Sprint completed |
-| Refactor code | 64336 | 3 | 0 | Sprint completed |
-| Shortlist | 63894 | 4 | 1 | In progress |
-| Checkout at salgsstart | 63903 | 5 | 1 | In progress |
-| Min bolig | 63904 | 1 | 7 | In progress |
-| Sun and view | 63886 | 6 | 4 | In progress |
-| Leveransetest | 65847 | 0 | 4 | New |
-| Result report | 65849 | 0 | 4 | New |
-| Process report | 65851 | 0 | 6 | New |
-| Presentation video | 65852 | 0 | 4 | New |
-| Reflection | 65854 | 0 | 7 | New |
-| Submission | 65855 | 0 | 7 | New |
-| (no epic) | – | 0 | 1 | – |
+| Epic | ID | Finished | Open | Open points | Epic status |
+| --- | --- | --- | --- | --- | --- |
+| Project page and surroundings | 63906 | 2 | 5 | 14 | In progress |
+| Building view (under Project page and surroundings) | 63907 | 4 | 0 | 0 | Sprint completed |
+| Refactor code | 64336 | 3 | 0 | 0 | Sprint completed |
+| Shortlist | 63894 | 4 | 1 | 2 | In progress |
+| Checkout at salgsstart | 63903 | 5 | 1 | 8 | In progress |
+| Min bolig | 63904 | 1 | 7 | 24 | In progress |
+| Sun and view | 63886 | 6 | 4 | 19 | In progress |
+| Leveransetest | 65847 | 0 | 4 | 8 | New |
+| Result report | 65849 | 0 | 4 | 9 | New |
+| Process report | 65851 | 0 | 6 | 12 | New |
+| Presentation video | 65852 | 0 | 4 | 13 | New |
+| Reflection | 65854 | 0 | 7 | 8 | New |
+| Submission | 65855 | 0 | 7 | 12 | New |
+| (no epic) | – | 0 | 1 | 5 | – |
 
 ### Not in this export
 
@@ -71,7 +72,7 @@ Acceptance criteria:
 
 #### 65827 Find the 3D model from the top of the landing page
 
-*New · no estimate · owner –*
+*New · 2 points (added 14 Dec) · owner –*
 
 As a buyer, I want to reach the 3D model and the facade straight from the top of the landing page, so that I can start picking a unit without scrolling or searching.
 
@@ -102,7 +103,7 @@ Acceptance criteria:
 
 #### 63946 Sold and reserved units: open and get notified
 
-*New · no estimate · owner – · related: 63932, 63944*
+*New · 5 points (added 14 Dec) · owner – · related: 63932, 63944*
 
 As a buyer, I want to open sold and reserved units and ask to be notified if they become available, so that I don't miss a unit I like. Decision 3 Dec: sold and reserved units can be clicked. This replaces T2's wish that sold units not be clickable.
 
@@ -120,7 +121,7 @@ Acceptance criteria:
 
 #### 63947 Units outside the filter are faded out (from T2)
 
-*New · no estimate · owner – · related: 62292, 63943*
+*New · 3 points (added 14 Dec) · owner – · related: 62292, 63943*
 
 As a buyer, I want units that don't match my filter to fade out and not be clickable, so that I can see my matches straight away.
 
@@ -140,7 +141,7 @@ Acceptance criteria:
 
 #### 65828 Comparison renamed to "Sammenlign"
 
-*New · no estimate · owner –*
+*New · 2 points (added 14 Dec) · owner –*
 
 As a buyer, I want the comparison to be called "Sammenlign" and to be easy to read, so that I can find it and tell the units apart without help.
 
@@ -201,7 +202,7 @@ Note: Sprint 3 ends Fri 18 Dec, so this may belong in "The road ahead" in the re
 
 #### 65830 Unit preview in Min bolig
 
-*New · no estimate · owner –*
+*New · 2 points (added 14 Dec) · owner –*
 
 As a buyer, I want a small picture of each unit in Min bolig, so that I can tell my units apart at a glance.
 
@@ -218,7 +219,7 @@ Acceptance criteria:
 
 #### 63929 Open my documents
 
-*New · no estimate · owner – · related: 63925*
+*New · 5 points (added 14 Dec) · owner – · related: 63925*
 
 As a buyer, I want to open the documents for my unit, so that I can check what I agreed to.
 
@@ -231,7 +232,7 @@ AC
 
 #### 63930 Follow the timeline
 
-*New · no estimate · owner –*
+*New · 3 points (added 14 Dec) · owner –*
 
 As a buyer, I want to see the project timeline, so that I know how far it has come and what is next.
 
@@ -243,7 +244,7 @@ AC
 
 #### 63931 Understand a change
 
-*New · no estimate · owner –*
+*New · 3 points (added 14 Dec) · owner –*
 
 As a buyer, I want changes explained, so that I trust the project even when plans change.
 
@@ -256,7 +257,7 @@ AC
 
 #### 63932 Choose alerts
 
-*New · no estimate · owner – · related: 63946*
+*New · 2 points (added 14 Dec) · owner – · related: 63946*
 
 As a buyer, I want to choose how I'm alerted, so that I hear about what matters to me.
 
@@ -269,7 +270,7 @@ AC
 
 #### 64725 Add Kjøp step and receipt
 
-*New · no estimate · owner –*
+*New · 1 point (added 14 Dec) · owner –*
 
 As a user i want to be able to buy the unit when available through Min bolig
 
@@ -281,7 +282,7 @@ Acceptance criteria:
 
 #### 65829 Choose the date for the sun
 
-*New · no estimate · owner –*
+*New · 5 points (added 14 Dec) · owner –*
 
 As a buyer, I want to choose the date for the sun, so that I can check the sun on a summer evening or a winter morning and not only on 10 May.
 
@@ -343,7 +344,7 @@ Acceptance criteria:
 
 #### 65872 Book the tester
 
-*New · no estimate · owner –*
+*New · 1 point (added 14 Dec) · owner –*
 
 As a group, we want the most independent tester we can get, so that the approval means something.
 
@@ -352,7 +353,7 @@ As a group, we want the most independent tester we can get, so that the approval
 
 #### 65879 Dry-run and finish the test script
 
-*New · no estimate · owner –*
+*New · 2 points (added 14 Dec) · owner –*
 
 As a test lead, I want a script that works, so that the test runs without surprises.
 
@@ -367,7 +368,7 @@ Needs: D23 Get the live site up to date
 
 #### 65883 Run the leveransetest and get approval
 
-*New · no estimate · owner –*
+*New · 2 points (added 14 Dec) · owner –*
 
 As a product owner, I want to go through the solution point by point, so that I can approve it or say what's missing.
 
@@ -382,7 +383,7 @@ Needs: Book the tester, Dry-run and finish the test script
 
 #### 65888 Handle the findings from the test
 
-*New · no estimate · owner –*
+*New · 3 points (added 14 Dec) · owner –*
 
 As a product owner, I want to know what happens to my feedback, so that I can trust the result.
 
@@ -400,7 +401,7 @@ Needs: Run the leveransetest and get approval
 
 #### 65868 Finish the description of the solution
 
-*New · no estimate · owner –*
+*New · 3 points (added 14 Dec) · owner –*
 
 As an examiner, I want to understand what was built, so that I can assess the result.
 
@@ -412,7 +413,7 @@ Acceptance criteria:
 
 #### 65890 Write up the leveransetest
 
-*New · no estimate · owner –*
+*New · 2 points (added 14 Dec) · owner –*
 
 As an examiner, I want to see how the solution was accepted, so that I know it was tested.
 
@@ -424,7 +425,7 @@ Acceptance criteria:
 
 #### 65894 Write our own assessment of the result
 
-*New · no estimate · owner –*
+*New · 2 points (added 14 Dec) · owner –*
 
 As an examiner, i want the groups honest view, so that I can see insight and understanding.
 
@@ -436,7 +437,7 @@ Acceptance criteria:
 
 #### 65896 Collect and describe the appendices
 
-*New · no estimate · owner –*
+*New · 2 points (added 14 Dec) · owner –*
 
 As an examiner, I want described appendices, so thjat I know what each one shows.
 
@@ -452,7 +453,7 @@ Acceptance criteria:
 
 #### 65911 Explain our deviations and Definition of Done
 
-*New · no estimate · owner –*
+*New · 1 point (added 14 Dec) · owner –*
 
 As an examiner, I want to know why the group departed from the recommendations, so that I can assess its judgement. [RP p. 6]
 
@@ -463,7 +464,7 @@ As an examiner, I want to know why the group departed from the recommendations, 
 
 #### 65914 Collect the Scrumwise evidence
 
-*New · no estimate · owner –*
+*New · 3 points (added 14 Dec) · owner –*
 
 As an examiner, I want to see backlogs, burndowns and time use, so that I can check what the report says. [RP p. 6]
 
@@ -475,7 +476,7 @@ As an examiner, I want to see backlogs, burndowns and time use, so that I can ch
 
 #### 65916 Strengthen the theory and sources
 
-*New · no estimate · owner –*
+*New · 3 points (added 14 Dec) · owner –*
 
 As an examiner, I want choices tied to theory, so that I can see that the group understands it. [RP p. 4]
 
@@ -485,7 +486,7 @@ As an examiner, I want choices tied to theory, so that I can see that the group 
 
 #### 65913 Finish the Sprint 2 write-up
 
-*New · no estimate · owner –*
+*New · 1 point (added 14 Dec) · owner –*
 
 As an examiner, I want to see how the sprint went, so that I can assess how the group used Scrum.
 
@@ -499,7 +500,7 @@ Acceptance criterias:
 
 #### 65915 Write up Sprint 3
 
-*New · no estimate · owner –*
+*New · 3 points (added 14 Dec) · owner –*
 
 As an examiner, I want the last sprint included, so that I see the whole process.
 
@@ -511,7 +512,7 @@ Acceptance Criterias
 
 #### 65917 Add the Design Sprint pictures
 
-*New · no estimate · owner –*
+*New · 1 point (added 14 Dec) · owner –*
 
 As an examiner, I want to see the Design Sprint, so that I understand where the concept came from
 
@@ -528,7 +529,7 @@ Acceptance criterias
 
 #### 65861 Plan the video
 
-*New · no estimate · owner –*
+*New · 2 points (added 14 Dec) · owner –*
 
 As a group, we want a plan before we record, so that we cover what's assessed and don't record twice.
 
@@ -542,7 +543,7 @@ AC
 
 #### 65863 Record the process part
 
-*New · no estimate · owner –*
+*New · 3 points (added 14 Dec) · owner –*
 
 As an examiner, I want to hear how the group worked, so that I can assess the process and each member's understanding.
 
@@ -553,7 +554,7 @@ As an examiner, I want to hear how the group worked, so that I can assess the pr
 
 #### 65866 Record the demo
 
-*New · no estimate · owner –*
+*New · 3 points (added 14 Dec) · owner –*
 
 As an examiner, I want to see the solution in use, so that I can assess what it does. [RP p. 8]
 
@@ -563,7 +564,7 @@ As an examiner, I want to see the solution in use, so that I can assess what it 
 
 #### 65870 Edit and export the video
 
-*New · no estimate · owner –*
+*New · 5 points (added 14 Dec) · owner –*
 
 As an examiner, I want a clear video, so that I can follow it without effort.
 
@@ -578,7 +579,7 @@ As an examiner, I want a clear video, so that I can follow it without effort.
 
 #### 65862 Write the group reflection note
 
-*New · no estimate · owner –*
+*New · 2 points (added 14 Dec) · owner –*
 
 As an examiner, I want the group's shared reflection, so that I can see what it learned.
 
@@ -590,7 +591,7 @@ Acceptance Criterias:
 
 #### 65865, 65880, 65884, 65885, 65886, 65887 Write the individual reflection notes
 
-*New · no estimate · owner – · 6 identical items*
+*New · 1 point each (added 14 Dec) · owner – · 6 identical items*
 
 As an examiner, I want each member's own reflection, so that I can see what they took from the project.
 
@@ -606,7 +607,7 @@ Acceptance Criterias:
 
 #### 65893 Freeze the final version
 
-*New · no estimate · owner –*
+*New · 2 points (added 14 Dec) · owner –*
 
 As a group, we want one fixed version, so that the reports, the video and the code all show the same product.
 
@@ -617,7 +618,7 @@ As a group, we want one fixed version, so that the reports, the video and the co
 
 #### 65881 Agree on the AI declaration
 
-*New · no estimate · owner –*
+*New · 1 point (added 14 Dec) · owner –*
 
 As an examiner, I want to know how AI was used, so that I can assess the group's own work.
 
@@ -628,7 +629,7 @@ As an examiner, I want to know how AI was used, so that I can assess the group's
 
 #### 65877 Get the live site up to date
 
-*New · no estimate · owner –*
+*New · 2 points (added 14 Dec) · owner –*
 
 As a tester, I want the newest version at the public link, so that I test the right product.
 
@@ -638,7 +639,7 @@ As a tester, I want the newest version at the public link, so that I test the ri
 
 #### 65874 Check the delivery rules in Wiseflow and Canvas
 
-*New · no estimate · owner –*
+*New · 1 point (added 14 Dec) · owner –*
 
 As a group, we want to know the exact delivery rules, so that nothing is rejected on a formality.
 
@@ -649,7 +650,7 @@ As a group, we want to know the exact delivery rules, so that nothing is rejecte
 
 #### 65867 Proofread both reports and export to PDF
 
-*New · no estimate · owner –*
+*New · 3 points (added 14 Dec) · owner –*
 
 As an examiner, I want correct and readable reports, so that I can find what I'm looking for.
 
@@ -662,7 +663,7 @@ Acceptance Criterias:
 
 #### 65869 Submit the delivery
 
-*New · no estimate · owner –*
+*New · 1 point (added 14 Dec) · owner –*
 
 As a group, we want everything delivered in good time, so that technical problems don't cost us the exam.
 
@@ -675,7 +676,7 @@ Acceptance Criterias:
 
 #### 65876 Package the source code
 
-*New · no estimate · owner –*
+*New · 2 points (added 14 Dec) · owner –*
 
 As an examiner, I want to open and build the code, so that I can assess the solution.
 
