@@ -31,7 +31,6 @@ Job: where the group stands **right now** and what to do next. Rewritten, not ap
 
 - Which long-term goal did the decider choose? (suggestion in `Goals.md`)
 - Keep the raw Miro CSV in the repo? (`docs/Suggestions.md` S-009)
-- Are all unmarked interview write-ups real? (S-007)
 
 ## Known issues and gotchas
 

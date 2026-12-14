@@ -31,5 +31,12 @@ Ensures everyone can work well; shields the team from outside noise; enables col
 - Everyone learns Scrum basics by 30 Nov (meeting 02).
 - Tools and where things live: see `Tools.md`.
 - Draft sprint routine (event days and timeboxes), not yet agreed: `SprintRoutine.md`.
-- Definition of Done: requires a review by the PO (Sprint 1 retro, 4 Dec). The full wording is not in this repo yet.
+- **Definition of Done** (wording from the user, 14 Dec):
+  1. Code is merged to `main` through a pull request that someone else on the team has reviewed.
+  2. It has been tested by someone who didn't build it, in Chrome and Firefox on desktop, and has no known bugs left.
+  3. No real personal data is in the code or the repo. If the item touches personal data (pre-qualification, document upload, credit check), the flow is simulated: the user consents first and can withdraw, and documents are never read, stored or sent. (The second sentence was drafted by Claude on 14 Dec at the user's request, from how the prototype works; the group should confirm it.)
+  4. It meets its acceptance criteria and the PO has accepted it. The PO marks it Done in Scrumwise.
+  5. Scrumwise is up to date: the item's tasks are closed and time is logged.
+  - The reviewer is Marius Kristensen, acting as vara-PO (user, 14 Dec). This matches the Sprint 1 retro (4 Dec), which says the DoD requires a review by the PO.
+- **Split limit:** 13 points. PBIs at 8 are kept whole (user, 14 Dec).
 - Not yet agreed: sprint capacity per person, decision rules, how absence/lateness is handled (an L4 slide 10 discussion question).

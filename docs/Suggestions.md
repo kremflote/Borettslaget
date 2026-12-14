@@ -60,13 +60,13 @@ Status values: OPEN | APPLIED | REJECTED | DEFERRED
 - Why: the files hold first names, ages and job titles, and the repo is public.
 - Decision: APPLIED 2026-11-02.
 
-### S-007 [OPEN] SPEC-AMBIGUITY
+### S-007 [APPLIED] SPEC-AMBIGUITY
 
 - Found in: processing interview round 1, 2026-11-02
 - Target: `docs/research/Findings.md`; `docs/research/InterviewGuide.md`
 - Change: only real interviews go in the shared folder, each titled so it's clear it was a real interview.
 - Why: several write-ups are very complete and alike. Claude can't tell whether they are real, and the findings depend on it.
-- Decision:
+- Decision: APPLIED 2026-12-14. The user confirmed that all 21 counted buyer interviews are real; write-ups marked mock or fictional were already excluded.
 
 
 ### S-008 [OPEN] SPEC-AMBIGUITY
