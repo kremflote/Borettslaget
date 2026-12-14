@@ -2,7 +2,7 @@
 
 Job: when each delivery item (leveransetest, reports, video, reflection, submission) should be done, and what it waits for. The items themselves, with acceptance criteria, are in `Backlog.md`; Scrumwise is the source of truth.
 
-- **Draft by Claude (14 Dec), not agreed by the group**, except these, decided by the user on 14 Dec: the **product freeze is Monday 14 Dec in the evening** (moved from Thursday 17 Dec at midday), with the mobile fixes (65824) done before it, and the **video is recorded on Tuesday 15 Dec from 08:00**. Only the leveransetest items have a day in Scrumwise so far.
+- **Draft by Claude (14 Dec), not agreed by the group**, except these, decided by the user on 14 Dec: the **product freeze is Monday 14 Dec in the evening** (moved from Thursday 17 Dec at midday), with the mobile fixes (65824) done before it, and the **whole video is recorded on Tuesday 15 Dec from 08:00**, with no separate clip on Thursday. Only the leveransetest items have a day in Scrumwise so far.
 - The Sprint 2 retro committed the group to a "done by" day on every item, owner Bendik (`docs/meetings/17-2026-12-11-sprint2-retrospective.md`). This table can be the starting point.
 - D numbers are the old draft numbers; some Scrumwise texts still use them.
 - Owners are set in Scrumwise: see `Backlog.md`. All dependencies, with one row per owner: `Sprint3Dependencies.html` (the days there are a draft).
@@ -15,7 +15,7 @@ From the Sprint 3 planning minutes, 14 Dec (`docs/meetings/18-2026-12-14-sprint3
 | Day | Group's plan |
 | --- | --- |
 | Mon 14 | Everyone works on prototype PBIs; mobile fixes and product freeze in the evening (added) |
-| Tue 15 | Filming from 08:00 (added); result report |
+| Tue 15 | All filming, from 08:00 (added); result report |
 | Wed 16 | Process report |
 | Thu 17 | Reflection note (the minutes also have the video here) |
 | Fri 18 | (not in the minutes) Deadline |
@@ -24,7 +24,8 @@ From the Sprint 3 planning minutes, 14 Dec (`docs/meetings/18-2026-12-14-sprint3
 - The result report must hold the leveransetest result [RP p. 5], and the test is planned for Wednesday. On Tuesday the report can be written except that part (65890, 65894). The final screenshots (65868) can be taken, since the version is frozen.
 - The process report must cover Sprint 3, so 65915 and the last Scrumwise evidence (65914) wait for the review and retro.
 - The dry-run is moved to Monday (user, 14 Dec). It is placed in the evening, before the freeze, so faults it finds can still be fixed [suggestion]. The leveransetest comes after the freeze and the filming. Only critical findings are fixed, and the video shows the version from before any fixes.
-- The process part is filmed before the Sprint 3 retro, so anything said about Sprint 3 needs a separate clip on Thursday (65863 allows this).
+- All filming is on Tuesday (user, 14 Dec), before the Sprint 3 review and retro. The video therefore says only what Sprint 3 is for and what was changed before the freeze. Results and lessons from Sprint 3 go in the process report (65915). This fits 65863, which says claims about Sprint 3 wait until the retro or are recorded separately.
+- Wednesday is the reserve day for retakes [suggestion].
 - The delivery rules (65874), the tester (65872) and the live site (65877) must be done on Monday too, beside the prototype work.
 - 65888 and 65893 in Scrumwise still name Thursday at midday as the freeze.
 
