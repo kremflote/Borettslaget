@@ -6,12 +6,12 @@ Job: our working checklist for Sprint 3 and the final submission on **Fri 18 Dec
 
 | Deliverable | Flow | Requirement | Owner | Status |
 | --- | --- | --- | --- | --- |
-| Result report (PDF) | Wiseflow | [RP pp. 4–5] | ? | Not started |
-| Process report (PDF) | Wiseflow | [RP pp. 4, 6] | ? | Not started |
-| Video, 15–20 min incl. 8–10 min demo | Wiseflow, with the reports | [RP p. 8] | Everyone takes part | Not started |
-| Group reflection note, min. 400 words | Wiseflow, one member submits | [RP p. 7] | ? | Not started |
+| Result report (PDF) | Wiseflow | [RP pp. 4–5] | Bendik, Peder (per item: `Backlog.md`) | Not started |
+| Process report (PDF) | Wiseflow | [RP pp. 4, 6] | Jakob, Marius K (per item: `Backlog.md`) | Not started |
+| Video, 15–20 min incl. 8–10 min demo | Wiseflow, with the reports | [RP p. 8] | Kaspar; everyone takes part | Not started |
+| Group reflection note, min. 400 words | Wiseflow, one member submits | [RP p. 7] | Marius E | Not started |
 | Individual reflection note, min. 150 words | **Canvas**, each member | [RP p. 7] | Everyone | Not started |
-| Leveransetest, run and approved | Goes into the result report | [LT pp. 2–5; RP p. 5] | ? | Tester not chosen |
+| Leveransetest, run and approved | Goes into the result report | [LT pp. 2–5; RP p. 5] | Bendik | Tester not chosen |
 | Sprint 3 retro minutes | Process report appendix | [L4 slide 45] | SM | Not started |
 
 Both reports need an AI-use declaration, a table of contents and a reference list [RP p. 4]. Time of day for the deadline: check Wiseflow.

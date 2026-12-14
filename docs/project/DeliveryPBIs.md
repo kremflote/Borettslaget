@@ -5,7 +5,7 @@ Job: when each delivery item (leveransetest, reports, video, reflection, submiss
 - **Draft by Claude (14 Dec), not agreed by the group**, except these, decided by the user on 14 Dec: the **product freeze is Monday 14 Dec in the evening** (moved from Thursday 17 Dec at midday), with the mobile fixes (65824) done before it, and the **video is recorded on Tuesday 15 Dec from 08:00**. Only the leveransetest items have a day in Scrumwise so far.
 - The Sprint 2 retro committed the group to a "done by" day on every item, owner Bendik (`docs/meetings/17-2026-12-11-sprint2-retrospective.md`). This table can be the starting point.
 - D numbers are the old draft numbers; some Scrumwise texts still use them.
-- Suggested owner for every item, and all dependencies: `Sprint3Dependencies.html` (draft, 14 Dec).
+- Owners are set in Scrumwise: see `Backlog.md`. All dependencies, with one row per owner: `Sprint3Dependencies.html` (the days there are a draft).
 - The Word drafts are in `leveranse/` (local, not in git). Yellow text marks what is missing.
 
 ## The group's plan for the week

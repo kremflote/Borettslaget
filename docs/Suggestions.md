@@ -115,4 +115,5 @@ Status values: OPEN | APPLIED | REJECTED | DEFERRED
 - Target: Scrumwise; `docs/project/Backlog.md`
 - Change: put the Sprint 3 items in a sprint, with owner, points (from `Backlog.md`) and a "done by" day; add "Rehearse the demo"; fill in the acceptance criteria of 64725 or close it; replace "PBI 1", "PBI 3" and so on with Scrumwise IDs.
 - Why: no open item is in a sprint and only 8 of 51 are estimated in Scrumwise, so Scrumwise can't draw a meaningful Sprint 3 burndown, which the process report needs (65914). The retro also promised a day on every item.
+- Update 2026-12-14: the later export the same day has 41 items in Sprint 3, all with an owner and points. Left: a "done by" day on every item except the leveransetest ones, "Rehearse the demo", the acceptance criteria of 64725, the "PBI n" references, and the old freeze day in 65888, 65893 and the Leveransetest epic.
 - Decision:

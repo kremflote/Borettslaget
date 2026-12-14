@@ -1,32 +1,32 @@
 # Product backlog
 
-Job: the product backlog in a form agents can read: what is finished, what is open, and the full text of every open item. Generated on 2026-12-14 from `exports/2026-12-14-scrumwise-backlog.csv`, the **only backlog snapshot that counts**; it replaces all earlier ones (user, 14 Dec). Scrumwise stays the source of truth. To refresh, see `Tools.md`.
+Job: the product backlog in a form agents can read: what is finished, what is open, and the full text of every open item. Generated on 2026-12-14 from `exports/2026-12-14-scrumwise-backlog.csv`, the **only backlog snapshot that counts**; it replaces all earlier ones (user, 14 Dec), including an earlier export from the same morning. Scrumwise stays the source of truth. To refresh, see `Tools.md`.
 
 - Item text is copied verbatim from Scrumwise; only line breaks and bullets are added. Where Scrumwise had no bullets, each sentence is its own bullet, so one criterion can span several. Owners are shown as in `Team.md`.
-- **Points marked "added 14 Dec"** (43 items) are not in the CSV. Claude suggested them and the user decided to use them on 14 Dec, with 65828 changed from 5 to 2. They weren't set with planning poker. Enter them in Scrumwise before the next export, or they are lost when this file is rebuilt.
+- Points and owners are the ones in Scrumwise. They replace the estimates added in this file earlier on 14 Dec.
 - "–" means the field is empty in the export.
 - Full text of finished items: look the ID up in the CSV.
 
 ## Overview
 
-76 items in 13 epics: **25 finished** (125 points, all Sprint 2) and **51 open**. No open item is in a sprint yet, and 50 of 51 have no owner. The open items add up to **134 points**: 39 from the export and 95 added afterwards (see above).
+76 items in 13 epics: **25 finished** (125 points, all Sprint 2) and **51 open** (207 points). Of the open items, **41 are in Sprint 3** (166 points), all with an owner. The other 10 (41 points) are in no sprint: 63888, 64581, 64725, 63930, 63931, 63932, 65823, 65825, 65826 and 65830.
 
-| Epic | ID | Finished | Open | Open points | Epic status |
-| --- | --- | --- | --- | --- | --- |
-| Project page and surroundings | 63906 | 2 | 5 | 14 | In progress |
-| Building view (under Project page and surroundings) | 63907 | 4 | 0 | 0 | Sprint completed |
-| Refactor code | 64336 | 3 | 0 | 0 | Sprint completed |
-| Shortlist | 63894 | 4 | 1 | 2 | In progress |
-| Checkout at salgsstart | 63903 | 5 | 1 | 8 | In progress |
-| Min bolig | 63904 | 1 | 7 | 24 | In progress |
-| Sun and view | 63886 | 6 | 4 | 19 | In progress |
-| Leveransetest | 65847 | 0 | 4 | 8 | New |
-| Result report | 65849 | 0 | 4 | 9 | New |
-| Process report | 65851 | 0 | 6 | 12 | New |
-| Presentation video | 65852 | 0 | 4 | 13 | New |
-| Reflection | 65854 | 0 | 7 | 8 | New |
-| Submission | 65855 | 0 | 7 | 12 | New |
-| (no epic) | – | 0 | 1 | 5 | – |
+| Epic | ID | Finished | Open | Open points | Of these in Sprint 3 | Epic status |
+| --- | --- | --- | --- | --- | --- | --- |
+| Project page and surroundings | 63906 | 2 | 5 | 14 | 5 (14 points) | In progress |
+| Building view (under Project page and surroundings) | 63907 | 4 | 0 | 0 | 0 | Sprint completed |
+| Refactor code | 64336 | 3 | 0 | 0 | 0 | Sprint completed |
+| Shortlist | 63894 | 4 | 1 | 2 | 1 (2 points) | In progress |
+| Checkout at salgsstart | 63903 | 5 | 1 | 8 | 0 | In progress |
+| Min bolig | 63904 | 1 | 7 | 24 | 1 (5 points) | In progress |
+| Sun and view | 63886 | 6 | 4 | 19 | 1 (5 points) | In progress |
+| Leveransetest | 65847 | 0 | 4 | 14 | 4 (14 points) | Assigned to sprint |
+| Result report | 65849 | 0 | 4 | 13 | 4 (13 points) | Assigned to sprint |
+| Process report | 65851 | 0 | 6 | 17 | 6 (17 points) | Assigned to sprint |
+| Presentation video | 65852 | 0 | 4 | 36 | 4 (36 points) | Assigned to sprint |
+| Reflection | 65854 | 0 | 7 | 43 | 7 (43 points) | Assigned to sprint |
+| Submission | 65855 | 0 | 7 | 12 | 7 (12 points) | Assigned to sprint |
+| (no epic) | – | 0 | 1 | 5 | 1 (5 points) | – |
 
 ### Not in this export
 
@@ -41,11 +41,12 @@ The export leaves out work that was finished earlier. It isn't deleted or cancel
 
 - **Some texts point to draft numbers, not IDs.** In 65821–65830: "PBI 1" = 65827, "PBI 3" = 65829, "PBI 4" = 65830, "PBI 6" = 65822, "PBI 9" = 65825. In the delivery items, D22 = 65874 and D23 = 65877 (all D numbers: `DeliveryPBIs.md`).
 - **Where the items come from:** 65821–65823 and 65827–65830 are the seven user-test findings chosen on 11 Dec (`docs/research/Sprint2UserTests.md`). 65824 and 65825 come from the Sprint 2 review. 65826 comes from a PR review.
-- **65865, 65880 and 65884–65887 are not duplicates to clean up:** one per member, but none has an owner yet.
+- **65865, 65880 and 65884–65887 are not duplicates to clean up:** there is one per member, with that member as owner.
+- **Three items are at 13 points**, the group's split limit (`Team.md`): 65862, 65863 and 65866. The two recordings involve all six members, though Kaspar is the owner.
 - **Waiting on the interior model (65825):** 63888 and, per the 10 Dec stand-up, the tilvalg pictures (64581).
 - **64725** has an empty list of acceptance criteria, and its purpose overlaps with the finished checkout (63921–63925).
 - **65827** moves the first view to the 3D model, and **65822** remembers the last view. They touch the same toggle, so build them together or in that order.
-- **The freeze day in the texts is out of date.** The Leveransetest epic, 65888 and 65893 say Thursday 17 Dec at midday; the user moved the freeze to Monday evening on 14 Dec (`DeliveryPBIs.md`). The texts below are verbatim, so they are unchanged until Scrumwise is.
+- **The freeze day in the texts is out of date.** The Leveransetest epic, 65888 and 65893 say Thursday 17 Dec at midday; the user moved the freeze to Monday evening on 14 Dec, and the dry-run (65879, "Tue 15 Dec") with it (`DeliveryPBIs.md`). The texts below are verbatim, so they are unchanged until Scrumwise is.
 - **Rehearsing the demo** (D17 in `DeliveryPBIs.md`) has no item in Scrumwise.
 
 ## Open items
@@ -56,7 +57,7 @@ The export leaves out work that was finished earlier. It isn't deleted or cancel
 
 #### 65821 Browse the intro images by hand (U10)
 
-*New · 2 points · owner –*
+*Assigned to Sprint 3 · 2 points · owner Peder*
 
 As a buyer, I want to step forward and back through the intro images, so that I can look at one for as long as I want without waiting for it to change.
 
@@ -73,7 +74,7 @@ Acceptance criteria:
 
 #### 65827 Find the 3D model from the top of the landing page
 
-*New · 2 points (added 14 Dec) · owner –*
+*Assigned to Sprint 3 · 2 points · owner Marius E*
 
 As a buyer, I want to reach the 3D model and the facade straight from the top of the landing page, so that I can start picking a unit without scrolling or searching.
 
@@ -89,7 +90,7 @@ Acceptance criteria:
 
 #### 65822 Remember the map/3D choice (K-F5)
 
-*New · 2 points · owner –*
+*Assigned to Sprint 3 · 2 points · owner Marius E*
 
 As a buyer, I want the project page to open on the view I used last, so that I don't lose my place when I come back from a unit.
 
@@ -104,7 +105,7 @@ Acceptance criteria:
 
 #### 63946 Sold and reserved units: open and get notified
 
-*New · 5 points (added 14 Dec) · owner – · related: 63932, 63944*
+*Assigned to Sprint 3 · 5 points · owner Jakob · related: 63932, 63944*
 
 As a buyer, I want to open sold and reserved units and ask to be notified if they become available, so that I don't miss a unit I like. Decision 3 Dec: sold and reserved units can be clicked. This replaces T2's wish that sold units not be clickable.
 
@@ -122,7 +123,7 @@ Acceptance criteria:
 
 #### 63947 Units outside the filter are faded out (from T2)
 
-*New · 3 points (added 14 Dec) · owner – · related: 62292, 63943*
+*Assigned to Sprint 3 · 3 points · owner Jakob · related: 62292, 63943*
 
 As a buyer, I want units that don't match my filter to fade out and not be clickable, so that I can see my matches straight away.
 
@@ -142,7 +143,7 @@ Acceptance criteria:
 
 #### 65828 Comparison renamed to "Sammenlign"
 
-*New · 2 points (added 14 Dec) · owner –*
+*Assigned to Sprint 3 · 2 points · owner Peder*
 
 As a buyer, I want the comparison to be called "Sammenlign" and to be easy to read, so that I can find it and tell the units apart without help.
 
@@ -203,7 +204,7 @@ Note: Sprint 3 ends Fri 18 Dec, so this may belong in "The road ahead" in the re
 
 #### 65830 Unit preview in Min bolig
 
-*New · 2 points (added 14 Dec) · owner –*
+*New · 2 points · owner –*
 
 As a buyer, I want a small picture of each unit in Min bolig, so that I can tell my units apart at a glance.
 
@@ -220,7 +221,7 @@ Acceptance criteria:
 
 #### 63929 Open my documents
 
-*New · 5 points (added 14 Dec) · owner – · related: 63925*
+*Assigned to Sprint 3 · 5 points · owner Kaspar · related: 63925*
 
 As a buyer, I want to open the documents for my unit, so that I can check what I agreed to.
 
@@ -233,7 +234,7 @@ AC
 
 #### 63930 Follow the timeline
 
-*New · 3 points (added 14 Dec) · owner –*
+*New · 3 points · owner –*
 
 As a buyer, I want to see the project timeline, so that I know how far it has come and what is next.
 
@@ -245,7 +246,7 @@ AC
 
 #### 63931 Understand a change
 
-*New · 3 points (added 14 Dec) · owner –*
+*New · 3 points · owner –*
 
 As a buyer, I want changes explained, so that I trust the project even when plans change.
 
@@ -258,7 +259,7 @@ AC
 
 #### 63932 Choose alerts
 
-*New · 2 points (added 14 Dec) · owner – · related: 63946*
+*New · 2 points · owner – · related: 63946*
 
 As a buyer, I want to choose how I'm alerted, so that I hear about what matters to me.
 
@@ -271,7 +272,7 @@ AC
 
 #### 64725 Add Kjøp step and receipt
 
-*New · 1 point (added 14 Dec) · owner –*
+*New · 1 point · owner –*
 
 As a user i want to be able to buy the unit when available through Min bolig
 
@@ -283,7 +284,7 @@ Acceptance criteria:
 
 #### 65829 Choose the date for the sun
 
-*New · 5 points (added 14 Dec) · owner –*
+*Assigned to Sprint 3 · 5 points · owner Marius K*
 
 As a buyer, I want to choose the date for the sun, so that I can check the sun on a summer evening or a winter morning and not only on 10 May.
 
@@ -345,7 +346,7 @@ Acceptance criteria:
 
 #### 65872 Book the tester
 
-*New · 1 point (added 14 Dec) · owner –*
+*Assigned to Sprint 3 · 1 point · owner Bendik*
 
 As a group, we want the most independent tester we can get, so that the approval means something.
 
@@ -354,7 +355,7 @@ As a group, we want the most independent tester we can get, so that the approval
 
 #### 65879 Dry-run and finish the test script
 
-*New · 2 points (added 14 Dec) · owner –*
+*Assigned to Sprint 3 · 5 points · owner Bendik*
 
 As a test lead, I want a script that works, so that the test runs without surprises.
 
@@ -369,7 +370,7 @@ Needs: D23 Get the live site up to date
 
 #### 65883 Run the leveransetest and get approval
 
-*New · 2 points (added 14 Dec) · owner –*
+*Assigned to Sprint 3 · 5 points · owner Bendik*
 
 As a product owner, I want to go through the solution point by point, so that I can approve it or say what's missing.
 
@@ -384,7 +385,7 @@ Needs: Book the tester, Dry-run and finish the test script
 
 #### 65888 Handle the findings from the test
 
-*New · 3 points (added 14 Dec) · owner –*
+*Assigned to Sprint 3 · 3 points · owner Bendik*
 
 As a product owner, I want to know what happens to my feedback, so that I can trust the result.
 
@@ -402,7 +403,7 @@ Needs: Run the leveransetest and get approval
 
 #### 65868 Finish the description of the solution
 
-*New · 3 points (added 14 Dec) · owner –*
+*Assigned to Sprint 3 · 3 points · owner Peder*
 
 As an examiner, I want to understand what was built, so that I can assess the result.
 
@@ -414,7 +415,7 @@ Acceptance criteria:
 
 #### 65890 Write up the leveransetest
 
-*New · 2 points (added 14 Dec) · owner –*
+*Assigned to Sprint 3 · 3 points · owner Bendik*
 
 As an examiner, I want to see how the solution was accepted, so that I know it was tested.
 
@@ -426,7 +427,7 @@ Acceptance criteria:
 
 #### 65894 Write our own assessment of the result
 
-*New · 2 points (added 14 Dec) · owner –*
+*Assigned to Sprint 3 · 5 points · owner Bendik*
 
 As an examiner, i want the groups honest view, so that I can see insight and understanding.
 
@@ -438,7 +439,7 @@ Acceptance criteria:
 
 #### 65896 Collect and describe the appendices
 
-*New · 2 points (added 14 Dec) · owner –*
+*Assigned to Sprint 3 · 2 points · owner Peder*
 
 As an examiner, I want described appendices, so thjat I know what each one shows.
 
@@ -454,7 +455,7 @@ Acceptance criteria:
 
 #### 65911 Explain our deviations and Definition of Done
 
-*New · 1 point (added 14 Dec) · owner –*
+*Assigned to Sprint 3 · 3 points · owner Marius K*
 
 As an examiner, I want to know why the group departed from the recommendations, so that I can assess its judgement. [RP p. 6]
 
@@ -465,7 +466,7 @@ As an examiner, I want to know why the group departed from the recommendations, 
 
 #### 65914 Collect the Scrumwise evidence
 
-*New · 3 points (added 14 Dec) · owner –*
+*Assigned to Sprint 3 · 3 points · owner Jakob*
 
 As an examiner, I want to see backlogs, burndowns and time use, so that I can check what the report says. [RP p. 6]
 
@@ -477,7 +478,7 @@ As an examiner, I want to see backlogs, burndowns and time use, so that I can ch
 
 #### 65916 Strengthen the theory and sources
 
-*New · 3 points (added 14 Dec) · owner –*
+*Assigned to Sprint 3 · 5 points · owner Marius K*
 
 As an examiner, I want choices tied to theory, so that I can see that the group understands it. [RP p. 4]
 
@@ -487,7 +488,7 @@ As an examiner, I want choices tied to theory, so that I can see that the group 
 
 #### 65913 Finish the Sprint 2 write-up
 
-*New · 1 point (added 14 Dec) · owner –*
+*Assigned to Sprint 3 · 1 point · owner Jakob*
 
 As an examiner, I want to see how the sprint went, so that I can assess how the group used Scrum.
 
@@ -501,7 +502,7 @@ Acceptance criterias:
 
 #### 65915 Write up Sprint 3
 
-*New · 3 points (added 14 Dec) · owner –*
+*Assigned to Sprint 3 · 3 points · owner Jakob*
 
 As an examiner, I want the last sprint included, so that I see the whole process.
 
@@ -513,7 +514,7 @@ Acceptance Criterias
 
 #### 65917 Add the Design Sprint pictures
 
-*New · 1 point (added 14 Dec) · owner –*
+*Assigned to Sprint 3 · 2 points · owner Jakob*
 
 As an examiner, I want to see the Design Sprint, so that I understand where the concept came from
 
@@ -530,7 +531,7 @@ Acceptance criterias
 
 #### 65861 Plan the video
 
-*New · 2 points (added 14 Dec) · owner –*
+*Assigned to Sprint 3 · 2 points · owner Kaspar*
 
 As a group, we want a plan before we record, so that we cover what's assessed and don't record twice.
 
@@ -544,7 +545,7 @@ AC
 
 #### 65863 Record the process part
 
-*New · 3 points (added 14 Dec) · owner –*
+*Assigned to Sprint 3 · 13 points · owner Kaspar*
 
 As an examiner, I want to hear how the group worked, so that I can assess the process and each member's understanding.
 
@@ -555,7 +556,7 @@ As an examiner, I want to hear how the group worked, so that I can assess the pr
 
 #### 65866 Record the demo
 
-*New · 3 points (added 14 Dec) · owner –*
+*Assigned to Sprint 3 · 13 points · owner Kaspar*
 
 As an examiner, I want to see the solution in use, so that I can assess what it does. [RP p. 8]
 
@@ -565,7 +566,7 @@ As an examiner, I want to see the solution in use, so that I can assess what it 
 
 #### 65870 Edit and export the video
 
-*New · 5 points (added 14 Dec) · owner –*
+*Assigned to Sprint 3 · 8 points · owner Kaspar*
 
 As an examiner, I want a clear video, so that I can follow it without effort.
 
@@ -580,7 +581,7 @@ As an examiner, I want a clear video, so that I can follow it without effort.
 
 #### 65862 Write the group reflection note
 
-*New · 2 points (added 14 Dec) · owner –*
+*Assigned to Sprint 3 · 13 points · owner Marius E*
 
 As an examiner, I want the group's shared reflection, so that I can see what it learned.
 
@@ -592,7 +593,7 @@ Acceptance Criterias:
 
 #### 65865, 65880, 65884, 65885, 65886, 65887 Write the individual reflection notes
 
-*New · 1 point each (added 14 Dec) · owner – · 6 identical items*
+*Assigned to Sprint 3 · 5 points each · 6 identical items, owners: 65865 Peder, 65880 Bendik, 65884 Marius K, 65885 Kaspar, 65886 Jakob, 65887 Marius E*
 
 As an examiner, I want each member's own reflection, so that I can see what they took from the project.
 
@@ -608,7 +609,7 @@ Acceptance Criterias:
 
 #### 65893 Freeze the final version
 
-*New · 2 points (added 14 Dec) · owner –*
+*Assigned to Sprint 3 · 2 points · owner Peder*
 
 As a group, we want one fixed version, so that the reports, the video and the code all show the same product.
 
@@ -619,7 +620,7 @@ As a group, we want one fixed version, so that the reports, the video and the co
 
 #### 65881 Agree on the AI declaration
 
-*New · 1 point (added 14 Dec) · owner –*
+*Assigned to Sprint 3 · 1 point · owner Peder*
 
 As an examiner, I want to know how AI was used, so that I can assess the group's own work.
 
@@ -630,7 +631,7 @@ As an examiner, I want to know how AI was used, so that I can assess the group's
 
 #### 65877 Get the live site up to date
 
-*New · 2 points (added 14 Dec) · owner –*
+*Assigned to Sprint 3 · 2 points · owner Marius K*
 
 As a tester, I want the newest version at the public link, so that I test the right product.
 
@@ -640,7 +641,7 @@ As a tester, I want the newest version at the public link, so that I test the ri
 
 #### 65874 Check the delivery rules in Wiseflow and Canvas
 
-*New · 1 point (added 14 Dec) · owner –*
+*Assigned to Sprint 3 · 1 point · owner Peder*
 
 As a group, we want to know the exact delivery rules, so that nothing is rejected on a formality.
 
@@ -651,7 +652,7 @@ As a group, we want to know the exact delivery rules, so that nothing is rejecte
 
 #### 65867 Proofread both reports and export to PDF
 
-*New · 3 points (added 14 Dec) · owner –*
+*Assigned to Sprint 3 · 3 points · owner Peder*
 
 As an examiner, I want correct and readable reports, so that I can find what I'm looking for.
 
@@ -664,7 +665,7 @@ Acceptance Criterias:
 
 #### 65869 Submit the delivery
 
-*New · 1 point (added 14 Dec) · owner –*
+*Assigned to Sprint 3 · 1 point · owner Peder*
 
 As a group, we want everything delivered in good time, so that technical problems don't cost us the exam.
 
@@ -677,7 +678,7 @@ Acceptance Criterias:
 
 #### 65876 Package the source code
 
-*New · 2 points (added 14 Dec) · owner –*
+*Assigned to Sprint 3 · 2 points · owner Peder*
 
 As an examiner, I want to open and build the code, so that I can assess the solution.
 
@@ -691,7 +692,7 @@ Acceptance Criterias
 
 #### 65824 Mobile fixes (our suggestion)
 
-*New · 5 points · owner –*
+*Assigned to Sprint 3 · 5 points · owner Marius E*
 
 As a buyer on my phone, I want every page to fit my screen, so that I can look at units on the go.
 
