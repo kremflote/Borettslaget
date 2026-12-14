@@ -3,7 +3,7 @@
 - Date: 2026-12-14 (Mon)
 - Author: Peder (referent); no timekeeper named
 - Copied verbatim on 2026-12-14 from the Word file "14. Des Sprint Planning.docx" (main copy on Drive). Converted to Markdown; text unchanged.
-- **Incomplete:** design goal, sprint goal, sprint backlog, dependencies and acceptance criteria are empty in the Word file as received. Copy it again when the group has filled it in.
+- **Incomplete:** design goal, sprint goal, sprint backlog, dependencies and acceptance criteria are empty in the Word file as received. Copy it again when the group has filled it in. The sprint goal was set later the same day: see `docs/Timeline.md`, P5.
 
 ---
 

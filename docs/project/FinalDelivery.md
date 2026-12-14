@@ -33,9 +33,9 @@ Both reports need an AI-use declaration, a table of contents and a reference lis
 | --- | --- |
 | 1. Introduction: assignment, vision, goals, target group | `docs/project/Case.md`; product goal in `docs/Status.md`; `docs/research/Malgrupper.md` |
 | 2. Iterations: Design Sprint (main results + images) | `docs/design-sprint/README.md`; Dokumentasjon 1 as appendix |
-| 2. Iterations: each Scrum sprint, short | Dokumentasjon 2 and 3; `docs/meetings/`; Sprint 3 minutes (to come) |
+| 2. Iterations: each Scrum sprint, short | Dokumentasjon 2 and 3; `docs/meetings/`; Sprint 3 goal in `docs/Timeline.md` P5, minutes to come |
 | 3. Process: how we used Scrum and how it changed | `docs/project/Team.md` (vara-PO, Fibonacci points, working agreements), `SprintRoutine.md`, `Tools.md`; retro commitments |
-| 3. Process: choices and **deviations from recommendations, and why** | Fibonacci 8/13 items kept whole vs L2 p. 34; 198 points planned in Sprint 2 vs 75 delivered in Sprint 1 (R1); team member as vara-PO; AI-simulated testers; one Ebusiness student vs L3 slide 34 |
+| 3. Process: choices and **deviations from recommendations, and why** | Fibonacci 8/13 items kept whole vs L2 p. 34, including three at 13 in Sprint 3 that need several members together (`docs/project/Team.md`, "Split limit"); 198 points planned in Sprint 2 vs 75 delivered in Sprint 1 (R1); team member as vara-PO; AI-simulated testers; one Ebusiness student vs L3 slide 34 |
 | 3. Process: attach backlogs, burndowns, user stories, DoD, git use, time use | Scrumwise (snapshot: `docs/project/Backlog.md`); Sprint 2 burndown, velocity and hours in `docs/project/Sprint2Results.md`, *Tid* images in Dok 3; DoD in `docs/project/Team.md`; PR history in the prototype repos. GAP: Sprint 1 burndown and hours (Dok 2), everything for Sprint 3, and the team agreement |
 | 4. The road ahead | Should/Could/Not now in `docs/design-sprint/Priorities.md`; open items in `docs/project/Backlog.md` |
 

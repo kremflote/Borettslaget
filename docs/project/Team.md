@@ -39,5 +39,6 @@ Ensures everyone can work well; shields the team from outside noise; enables col
   5. Scrumwise is up to date: the item's tasks are closed and time is logged.
   - The reviewer is Marius Kristensen, acting as vara-PO (user, 14 Dec). This matches the Sprint 1 retro (4 Dec), which says the DoD requires a review by the PO.
 - **Split limit:** 13 points. PBIs at 8 are kept whole (user, 14 Dec). The Sprint 2 retro says large PBIs are split before Sprint 3 starts, without saying what counts as large (`docs/meetings/17-2026-12-11-sprint2-retrospective.md`, section 3).
+  - **Exception in Sprint 3:** three items stay whole at 13 points: the two recordings (65863, 65866) and the group reflection note (65862). They are big on purpose, because several members have to do them together, and the process report explains it (user, 14 Dec).
 - **Commitments for Sprint 3** (retro, 11 Dec): every PBI for the product and the exam documents gets a day it must be done by (Bendik); developers who share a dependency talk more often about when they'll be finished and what they need (Jakob).
 - Not yet agreed: sprint capacity per person, decision rules, how absence/lateness is handled (an L4 slide 10 discussion question).

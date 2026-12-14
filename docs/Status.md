@@ -8,7 +8,8 @@ Job: where the group stands **right now** and what to do next. Rewritten, not ap
 - Group of 6; SM = Marius Ellingsen, vara-PO = Marius Kristensen (EIER AS isn't available during the sprints). See `docs/project/Team.md`, also for the Definition of Done.
 - **Backlog:** `docs/project/Backlog.md`, from the latest Scrumwise export of 14 Dec. 51 open items, 207 points: 41 in Sprint 3 and 10 in no sprint.
 - **Sprint 2 done:** 187 of 198 planned points (41 items), 115 hours; velocity 75 → 187. The product now covers the landing page with 3D model, facade, map and sun; comparison; interest; pre-qualification; checkout with receipt; and Min bolig status. Numbers and the group's own account: `docs/project/Sprint2Results.md`. Minutes: `docs/meetings/11`–`17`.
-- **Sprint 3 planning** was held today, but the minutes are incomplete: no sprint goal, backlog or owners (`docs/meetings/18-2026-12-14-sprint3-planning.md`). Backlog and owners are now in Scrumwise; the sprint goal is still not recorded. Day plan in the minutes: Mon prototype, Tue result report, Wed process report, Thu video and reflection note (the video has since moved to Tuesday).
+- **Sprint 3 planning** was held today, but the minutes are incomplete: no sprint goal, backlog or owners (`docs/meetings/18-2026-12-14-sprint3-planning.md`). All three are settled now: backlog and owners are in Scrumwise, and the goal is below. Day plan in the minutes: Mon prototype, Tue result report, Wed process report, Thu video and reflection note (the video has since moved to Tuesday).
+- **Sprint 3 goal:** a finished and approved Boligvelger, and everything for the exam delivered by Fri 18 Dec. Full wording: `docs/Timeline.md`, P5.
 - **Product freeze: Mon 14 Dec, evening**, after the mobile fixes (65824). **Filming: Tue 15 Dec from 08:00** (both user, 14 Dec; they replace the Thursday freeze and the Thursday video).
 - **Sprint 3 backlog:** 41 items, 166 points, all with an owner in Scrumwise: 9 product items (31 points) and 32 for the exam delivery (135). Points per owner: Kaspar 46 (26 of them are the two recordings, which everyone takes part in), Marius E 27, Bendik 27, Peder 24, Jakob 22, Marius K 20. Suggested days and all dependencies: `docs/project/Sprint3Dependencies.html` (draft).
 - **User tests (Sprint 2):** 7 findings taken forward, now PBIs 65821–65823 and 65827–65830 (`docs/research/Sprint2UserTests.md`).
@@ -23,7 +24,7 @@ Product direction, unchanged:
 
 ## Next steps
 
-1. **Finish the planning** [suggestion]: agree the sprint goal, and give each item a "done by" day in Scrumwise (S-013; only the leveransetest items have one). Change the freeze day in 65888 and 65893, which still say Thursday, and the dry-run day in 65879. Then fill in the minutes.
+1. **Finish the planning** [suggestion]: put the sprint goal in the minutes (main copy on Drive) and in Scrumwise, and give each item a "done by" day in Scrumwise (S-013; only the leveransetest items have one). Change the freeze day in 65888 and 65893, which still say Thursday, and the dry-run day in 65879. Then fill in the minutes.
 2. **Today:** plan the video (65861), book the leveransetest tester (65872), check the delivery rules and the deadline's time of day (65874), and get the live site up to date (65877). Later steps wait for these.
 3. **Product, all today:** merge the nine product items before the freeze; what is left goes under "Veien videre". The user-test items come from real decisions, so they go first [suggestion]. 65825 (3D interiors, 8+) is a candidate for "Veien videre"; its own text says so. 63888 waits for it.
 4. **Leveransetest Wed 16 Dec** (65883) on the frozen version; the dry-run (65879) is Monday evening, before the freeze. Only critical findings are fixed.
@@ -33,7 +34,6 @@ Product direction, unchanged:
 ## Open questions
 
 - Was Dokumentasjon 3 submitted by Fri 11 Dec 15:00?
-- 8-point items: the group keeps them whole (14 Dec), but the retro says large PBIs are split before Sprint 3. What counts as large?
 - Google Maps or not for the 2D map? Raised at the 10 Dec stand-up; no decision recorded.
 - How will the AI-simulated user tests be reported? (S-010)
 - Which long-term goal did the decider choose? (suggestion in `Goals.md`)

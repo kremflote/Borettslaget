@@ -42,7 +42,7 @@ The export leaves out work that was finished earlier. It isn't deleted or cancel
 - **Some texts point to draft numbers, not IDs.** In 65821–65830: "PBI 1" = 65827, "PBI 3" = 65829, "PBI 4" = 65830, "PBI 6" = 65822, "PBI 9" = 65825. In the delivery items, D22 = 65874 and D23 = 65877 (all D numbers: `DeliveryPBIs.md`).
 - **Where the items come from:** 65821–65823 and 65827–65830 are the seven user-test findings chosen on 11 Dec (`docs/research/Sprint2UserTests.md`). 65824 and 65825 come from the Sprint 2 review. 65826 comes from a PR review.
 - **65865, 65880 and 65884–65887 are not duplicates to clean up:** there is one per member, with that member as owner.
-- **Three items are at 13 points**, the group's split limit (`Team.md`): 65862, 65863 and 65866. The two recordings involve all six members, though Kaspar is the owner.
+- **Don't split the three 13-point items** (65862, 65863, 65866). They are kept whole on purpose, because several members do them together (`Team.md`, "Split limit"). The owner organises the work and doesn't do it alone.
 - **Waiting on the interior model (65825):** 63888 and, per the 10 Dec stand-up, the tilvalg pictures (64581).
 - **64725** has an empty list of acceptance criteria, and its purpose overlaps with the finished checkout (63921–63925).
 - **65827** moves the first view to the 3D model, and **65822** remembers the last view. They touch the same toggle, so build them together or in that order.
