@@ -26,7 +26,7 @@ Product direction, unchanged:
 1. **Finish the planning** [suggestion]: agree the sprint goal, and give each item an owner and a day in Scrumwise (S-013). Change the freeze day in 65888 and 65893, which still say Thursday. Then fill in the minutes.
 2. **Today:** plan the video (65861), book the leveransetest tester (65872), check the delivery rules and the deadline's time of day (65874), and get the live site up to date (65877). Later steps wait for these.
 3. **Product, all today:** merge the nine product items before the freeze; what is left goes under "Veien videre". The user-test items come from real decisions, so they go first [suggestion]. 65825 (3D interiors, 8+) is a candidate for "Veien videre"; its own text says so. 63888 waits for it.
-4. **Leveransetest Wed 16 Dec** (65883) on the frozen version; the dry-run is Tuesday after filming. Only critical findings are fixed.
+4. **Leveransetest Wed 16 Dec** (65883) on the frozen version; the dry-run (65879) is Monday evening, before the freeze. Only critical findings are fixed.
 5. **Reports, video, reflection, submission:** order and dependencies in `docs/project/DeliveryPBIs.md`; requirements and evidence in `docs/project/FinalDelivery.md`. Note that parts of the result report (the test result and our own assessment) can't be finished on Tuesday.
 6. Hold the Sprint 3 review and retro by Thursday, so they get into the process report.
 

@@ -23,7 +23,7 @@ From the Sprint 3 planning minutes, 14 Dec (`docs/meetings/18-2026-12-14-sprint3
 **Where this and the draft below pull apart** [interp], to settle with the group:
 - The result report must hold the leveransetest result [RP p. 5], and the test is planned for Wednesday. On Tuesday the report can be written except that part (65890, 65894). The final screenshots (65868) can be taken, since the version is frozen.
 - The process report must cover Sprint 3, so 65915 and the last Scrumwise evidence (65914) wait for the review and retro.
-- The dry-run and the leveransetest come after the freeze and the filming. Only critical findings are fixed, and the video shows the version from before any fixes.
+- The dry-run is moved to Monday (user, 14 Dec). It is placed in the evening, before the freeze, so faults it finds can still be fixed [suggestion]. The leveransetest comes after the freeze and the filming. Only critical findings are fixed, and the video shows the version from before any fixes.
 - The process part is filmed before the Sprint 3 retro, so anything said about Sprint 3 needs a separate clip on Thursday (65863 allows this).
 - The delivery rules (65874), the tester (65872) and the live site (65877) must be done on Monday too, beside the prototype work.
 - 65888 and 65893 in Scrumwise still name Thursday at midday as the freeze.
@@ -36,13 +36,13 @@ From the Sprint 3 planning minutes, 14 Dec (`docs/meetings/18-2026-12-14-sprint3
 | D22 | 65874 | Check the delivery rules in Wiseflow and Canvas | Mon | – |
 | D23 | 65877 | Get the live site up to date | Mon | – |
 | D15 | 65861 | Plan the video | Mon | D22 |
-| D25 | 65893 | Freeze the final version | Mon evening | Product items, D23 |
+| D2 | 65879 | Dry-run and finish the test script | Mon evening, before the freeze (Scrumwise: Tue) | Product items, D23 |
+| D25 | 65893 | Freeze the final version | Mon evening | Product items, D2, D23 |
 | D17 | **not in Scrumwise** | Rehearse the demo | Tue, before recording | D15, D25 |
 | D16 | 65863 | Record the process part | Tue from 08:00 | D15 |
 | D18 | 65866 | Record the demo | Tue from 08:00 | D17, D25 |
-| D2 | 65879 | Dry-run and finish the test script | Tue, after filming (Tue in Scrumwise) | D25 |
 | D5 | 65868 | Finish the description of the solution | Tue | D25 |
-| D3 | 65883 | Run the leveransetest and get approval | Wed (in Scrumwise) | D1, D2 |
+| D3 | 65883 | Run the leveransetest and get approval | Wed (in Scrumwise) | D1, D2, D25 |
 | D4 | 65888 | Handle the findings from the test | Wed (Scrumwise: Thu before midday) | D3 |
 | D9 | 65913 | Finish the Sprint 2 write-up | Wed | – |
 | D11 | 65917 | Add the Design Sprint pictures | Wed | – |
