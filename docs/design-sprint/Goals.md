@@ -48,6 +48,10 @@ From a screenshot of the board shared by Marius Ellingsen, 2026-11-24 (red dots 
 
 Q2 ("all the information the user wonders about") was not chosen.
 
+### The one we took forward
+
+Of the three, the Design Sprint was to pick one to go on with. The group chose **Q1** (as easy as a Tesla) as the main question, and **Q3** (no tutorial needed) in part (user, 15 Dec). **Q5** got its own PBIs (63930–63932), but they weren't finished in the sprints. The board screenshot above shows only the three ticks, not this choice.
+
 **[interp]** Q3 and Q1 can be tested directly with the prototype. Q5 needs something in the flow to test against, e.g. a "Min bolig" page after the order with a project timeline and a simulated change notice ("Innflytting flyttet fra Q3 til Q4 2028"). See `Priorities.md`.
 
 ### Product goal stated by the group (24 Nov)

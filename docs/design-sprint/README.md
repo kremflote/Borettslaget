@@ -15,7 +15,7 @@
 5. compares two favourites **side by side** to see which gives most value for money,
 6. **registers interest** in one or more units. When the sale opens (salgsstart), buyers who have pre-qualified can use a **Tesla-style quick checkout** (tilvalg → order → deposit with Vipps → contract in the app).
 
-**Sprint questions chosen by the decider (høvding):** Q3 no tutorial needed, Q1 as easy as buying a Tesla, Q5 keep buyers updated through a changing project (`Goals.md`).
+**Sprint questions chosen by the decider (høvding):** Q3 no tutorial needed, Q1 as easy as buying a Tesla, Q5 keep buyers updated through a changing project. The one taken forward: **Q1**, and Q3 in part (user, 15 Dec). See `Goals.md`.
 
 Not visible in the export: which long-term goal the decider chose, and the decider's second star (extra feature). See open questions below.
 

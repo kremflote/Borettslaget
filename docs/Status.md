@@ -18,7 +18,7 @@ Job: where the group stands **right now** and what to do next. Rewritten, not ap
 
 Product direction, unchanged:
 - Concept **"Best of both worlds"**: building view → filter to top 3 → sun/view/plan per unit → compare → meld interesse; optional pre-qualification unlocks a Tesla-style quick checkout at salgsstart (`docs/design-sprint/README.md`).
-- Sprint questions: no tutorial needed (Q3), as easy as buying a Tesla (Q1), keep buyers updated through a changing project (Q5) (`docs/design-sprint/Goals.md`). Q5 is the least built: timeline, change notices and alerts (63930–63932) are still open.
+- Sprint questions: no tutorial needed (Q3), as easy as buying a Tesla (Q1), keep buyers updated through a changing project (Q5). The group went on with Q1, and Q3 in part (`docs/design-sprint/Goals.md`). Q5 is the least built: timeline, change notices and alerts (63930–63932) are still open.
 - Product goal (24 Nov): remove the need for megler contact; buyers should be sure enough to buy digitally.
 - Product code: `kremflote/BorettslagetPrototype2` (local clone `Prototype2/`).
 
