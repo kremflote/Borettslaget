@@ -462,7 +462,7 @@ As an examiner, I want to know why the group departed from the recommendations, 
 - The full Definition of Done is in the report.
 - The group gives its own reasons for keeping 8-point items whole and for holding the review without outsiders.
 - Nothing is explained with a reason the group didn't have at the time.
-- *Status 14 Dec: the Definition of Done and the 8-point reason are in. The reason for a review without outsiders is missing.*
+- *Status 16 Dec: the Definition of Done and the 8-point reason are in. Reason for a review without outsiders given by the user: EIER AS was not available in the sprints. Text drafted; not yet in the report.*
 
 #### 65914 Collect the Scrumwise evidence
 

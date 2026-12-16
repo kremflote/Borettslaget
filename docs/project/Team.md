@@ -33,7 +33,7 @@ Ensures everyone can work well; shields the team from outside noise; enables col
 - Draft sprint routine (event days and timeboxes), not yet agreed: `SprintRoutine.md`.
 - **Definition of Done** (wording from the user, 14 Dec):
   1. Code is merged to `main` through a pull request that someone else on the team has reviewed.
-  2. It has been tested by someone who didn't build it, in Chrome and Firefox on desktop, and has no known bugs left.
+  2. It has been tested by someone who didn't build it, in Chrome on desktop, and has no known bugs left. (Chrome only, per the user on 16 Dec and the process report; the 14 Dec wording said Chrome and Firefox. When and why Firefox was dropped is not recorded.)
   3. No real personal data is in the code or the repo. If the item touches personal data (pre-qualification, document upload, credit check), the flow is simulated: the user consents first and can withdraw, and documents are never read, stored or sent. (The second sentence was drafted by Claude on 14 Dec at the user's request, from how the prototype works; the group should confirm it.)
   4. It meets its acceptance criteria and the PO has accepted it. The PO marks it Done in Scrumwise.
   5. Scrumwise is up to date: the item's tasks are closed and time is logged.
