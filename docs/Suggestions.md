@@ -107,6 +107,7 @@ Status values: OPEN | APPLIED | REJECTED | DEFERRED
 - Target: main copies on Drive; `docs/meetings/16-2026-12-11-sprint2-review.md`
 - Change: before the minutes go into the process report, fix the Sprint 2 review: the placeholder "XX" for the sprint questions, and section 2, which is the same text as in the Sprint 1 review and doesn't mention what Sprint 2 built. Also correct the heading "Sprint 1" in the Sprint 2 planning minutes.
 - Why: the minutes are an appendix the examiners read [RP p. 6; L4 slide 45], and they undersell the sprint.
+- Update 2026-12-17: the Sprint 3 review (`docs/meetings/22-2026-12-17-sprint3-review.md`) has the same "XX" placeholder in section 1. Process report appendix D now flags it in yellow.
 - Decision:
 
 ### S-013 [OPEN] GAP

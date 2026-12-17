@@ -6,7 +6,7 @@ Job: when each delivery item (leveransetest, reports, video, reflection, submiss
 - The Sprint 2 retro committed the group to a "done by" day on every item, owner Bendik (`docs/meetings/17-2026-12-11-sprint2-retrospective.md`). This table can be the starting point.
 - D numbers are the old draft numbers; some Scrumwise texts still use them.
 - Owners are set in Scrumwise: see `Backlog.md`. All dependencies, with one row per owner: `Sprint3Dependencies.html` (the days there are a draft).
-- The Word drafts are in `leveranse/` (in git; main copy on Drive). Yellow text marks what is missing; in the `_kildefiks` copies it also marks source fixes, and green marks the result-report review changes (`ResultReportReview.md`).
+- The Word drafts are in `leveranse/` (in git; main copy on Drive). Each report has a legend at the top: yellow = source fixes and what is missing, green = the review against the example report, turquoise = the Sprint 3 minutes and Dokumentasjon 2 (17 Dec evening).
 
 ## The group's plan for the week
 

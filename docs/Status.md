@@ -1,22 +1,18 @@
 # Status
 
-Last updated: 2026-12-17 (Thu), Sprint 3 (P5). Sprint 2 goal met; everything is due **Fri 18 Dec** [RP p. 4].
+Last updated: 2026-12-17 (Thu evening), end of Sprint 3 (P5). Everything is due **Fri 18 Dec** [RP p. 4].
 Job: where the group stands **right now** and what to do next. Rewritten, not appended; keep under ~100 lines.
 
 ## Current state
 
 - Group of 6; SM = Marius Ellingsen, vara-PO = Marius Kristensen (EIER AS isn't available during the sprints). See `docs/project/Team.md`, also for the Definition of Done.
-- **Backlog:** `docs/project/Backlog.md`, from the latest Scrumwise export of 14 Dec. 51 open items, 207 points: 41 in Sprint 3 and 10 in no sprint.
-- **Sprint 2 done:** 187 of 198 planned points (41 items), 115 hours; velocity 75 → 187. The product now covers the landing page with 3D model, facade, map and sun; comparison; interest; pre-qualification; checkout with receipt; and Min bolig status. Numbers and the group's own account: `docs/project/Sprint2Results.md`. Minutes: `docs/meetings/11`–`17`.
-- **Sprint 3 planning** was held today, but the minutes are incomplete: no sprint goal, backlog or owners (`docs/meetings/18-2026-12-14-sprint3-planning.md`). All three are settled now: backlog and owners are in Scrumwise, and the goal is below. Day plan in the minutes: Mon prototype, Tue result report, Wed process report, Thu video and reflection note (the video has since moved to Tuesday).
-- **Sprint 3 goal:** a finished and approved Boligvelger, and everything for the exam delivered by Fri 18 Dec. Full wording: `docs/Timeline.md`, P5.
-- **Product freeze: Mon 14 Dec, evening**, after the mobile fixes (65824). **All filming: Tue 15 Dec from 08:00**, with no separate Sprint 3 clip on Thursday (both user, 14 Dec; they replace the Thursday freeze and the Thursday video).
-- **Sprint 3 backlog:** 41 items, 166 points, all with an owner in Scrumwise: 9 product items (31 points) and 32 for the exam delivery (135). Points per owner: Kaspar 46 (26 of them are the two recordings, which everyone takes part in), Marius E 27, Bendik 27, Peder 24, Jakob 22, Marius K 20. Suggested days and all dependencies: `docs/project/Sprint3Dependencies.html` (draft).
-- **User tests (Sprint 2):** 7 findings taken forward, now PBIs 65821–65823 and 65827–65830 (`docs/research/Sprint2UserTests.md`).
-- **Retro commitments for Sprint 3:** a "done by" day on every PBI (Bendik); closer contact on shared dependencies (Jakob).
-- Word drafts of the reports, the test script and the reflection notes are in `leveranse/` (in git; main copy on Drive).
-- **Sources checked (17 Dec, PBI 65916):** every citation in both reports verified; two wrong or partial ones and the leveransetest role wording need fixing, and fixes and Rubin text applied, highlighted, in `leveranse/*_kildefiks.docx` for pasting into Drive (`docs/project/SourceCheck.md`).
-- **Result report reviewed (17 Dec)** against the criteria and an example result report (ER) (`docs/project/ResultReportReview.md`). **The fixes are applied in place** in `leveranse/1_Resultatrapport_kildefiks.docx` and `leveranse/2_Prosjektrapport_kildefiks.docx` (green = this round, yellow = the morning's source fixes; images, layout and the group's later Drive edits kept), with updated AI-form text in `leveranse/6_Egenerklaering_KI_tekst.docx`. They cover: Design Sprint result, group and direction, known limits, course theory, references up from 2 to 8 (result) and 7 to 9 (process), all six testers weighed equally, AI declaration in each report. Every citation re-checked (`SourceCheck.md` section 6). The AI form on Drive still says "Nei" to text, literature and data analysis; that must change before submission. **Next:** the group moves the green changes into the Drive copies (or replaces them with the repo files) and removes the highlights before submitting.
+- **Backlog:** `docs/project/Backlog.md`, from the latest Scrumwise export of 14 Dec. No export after Sprint 3 yet.
+- **Sprint 2 done:** 187 of 198 planned points, 115 hours; velocity 75 → 187 (`docs/project/Sprint2Results.md`).
+- **Sprint 3 (goal in `docs/Timeline.md`, P5):** 41 items, 166 points. Product frozen Mon 14 Dec evening after the mobile fixes; video filmed Tue; leveransetest run Wed 16 Dec on commit 9b4a65a and approved by the vara-PO. Review and retro held Thu 17 Dec: on track for the goal, no new PBIs. Minutes: `docs/meetings/18`–`23` (the planning minutes are now filled in). Summary in `Timeline.md` P5.
+- **Retro 17 Dec:** day plan and dependency visualisation worked; reports drifted between Drive and the repo; Sprint 2 retro actions again not in Scrumwise. Four improvements "for a Sprint 4": early quality check, one main copy on Drive, retro actions in Scrumwise, a running AI log. Risks R1, R2 (occurred) and R8 updated in `docs/project/Risks.md`.
+- **Deliverables in `leveranse/`** are now the group's Drive copies of 17 Dec (afternoon), which already hold the source and review fixes; the `_kildefiks` copies are removed. Filled in tonight, highlighted **turquoise**: process report 2.4 (Sprint 3), 3.4 (Sprint 1 burndown as figure 4 from Dokumentasjon 2, and the Sprint 3 retro improvements), 3.5, 3.6 and 3.7 (Sprint 3 risks and AI use), appendix D; result report 3.3 (colour feedback from the review). The group reflection note is the Drive version (written by the group); the individual template is unchanged.
+- **Still yellow in the process report:** a picture of prototype v1 (2.1), the Sprint 3 burndown (3.4), the "XX" in the Sprint 2 and 3 review minutes (appendices C, D), and appendices E–I.
+- **AI declaration:** both Drive reports dropped the AI-declaration section that the review round added up front; the appendices and 3.7 still point to the Kristiania form. The form on Drive must not say "Nei" to text and data analysis (`leveranse/6_Egenerklaering_KI_tekst.docx`).
 
 Product direction, unchanged:
 - Concept **"Best of both worlds"**: building view → filter to top 3 → sun/view/plan per unit → compare → meld interesse; optional pre-qualification unlocks a Tesla-style quick checkout at salgsstart (`docs/design-sprint/README.md`).
@@ -26,12 +22,10 @@ Product direction, unchanged:
 
 ## Next steps
 
-1. **Finish the planning** [suggestion]: put the sprint goal in the minutes (main copy on Drive) and in Scrumwise, and give each item a "done by" day in Scrumwise (S-013; only the leveransetest items have one). Change the freeze day in 65888 and 65893, which still say Thursday, and the dry-run day in 65879. Then fill in the minutes.
-2. **Today:** plan the video (65861), book the leveransetest tester (65872), check the delivery rules and the deadline's time of day (65874), and get the live site up to date (65877). Later steps wait for these.
-3. **Product, all today:** merge the nine product items before the freeze; what is left goes under "Veien videre". The user-test items come from real decisions, so they go first [suggestion]. 65825 (3D interiors, 8+) is a candidate for "Veien videre"; its own text says so. 63888 waits for it.
-4. **Leveransetest Wed 16 Dec** (65883) on the frozen version; the dry-run (65879) is Monday evening, before the freeze. Only critical findings are fixed.
-5. **Reports, video, reflection, submission:** order and dependencies in `docs/project/DeliveryPBIs.md`; requirements and evidence in `docs/project/FinalDelivery.md`. Note that parts of the result report (the test result and our own assessment) can't be finished on Tuesday.
-6. Hold the Sprint 3 review and retro by Thursday, so they get into the process report.
+1. **Tonight / Fri morning:** move the turquoise text into the Drive copies (or upload the repo files), then remove all highlights and the legend line.
+2. Close Sprint 3 in Scrumwise, take a burndown and the *Tid* list for 3.4 and appendix F, and a fresh export for appendix E.
+3. Fix "XX" in the Sprint 2 and 3 review minutes (S-012); add the v1 picture (2.1); decide whether the AI-declaration section goes back in.
+4. **Fri 18 Dec:** proofread, update the tables of contents, export both reports to PDF, submit reports, video and group note in Wiseflow; individual notes in Canvas. Checklist: `docs/project/FinalDelivery.md`.
 
 ## Open questions
 
@@ -44,7 +38,8 @@ Product direction, unchanged:
 ## Known issues and gotchas
 
 - The 14 Dec export leaves out 32 finished items from Sprints 1 and 2. They are done, not deleted; see `Backlog.md`, "Not in this export".
-- The Sprint 2 review minutes have a placeholder and a demo section copied from Sprint 1 (S-012). Fix before using them as an appendix.
+- The Sprint 2 review minutes have a placeholder and a demo section copied from Sprint 1, and the Sprint 3 review has the same placeholder (S-012). Fix before using them as appendices.
+- The result report's table in 3.4 says «frys 15. desember»; the minutes put the product freeze on Mon 14 Dec in the evening.
 - Repo is public: the textbook PDF and `docs/research/raw/` are git-ignored. Drive links are not copied into the repo. Think before committing case material, Scrumwise exports, or personal data.
 - Pre-qualification asks for income data that round-1 interviewees would not share (C3 in `docs/design-sprint/README.md`; R5 in `docs/project/Risks.md`).
 - The Design Sprint method comes from the group's Miro board, not from course material.
