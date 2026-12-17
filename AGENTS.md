@@ -33,6 +33,7 @@ This setup is LLM-agnostic: any assistant pointed at this repo should follow thi
 | `docs/design-sprint/` | Design Sprint output: goals, sprint questions, HMWs, storyboard, prototype scope, wireframes, models. Start at its `README.md` |
 | `docs/research/` | User research: interview guide, anonymised findings, prototype v1 test feedback, Sprint 2 user tests. `raw/` is git-ignored (personal data) |
 | `docs/meetings/` | Meeting minutes, copied verbatim (main copy on Drive) |
+| `leveranse/` | Word drafts of the exam deliverables (main copy on Drive). The `_kildefiks` copies carry the source and review fixes, highlighted |
 | `docs/Timeline.md` | Course phases: goals, concrete steps, status |
 | `docs/Status.md` | Where we stand now and the next steps |
 | `docs/Suggestions.md` | Gaps and doc changes found along the way, and decisions |

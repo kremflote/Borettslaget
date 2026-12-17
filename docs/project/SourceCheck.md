@@ -117,7 +117,7 @@ In Appendix A, change "Rolle: Produkteier" to "Rolle: Vara-produkteier (simulere
 
 ## 6. Second pass and new sources (17 Dec, afternoon)
 
-Checked against the reports on Drive as they stood at about 13:00 (`1_Resultatrapport_kildefiks.docx`, `2_Prosjektrapport_kildefiks.docx`). Fixed copies with every change highlighted: `leveranse-fiks/` in the project files (not in git). The gaps behind the result-report changes: `docs/project/ResultReportReview.md`.
+Checked against the reports on Drive as they stood at about 13:00 (`1_Resultatrapport_kildefiks.docx`, `2_Prosjektrapport_kildefiks.docx`). Applied in place in `leveranse/*_kildefiks.docx`, every change highlighted green. The gaps behind the result-report changes: `docs/project/ResultReportReview.md`.
 
 **Existing citations, re-read at the source:** L1 pp. 21–22; L2 pp. 10, 13, 26, 28, 34; L3 slide 19; L4 slides 17 (notes), 22, 44; LT pp. 2–5; CASE. All still **OK**. Alblas (2018) re-fetched: "Scrum is all about risk management"; PO for financial and business risk, DoD tied to technical risk; a risk log only as others' criticism. **OK.** Rubin pages were not re-read: the book isn't in this environment, so they rest on the morning check above.
 
@@ -141,4 +141,4 @@ Checked against the reports on Drive as they stood at about 13:00 (`1_Resultatra
 
 **Conflict found and resolved:** the result report said the tilvalg pictures' acceptance criteria asked for pictures from an interior 3D model. PBI 64581's criteria (export of 14 Dec) let the group choose the kind of picture; the dependency on the interior model (65825) came from the 10 Dec stand-up. The fixed copy follows the backlog: the plan was pictures from the model, and the pictures are AI-generated.
 
-**AI declaration:** the form on Drive answers "Nei" to text generation, literature review and data analysis. The reports now contain Claude-drafted text and source checks, and the interview and user-test tables come from Claude's analysis. An updated text for the form is in `leveranse-fiks/`.
+**AI declaration:** the form on Drive answers "Nei" to text generation, literature review and data analysis. The reports now contain Claude-drafted text and source checks, and the interview and user-test tables come from Claude's analysis. An updated text for the form is in `leveranse/6_Egenerklaering_KI_tekst.docx`.
