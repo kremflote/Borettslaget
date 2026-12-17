@@ -15,7 +15,7 @@ Job: where the group stands **right now** and what to do next. Rewritten, not ap
 - **User tests (Sprint 2):** 7 findings taken forward, now PBIs 65821–65823 and 65827–65830 (`docs/research/Sprint2UserTests.md`).
 - **Retro commitments for Sprint 3:** a "done by" day on every PBI (Bendik); closer contact on shared dependencies (Jakob).
 - Word drafts of the reports, the test script and the reflection notes are in `leveranse/` (local, not in git).
-- **Sources checked (17 Dec, PBI 65916):** every citation in both reports verified; two wrong or partial ones and the leveransetest role wording need fixing, and draft Rubin text is ready to paste (`docs/project/SourceCheck.md`).
+- **Sources checked (17 Dec, PBI 65916):** every citation in both reports verified; two wrong or partial ones and the leveransetest role wording need fixing, and fixes and Rubin text applied, highlighted, in `leveranse/*_kildefiks.docx` for pasting into Drive (`docs/project/SourceCheck.md`).
 
 Product direction, unchanged:
 - Concept **"Best of both worlds"**: building view → filter to top 3 → sun/view/plan per unit → compare → meld interesse; optional pre-qualification unlocks a Tesla-style quick checkout at salgsstart (`docs/design-sprint/README.md`).

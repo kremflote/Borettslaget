@@ -2,6 +2,8 @@
 
 Job: every course or literature claim in the result report and the process report, checked against the source itself, plus textbook (Rubin) passages and draft Norwegian text for PBI 65916 "Strengthen the theory and sources". Checked 17 Dec 2026 against the Word drafts in `leveranse/` (local, not in git) as they stood that morning. **Draft by Claude; the report text below is a proposal, not agreed by the group.**
 
+**Applied 17 Dec** to new copies for pasting into Drive: `leveranse/1_Resultatrapport_kildefiks.docx` and `leveranse/2_Prosjektrapport_kildefiks.docx` (local, not in git). Every change is highlighted yellow. The user chose to cite the lecture (L3) for the SM/PO rule, so in APA order the Kjærnes 2026 references are now a = L2, **b = L3**, **c = L4**; all former "2026b" citations (L4) became "2026c".
+
 How it was checked: text extracted from each source and read at the cited page. Page and slide numbers are physical positions in the file. In L4 the number printed on the slide is one higher than its position (position 17 shows "18"); PowerPoint's slide panel shows the position, so cite that. Rubin is cited by printed page (PDF page = printed + 45, see `docs/course/EssentialScrum.md`).
 
 Verdicts: **OK** = the source says it at that place. **Partly** = some of the claim is there. **Wrong place** = the claim is true, but not on the cited page. **Fix** = change the report.
@@ -59,7 +61,9 @@ Each choice below is tied to a passage read in the book (Rubin, 2012). Short quo
 Placed by section. **[Gruppen bekrefter]** marks wording that interprets our own experience; check it before use.
 
 **Prosjektrapport 3.1, Roller.** Replace the first sentence with:
-> Produkteieren er kundens stemme og prioriterer backloggen (Brevik & Kjærnes, 2026, s. 21). Scrum Master og produkteier bør ikke være samme person, fordi rollene skal balansere hverandre (Rubin, 2012, s. 181).
+> Produkteieren er kundens stemme og prioriterer backloggen, og Scrum Master og produkteier skal ikke være samme person (Brevik & Kjærnes, 2026, s. 21; Kjærnes, 2026b, lysbilde 19).
+
+(Applied version: cites L3, per the user. Rubin p. 181 says the same if a book citation is wanted.)
 
 Add after the paragraph:
 > Rubin (2012, s. 183) åpner for en stedfortreder for produkteieren, en «product owner proxy», men bare når en ekte produkteier har gitt stedfortrederen myndighet og selv beholder det endelige ansvaret. Vår vara-produkteier ble ikke utpekt av EIER AS. Her strekker ikke teorien til: boken beskriver hvordan produkteier-rollen kan deles, men ikke hva et team skal gjøre når kunden ikke er tilgjengelig i det hele tatt. Brukertestene ga oss tilbakemelding på om løsningen var lett å bruke, men ikke på hva EIER AS selv verdsetter.
@@ -70,7 +74,7 @@ Add after the paragraph:
 **Prosjektrapport 3.2.** Add after "Hver utvikler fylte ut manglende akseptkriterier ...":
 > Ifølge Rubin (2012, s. 169) har produkteieren ansvaret for akseptkriteriene, men kan be utviklerne om hjelp. Kriteriene skal være på plass før historien tas inn i sprintplanleggingen. At utviklerne skrev dem, er derfor innenfor teorien. Tidspunktet var det ikke i sprint 1, og det var dette retrospektivet pekte på (se 3.4 og 3.7).
 
-**Prosjektrapport 3.4.** Add after "Etter sprint 1 forpliktet vi oss til to:":
+**Prosjektrapport 3.4.** Add before "Etter sprint 1 forpliktet vi oss til to:" (applied there so the sentence still leads into the table):
 > Rubin (2012, s. 391) advarer mot å ha forbedringene i en egen plan ved siden av sprintarbeidet, fordi de da blir nedprioritert. Tiltakene bør inn i sprint backloggen. [Gruppen bekrefter: ble tiltakene lagt inn i Scrumwise? Skriv i så fall det.]
 
 **Prosjektrapport 3.5, table.** Change the citation in the capacity row to "(Kjærnes, 2026a, s. 28; Rubin, 2012, s. 340–342)". Add below the table:
@@ -83,7 +87,12 @@ Add after the paragraph:
 **Prosjektrapport 3.6.** Add:
 > Alblas (2018) svarer på kritikken om at Scrum mangler en risikologg, med at Scrum i seg selv er risikostyring. Han forutsetter en produkteier med ekte interessenter som styrer forretningsrisikoen. Det hadde ikke vi. Vi førte derfor et eget register og gikk gjennom det i hvert retrospektiv.
 
-**Prosjektrapport 5, Referanser.** Replace the placeholder with:
+**Prosjektrapport 5, Referanser.** Add L3 and change L4 to 2026c:
+> Kjærnes, N. (2026b). *Forelesning 3: Scrum-roller* [Forelesningslysbilder]. PRO203 Smidig prosjekt, Høyskolen Kristiania.
+>
+> Kjærnes, N. (2026c). *Forelesning 4: Sprintutførelse, gjennomgang og retrospektiv* [...]
+
+Replace the placeholder with:
 > Rubin, K. S. (2012). *Essential Scrum: A practical guide to the most popular agile process*. Addison-Wesley.
 
 (The copyright page says © 2013 Pearson, but the Library of Congress data and the course [L1 p. 11] use 2012.)
@@ -100,4 +109,4 @@ In Appendix A, change "Rolle: Produkteier" to "Rolle: Vara-produkteier (simulere
 
 - At least three choices discussed with Rubin and page numbers: **text ready** (A–H, section 4); in the reports once pasted.
 - At least one weakness in the theory: **text ready** (vara-PO, velocity history, points vs time, Alblas).
-- Every page and slide number checked: **done** for all claims in sections 1–2. Two fixes (P4, P11) and one role wording fix (R6).
+- Every page and slide number checked: **done** for all claims in sections 1–2. Two fixes (P4, P11) and one role wording fix (R6), all applied in the `_kildefiks` copies. Also applied: "lysbilde 17, notater" (P7), "s. 10 og 13" (P5), result report headings renumbered 4 and 5, "vara-produkteier" throughout the result report's test text and Appendix A. **Not** applied: the optional Rubin sentence in the result report, the surname spelling and R7 (need the group).
