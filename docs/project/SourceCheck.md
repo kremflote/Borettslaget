@@ -37,7 +37,7 @@ Verdicts: **OK** = the source says it at that place. **Partly** = some of the cl
 | R4 | 2 | The test should take about 15 minutes | Brevik, 2026, s. 5 | OK | LT p. 5: "maksimalt ta 30 minutter! Selve testen ca. 15 min" |
 | R5 | 2 | The PO should approve the result | Brevik, 2026, s. 5 | OK | LT p. 5: "PO bør underskrive/godkjenne resultatet ... Det holder også at gruppen kommenterer at PO godkjente" |
 | R6 | 2, App. A | "Testen ble derfor kjørt av produkteier Marius K." | | **Fix** | LT p. 3: if a team member simulates the PO, "gjør dette klart i dokumentasjonen". The result report says "produkteier"; the process report says "vara-produkteier". Say he simulated the PO, in §2 and in Appendix A ("Rolle") |
-| R7 | 1.3 | Polish was put behind key features "(sprint review, 4. desember)" | | Check | Own minutes, not course material. 4 Dec was the **Sprint 1** review, while the sentence talks about Sprint 2. Check the wording against the minutes |
+| R7 | 1.3 | Polish was put behind key features "(sprint review, 4. desember)" | | **Fix** | Own minutes, not course material. 4 Dec was the **Sprint 1** review, while the sentence talks about Sprint 2. Check the wording against the minutes |
 
 Not about sources, found on the way: the test leader's surname is spelled differently in §2 and on the title page; the result report's headings go from 3 to 5 (no 4).
 
@@ -75,12 +75,16 @@ Add after the paragraph:
 > Ifølge Rubin (2012, s. 169) har produkteieren ansvaret for akseptkriteriene, men kan be utviklerne om hjelp. Kriteriene skal være på plass før historien tas inn i sprintplanleggingen. At utviklerne skrev dem, er derfor innenfor teorien. Tidspunktet var det ikke i sprint 1, og det var dette retrospektivet pekte på (se 3.4 og 3.7).
 
 **Prosjektrapport 3.4.** Add before "Etter sprint 1 forpliktet vi oss til to:" (applied there so the sentence still leads into the table):
-> Rubin (2012, s. 391) advarer mot å ha forbedringene i en egen plan ved siden av sprintarbeidet, fordi de da blir nedprioritert. Tiltakene bør inn i sprint backloggen. [Gruppen bekrefter: ble tiltakene lagt inn i Scrumwise? Skriv i så fall det.]
+> Rubin (2012, s. 391) advarer mot å ha forbedringene i en egen plan ved siden av sprintarbeidet, fordi de da blir nedprioritert. Tiltakene bør inn i sprint backloggen. Det gjorde vi ikke. Ingen av tiltakene ble lagt inn i sprint backloggen i Scrumwise. Etter Rubins argument risikerte vi dermed at de ble nedprioritert.
+
+(Confirmed by the user 17 Dec: the actions were not put in Scrumwise.)
 
 **Prosjektrapport 3.5, table.** Change the citation in the capacity row to "(Kjærnes, 2026a, s. 28; Rubin, 2012, s. 340–342)". Add below the table:
 > Rubin (2012, s. 342) anbefaler å ta utgangspunkt i forrige sprints hastighet når man anslår kapasiteten. Det ville gitt rundt 75 poeng i sprint 2. Han skriver også at et nytt team må anslå hastigheten, og at anslaget skal byttes ut med faktiske tall så snart de finnes (s. 135). Sprint 1 var vårt eneste datapunkt, og mandagen gikk med til å bygge backloggen. Rubin anbefaler å planlegge med et intervall bygget på flere sprinter (s. 134). Med tre ukeslange sprinter får man aldri den historikken. Teorien forutsetter team som jobber sammen over tid, og passer dårlig for et prosjekt på tre uker.
 >
-> Kurset knytter poeng til tid: 8 poeng er «rundt en uke» og skal deles (Kjærnes, 2026a, s. 34). Rubin (2012, s. 128) beskriver derimot historiepoeng som et relativt mål på størrelse, der kompleksitet og omfang slås sammen. Han begrunner små historier med risikoen for ikke å bli ferdig (s. 92), ikke med en fast poenggrense. Slik begrunnet vi at de tre PBI-ene på 13 poeng i sprint 3 fikk stå hele: flere av oss jobbet på dem samtidig. [Gruppen bekrefter]
+> Kurset knytter poeng til tid: 8 poeng er «rundt en uke» og skal deles (Kjærnes, 2026a, s. 34). Rubin (2012, s. 128) beskriver derimot historiepoeng som et relativt mål på størrelse, der kompleksitet og omfang slås sammen. Han begrunner små historier med risikoen for ikke å bli ferdig (s. 92), ikke med en fast poenggrense. De tre PBI-ene på 13 poeng i sprint 3 lot vi bevisst stå hele, selv om kurset anbefaler å dele dem, fordi oppgavene måtte gjøres sammen. I andre lignende tilfeller laget vi i stedet flere kopier av PBI-en, hver med færre poeng, ut fra hvordan vi ville fordele arbeidet.
+>
+> (Wording confirmed by the user 17 Dec.)
 >
 > Rubin (2012, s. 365) anbefaler å ta med eksterne interessenter i alle fall av og til, fordi de gir direkte tilbakemelding. Brukertestene var vår måte å få slik tilbakemelding på.
 
@@ -109,4 +113,4 @@ In Appendix A, change "Rolle: Produkteier" to "Rolle: Vara-produkteier (simulere
 
 - At least three choices discussed with Rubin and page numbers: **text ready** (A–H, section 4); in the reports once pasted.
 - At least one weakness in the theory: **text ready** (vara-PO, velocity history, points vs time, Alblas).
-- Every page and slide number checked: **done** for all claims in sections 1–2. Two fixes (P4, P11) and one role wording fix (R6), all applied in the `_kildefiks` copies. Also applied: "lysbilde 17, notater" (P7), "s. 10 og 13" (P5), result report headings renumbered 4 and 5, "vara-produkteier" throughout the result report's test text and Appendix A. **Not** applied: the optional Rubin sentence in the result report, the surname spelling and R7 (need the group).
+- Every page and slide number checked: **done** for all claims in sections 1–2. Two fixes (P4, P11) and one role wording fix (R6), all applied in the `_kildefiks` copies. Also applied: "lysbilde 17, notater" (P7), "s. 10 og 13" (P5), result report headings renumbered 4 and 5, "vara-produkteier" throughout the result report's test text and Appendix A. Also applied after the user's answers (17 Dec): the two confirmed passages above, the surname spelled "Næss" throughout, and R7 as "(review av sprint 1, 4. desember)" (the decision is in `docs/meetings/09-2026-12-04-sprint1-review.md`, section 6). **Not** applied: the optional Rubin sentence in the result report.
