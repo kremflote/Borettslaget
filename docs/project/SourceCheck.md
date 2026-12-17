@@ -1,8 +1,8 @@
 # Source check for the two reports (PBI 65916)
 
-Job: every course or literature claim in the result report and the process report, checked against the source itself, plus textbook (Rubin) passages and draft Norwegian text for PBI 65916 "Strengthen the theory and sources". Checked 17 Dec 2026 against the Word drafts in `leveranse/` (local, not in git) as they stood that morning. **Draft by Claude; the report text below is a proposal, not agreed by the group.**
+Job: every course or literature claim in the result report and the process report, checked against the source itself, plus textbook (Rubin) passages and draft Norwegian text for PBI 65916 "Strengthen the theory and sources". Checked 17 Dec 2026 against the Word drafts in `leveranse/` as they stood that morning. **Draft by Claude; the report text below is a proposal, not agreed by the group.**
 
-**Applied 17 Dec** to new copies for pasting into Drive: `leveranse/1_Resultatrapport_kildefiks.docx` and `leveranse/2_Prosjektrapport_kildefiks.docx` (local, not in git). Every change is highlighted yellow. The user chose to cite the lecture (L3) for the SM/PO rule, so in APA order the Kjærnes 2026 references are now a = L2, **b = L3**, **c = L4**; all former "2026b" citations (L4) became "2026c".
+**Applied 17 Dec** to new copies for pasting into Drive: `leveranse/1_Resultatrapport_kildefiks.docx` and `leveranse/2_Prosjektrapport_kildefiks.docx`. Every change is highlighted yellow. The user chose to cite the lecture (L3) for the SM/PO rule, so in APA order the Kjærnes 2026 references are now a = L2, **b = L3**, **c = L4**; all former "2026b" citations (L4) became "2026c".
 
 How it was checked: text extracted from each source and read at the cited page. Page and slide numbers are physical positions in the file. In L4 the number printed on the slide is one higher than its position (position 17 shows "18"); PowerPoint's slide panel shows the position, so cite that. Rubin is cited by printed page (PDF page = printed + 45, see `docs/course/EssentialScrum.md`).
 
