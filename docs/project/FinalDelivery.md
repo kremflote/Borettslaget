@@ -27,6 +27,8 @@ Both reports need an AI-use declaration, a table of contents and a reference lis
 | 3. Own assessment: pleased with / could be better | Sprint reviews; `docs/research/Sprint2UserTests.md`; sprint questions Q1, Q3, Q5 answered or not (`docs/design-sprint/Goals.md`) |
 | 4. Appendices, each **described** | Source code; the leveransetest; Design Sprint sketches and storyboard (`docs/design-sprint/`); wireframes and models; prototype v1 and its test (`docs/research/PrototypeV1Feedback.md`); interviews (`docs/research/Findings.md`, `Malgrupper.md`) |
 
+The draft as of 17 Dec, weighed against the criteria and an example result report: `docs/project/ResultReportReview.md`.
+
 ## 3. Process report: evidence map [RP p. 6]
 
 | Section | Our evidence |

@@ -16,6 +16,7 @@ Job: where the group stands **right now** and what to do next. Rewritten, not ap
 - **Retro commitments for Sprint 3:** a "done by" day on every PBI (Bendik); closer contact on shared dependencies (Jakob).
 - Word drafts of the reports, the test script and the reflection notes are in `leveranse/` (local, not in git).
 - **Sources checked (17 Dec, PBI 65916):** every citation in both reports verified; two wrong or partial ones and the leveransetest role wording need fixing, and fixes and Rubin text applied, highlighted, in `leveranse/*_kildefiks.docx` for pasting into Drive (`docs/project/SourceCheck.md`).
+- **Result report reviewed (17 Dec)** against the criteria and an example result report (ER): five quick fixes, among them a factual error (the report calls all 6 Sprint 2 testers real; 3 were AI-simulated) and the missing AI declaration, plus seven content gaps, mainly the Design Sprint result, group composition, course theory and sources (`docs/project/ResultReportReview.md`).
 
 Product direction, unchanged:
 - Concept **"Best of both worlds"**: building view → filter to top 3 → sun/view/plan per unit → compare → meld interesse; optional pre-qualification unlocks a Tesla-style quick checkout at salgsstart (`docs/design-sprint/README.md`).

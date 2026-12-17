@@ -1,6 +1,6 @@
 # PRO203 Smidig prosjekt: Course Reference
 
-Last updated: 2026-12-17. Version: 2.4.
+Last updated: 2026-12-17. Version: 2.5.
 Job: source of truth for **course facts** (requirements, schedule, assessment, Scrum as taught). Facts about our own group and case live in `docs/project/`.
 
 This is a source-grounded synthesis, not an official assignment brief. Written in English, keeping useful Norwegian terms. References are physical, one-based page/slide positions in the files (not printed slide numbers). Labels: **[req]** a stated course requirement; **[lecture]** lecture teaching or example; **[interp]** our interpretation; **[suggestion]** practical advice, not required.
@@ -19,6 +19,7 @@ This is a source-grounded synthesis, not an official assignment brief. Written i
 | LT | `PRO203 - L5 Leveransetest.pdf` | All 6 pages (dated 9 Dec 2026, Eivind Brevik). The Wikipedia link on p. 2 was not opened | The delivery (acceptance) test in Sprint 3 |
 | RP | `PRO203 - L6 Rapportskriving og muntlig presentasjon.pdf` | All 12 pages (Eivind Brevik). Library links on pp. 2–3, the AI declaration link on p. 4 and the techradar link on p. 11 were not opened | Final submission: deadline, formal requirements, assessment criteria, outlines of both reports, reflection notes, video |
 | EX | `Example - PRO-200 process report (anonymised).pdf` (git-ignored: another group's work) | All 21 pages | An earlier group's process report (PRO-200, 2019), shared as an example of what a report can look like. **Not a requirement or template** |
+| ER | `Smidig-prosjektresultat_Smidigprosjekt prosjektresultat anonym.pdf` | All 39 pages (text; figures sampled). Printed page = physical − 1 | An earlier group's **result report** (PRO-200, 2018–19, five sprints, another case company), anonymised. Example only. **Not a requirement or template** |
 
 ## 2. What the course emphasises (read this first)
 
@@ -83,6 +84,8 @@ Approximate weights from L1 p. 10, repeated as "indicative" in the exam brief [E
 | Process | 50% | Understanding and use of Scrum; planning/management of time and resources; risk assessment; Scrumwise and version-control use; collaboration; shared reflection note; individual reflection note |
 | Presentation | 20% | Written document; oral presentation as video |
 
+No grade descriptors (A–F) are given in L1, EXAM or RP. Outside the course material, the national general description of **A** reads: "Fremragende prestasjon som klart utmerker seg. Kandidaten viser svært god vurderingsevne og stor grad av selvstendighet" (UHR, *Karaktersystemet: generelle, kvalitative beskrivelser*, fetched 17 Dec 2026). [interp] So an A needs every criterion above met, plus visible judgement and independence: own reasoning, weighed evidence, limits stated.
+
 ### Weekly process documents [req]
 
 Each is **one PDF**, submitted by one member in Canvas, with the team name and all members. [EXAM pp. 1–2]
@@ -136,12 +139,21 @@ An acceptance test, written as a point-by-point list the tester works through. [
 - **Length:** at most 30 minutes in total, the test itself about 15. Shorter is allowed; 5 minutes is better than nothing. [LT p. 5]
 - **Approval:** the PO should sign or approve the result, i.e. the copy with the test content and its results (+, −, comments). It is enough for the group to state that the PO approved. [LT p. 5]
 
-### Example report (EX) [lecture example, not a template]
+### Example reports (EX, ER) [lecture example, not a template]
+
+**EX, process report.**
 
 An anonymised process report from PRO-200 (2019: groups of 6–8, five sprints of one to two weeks, another case company). Outline: introduction (customer, problem statement, task, target group, vision, motivation) → about us → steering documents (risk plan, radar test of skills, group contract; full versions as appendices) → Design Sprint (ideas considered, why they were dropped) → one section per sprint (goal, what happened, PO/supervisor feedback, what changed next sprint; sprint documentation as appendices) → method (roles, sprint rhythm, each Scrum event, how the use of Scrum changed, reflection) → the road ahead (further development, what we learned, what we're pleased with, what we'd do differently) → conclusion → sources → appendices incl. prototype links. [EX pp. 2–3, 5, 21]
 - Its last sprint included the leveransetest, and it points to a separate result document for further development, matching the result/process split in EXAM p. 2. [EX pp. 13, 18]
 - Its reflections name concrete changes and why, e.g. moving the daily stand-up from 09:15 to 10:00 so late arrivals didn't hold up the others, and rewriting tasks as user stories. [EX pp. 16–17]
 - [interp] Weak spots not to copy: every sprint's appendix caption says "første sprint"; only three sources, one of them the textbook; "the burndown charts show we got better at estimating" is claimed without showing them. [EX pp. 9–13, 16, 21]
+
+**ER, result report.** An anonymised result report from PRO-200 (a mobile app for students; five sprints over two semesters, 2018–19). Outline: introduction (product, concept, goal, target group) → how the app works, one screenshot per screen → how to test it (build from source with environment steps, or install a ready-built file) → situation analysis, SWOT, marketing mix and market survey → prototypes (a wireframe and three prototypes) → user tests → technical choices → design choices and universal design → leveransetest → further development and promotion → own assessment → sources → appendices. [ER pp. 2–3, 38]
+- **Out of scope for us** [user, 17 Dec]: the situation analysis, SWOT, marketing mix (4P), market survey and promotion [ER pp. 9–18, 36–37] come from a larger course with marketing theory. EXAM p. 2 and RP p. 5 ask for none of them.
+- **Matches RP p. 5:** each screen described with a screenshot [ER pp. 5–7]; build steps with environment requirements, including a setup trap (the emulator's default location) [ER pp. 8–9]; technical choices with reasons, including a switch of language between semesters and why [ER pp. 28–31]; a list of known bugs [ER p. 31]; a leveransetest of 22 tasks in the order a user meets them, where three issues were found, fixed and approved at a second test [ER pp. 34–35]; own assessment: pleased with, learned, would do differently [ER p. 38].
+- **Shows the result as a chain:** each prototype's user test → a list of "action points" → the next prototype, with the two test rounds compared in charts [ER pp. 19–25]. It also reflects on its own test method: the first test gave commands rather than tasks, so the next one was built on user stories and scenarios [ER pp. 26–28].
+- [interp] Weak spots not to copy: appendix references don't match the list ("Se vedlegg x" on p. 21; the leveransetest is "vedlegg 7" and "8" on pp. 34–35 but 8 and 9 on p. 39); improvement called proven from two rounds of five testers [ER p. 25]; colour choices argued without sources [ER p. 32]; no Scrum or course theory, and its one textbook is on marketing [ER p. 38]; appendices are links to tools an examiner may not be able to open [ER p. 39].
+- Our result report weighed against ER and the criteria: `docs/project/ResultReportReview.md`.
 
 Other stated requirements:
 - Retrospective notes/minutes for **every** sprint retrospective. [L4 slide 45]
@@ -259,12 +271,15 @@ Pick the best-fitting row; if several fit, pick the higher. The time column is a
 | Exam file name | File name says "h2025"; the text says H2026; the English heading says "PGR307" | Use the text (H2026, PRO203); likely leftovers in the name/heading [interp] |
 | PO provision | L1 p. 21 says the PO is the company contact or a delegated Kristiania assistant; per the user (30 Nov) the course has provided no PO for any case | Follow the user: the group picks its own PO (the SM can't be PO, L1 p. 22) |
 | Leveransetest tester | LT pp. 3–4 prefer the real PO; ours (EIER AS) is not available and the vara-PO (Marius Kristensen) is a team member | Allowed by LT p. 3 if stated in the documentation; booking EIER AS or another group is the stronger option [interp] |
-| Example vs this course | EX is PRO-200 (2019), five sprints, other rules | Use it for structure and tone only; EXAM and LT win where they differ |
+| Example vs this course | EX and ER are PRO-200 (2018–19), five sprints, other rules | Use them for structure and tone only; EXAM, RP and LT win where they differ |
+| Marketing parts in ER | ER has situation analysis, SWOT, marketing mix and promotion [ER pp. 9–18, 36–37]; EXAM p. 2 and RP p. 5 don't ask for them, and the course hasn't taught them | Leave them out (user, 17 Dec) |
+| Further development | ER has it in the result report [ER pp. 35–37]; RP p. 6 puts "Veien videre" in the process report | Follow RP; a pointer from the result report's own assessment is enough [interp] |
 | Final reports | L1 p. 10 lists "written document"; EXAM p. 2 names two reports (result and process) plus a video; RP pp. 5–8 details them | Follow RP |
 
 ## Change log
 
 - 2026-09-16, v1.0: Initial reference from L1, L2, L3.
+- 2026-12-17, v2.5: Added ER (anonymised example result report, PRO-200) to sources and section 5; three rows in section 10; the course gives no grade descriptors, so the national description of A is quoted (outside source).
 - 2026-12-17, v2.4: Source check for the reports (`docs/project/SourceCheck.md`): sprint planning no longer cites velocity to L1 p. 27 or L2 (neither mentions it); added ES pp. 340–342 and ES p. 128 to the points-vs-time conflict.
 - 2026-12-11, v2.3: Added RP (report writing and oral presentation): deadline 18 Dec, formal requirements, assessment criteria, report outlines, reflection notes, video; resolved the deadline conflict, added five more.
 - 2026-12-11, v2.2: Added LT (leveransetest slides, 9 Dec) and EX (example process report, git-ignored); new subsections in section 5; two conflicts in section 10.
