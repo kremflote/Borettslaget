@@ -114,3 +114,31 @@ In Appendix A, change "Rolle: Produkteier" to "Rolle: Vara-produkteier (simulere
 - At least three choices discussed with Rubin and page numbers: **text ready** (A–H, section 4); in the reports once pasted.
 - At least one weakness in the theory: **text ready** (vara-PO, velocity history, points vs time, Alblas).
 - Every page and slide number checked: **done** for all claims in sections 1–2. Two fixes (P4, P11) and one role wording fix (R6), all applied in the `_kildefiks` copies. Also applied: "lysbilde 17, notater" (P7), "s. 10 og 13" (P5), result report headings renumbered 4 and 5, "vara-produkteier" throughout the result report's test text and Appendix A. Also applied after the user's answers (17 Dec): the two confirmed passages above, the surname spelled "Næss" throughout, and R7 as "(review av sprint 1, 4. desember)" (the decision is in `docs/meetings/09-2026-12-04-sprint1-review.md`, section 6). **Not** applied: the optional Rubin sentence in the result report.
+
+## 6. Second pass and new sources (17 Dec, afternoon)
+
+Checked against the reports on Drive as they stood at about 13:00 (`1_Resultatrapport_kildefiks.docx`, `2_Prosjektrapport_kildefiks.docx`). Fixed copies with every change highlighted: `leveranse-fiks/` in the project files (not in git). The gaps behind the result-report changes: `docs/project/ResultReportReview.md`.
+
+**Existing citations, re-read at the source:** L1 pp. 21–22; L2 pp. 10, 13, 26, 28, 34; L3 slide 19; L4 slides 17 (notes), 22, 44; LT pp. 2–5; CASE. All still **OK**. Alblas (2018) re-fetched: "Scrum is all about risk management"; PO for financial and business risk, DoD tied to technical risk; a risk log only as others' criticism. **OK.** Rubin pages were not re-read: the book isn't in this environment, so they rest on the morning check above.
+
+**New citations added**, each read at the source:
+
+| Where | Claim | Source | Checked |
+| --- | --- | --- | --- |
+| Result 1.1 | A product goal is a future state of the product the team plans against | Schwaber & Sutherland (2020) | scrumguides.org, Nov 2020 version: "The Product Goal describes a future state of the product which can serve as a target for the Scrum Team to plan against" |
+| Result 1.3; process 2.1 | A Design Sprint is a five-day process to answer business questions through design, prototyping and testing ideas with customers | GV (n.d.), gv.com/sprint | Page text, fetched 17 Dec. Cited instead of Knapp et al. (2016), which hasn't been read |
+| Result 1.3 | Scrum is iterative and incremental | L1 p. 19 | "Scrum er et iterativt, inkrementelt smidig rammeverk" |
+| Result 1.6; process 3.2 | The course's example DoD checklist has code review, unit testing, acceptance criteria and PO acceptance | L1 p. 34 | Slide text |
+| Result 2 | The PO accepts or rejects the result | L1 p. 21 | "Godta eller avvis resultatet" |
+| Result 2 | Rubin p. 169 on the PO and acceptance tests | ES p. 169 | From the morning check (section 4, "optional"); not re-read |
+| Result 2.1 | SUS | Brooke (1996) | Author, year, title and book confirmed (UCL ConstructDB, Wikipedia); pages 189–194 from the UCL BibTeX. Editors' initials differ between sources ("I. L." / "A. L." McClelland); check before submitting |
+| Result 3.4 | The review looks at what was delivered and updates the backlog | L1 p. 33 | "Gjennomgå leveransen", "Oppdater produktrestansen" |
+| Process 2.2 | Stories must be small enough for one sprint, much smaller than epics | L1 p. 30 | Slide text |
+| Process 3.1 | Planning poker: all show cards at once, discuss, re-estimate | L2 p. 35 | Slide text |
+| Process 3.2 | DoD gives a shared understanding of what is done | Schwaber & Sutherland (2020) | "creates transparency by providing everyone a shared understanding of what work was completed" |
+| Process 3.4 | The course teaches the stand-up as three questions; the Scrum Guide's purpose is progress toward the sprint goal | L1 p. 32; Schwaber & Sutherland (2020) | Slide text; "inspect progress toward the Sprint Goal and adapt the Sprint Backlog" |
+| Process 3.4 | A burndown shows progress against remaining work | L2 p. 17 | Slide text |
+
+**Conflict found and resolved:** the result report said the tilvalg pictures' acceptance criteria asked for pictures from an interior 3D model. PBI 64581's criteria (export of 14 Dec) let the group choose the kind of picture; the dependency on the interior model (65825) came from the 10 Dec stand-up. The fixed copy follows the backlog: the plan was pictures from the model, and the pictures are AI-generated.
+
+**AI declaration:** the form on Drive answers "Nei" to text generation, literature review and data analysis. The reports now contain Claude-drafted text and source checks, and the interview and user-test tables come from Claude's analysis. An updated text for the form is in `leveranse-fiks/`.

@@ -16,7 +16,7 @@
 | P1 | Peder (63933) | Real (form says nothing else) | not filled in | not filled in | not filled in |
 | P2 | Peder (63933) | **AI-simulated** (Claude Opus 5.5) | – | – | – |
 
-So **3 real testers and 3 simulated**. Bendik's form says the group approved AI-generated testers and that its findings are assumptions to confirm with real users in Sprint 3. That approval isn't in the minutes in this repo (see S-010). P1 says the site has "got much better since I last tested it", so P1 likely also tested prototype v1 [interp].
+So **3 real testers and 3 simulated**. In the reports, the group weighs all six equally and declares the simulated ones in the AI declaration (user, 17 Dec; S-010). Bendik's form says the group approved AI-generated testers and that its findings are assumptions to confirm with real users in Sprint 3. That approval isn't in the minutes in this repo (see S-010). P1 says the site has "got much better since I last tested it", so P1 likely also tested prototype v1 [interp].
 
 ## Results per task
 

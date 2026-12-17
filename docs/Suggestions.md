@@ -91,7 +91,7 @@ Status values: OPEN | APPLIED | REJECTED | DEFERRED
 - Target: `docs/research/Sprint2UserTests.md`; meeting minutes
 - Change: record in minutes the group's approval of AI-simulated testers (Bendik's form says it was given), and decide how simulated tests are labelled in Dok 3. Also record a commit hash per test, as the form asks.
 - Why: 3 of 6 testers were simulated, and the approval isn't in any minutes in this repo. The tests ran on different versions, which produced conflicting O5 results.
-- Decision:
+- Decision: 2026-12-17, the user: all testers are treated as real in the reports. Applied as: the reports weigh all six testers' findings equally, with no real/simulated split in the text, and the AI declaration in both reports says that three were AI-simulated. The facts in `docs/research/Sprint2UserTests.md` are unchanged. Still open: the approval in the minutes, and a commit hash per test.
 
 ### S-011 [APPLIED] GAP
 
