@@ -25,6 +25,7 @@ This setup is LLM-agnostic: any assistant pointed at this repo should follow thi
 | `docs/project/Risks.md` | Draft: risk method (scrum.org article) and risk register |
 | `docs/project/Architecture.md` | Draft: prototype and target architecture, domain model |
 | `docs/project/FinalDelivery.md` | Draft: final-submission checklist, evidence maps for both reports, leveransetest and video plan |
+| `docs/project/SourceCheck.md` | Every course and literature claim in both reports checked against the source, Rubin passages and draft text (PBI 65916) |
 | `docs/project/Backlog.md` | **Product backlog** from the latest Scrumwise export: finished items, and full text of every open item |
 | `docs/project/DeliveryPBIs.md` | Order, deadlines and dependencies of the exam-delivery items (draft) |
 | `docs/project/Sprint2Results.md` | Sprint 2 outcome: points, velocity, burndown, hours, and the group's own account from Dokumentasjon 3 |

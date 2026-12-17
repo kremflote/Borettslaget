@@ -1,6 +1,6 @@
 # PRO203 Smidig prosjekt: Course Reference
 
-Last updated: 2026-12-11. Version: 2.3.
+Last updated: 2026-12-17. Version: 2.4.
 Job: source of truth for **course facts** (requirements, schedule, assessment, Scrum as taught). Facts about our own group and case live in `docs/project/`.
 
 This is a source-grounded synthesis, not an official assignment brief. Written in English, keeping useful Norwegian terms. References are physical, one-based page/slide positions in the files (not printed slide numbers). Labels: **[req]** a stated course requirement; **[lecture]** lecture teaching or example; **[interp]** our interpretation; **[suggestion]** practical advice, not required.
@@ -170,7 +170,7 @@ Short, timeboxed, consistent length (1–4 weeks shown), goal should not change,
 
 ## 7. Events
 
-**Sprint planning:** sprint goal + sprint backlog, from PO priorities, capacity/velocity, product status, constraints. PO, SM and developers attend. L2's 4–8 h range is for 2–4-week sprints; don't apply it to one-week sprints. [L1 p. 27; L2 pp. 26–30]
+**Sprint planning:** sprint goal + sprint backlog, from PO priorities, product status, constraints. PO, SM and developers attend [L1 p. 27; L2 pp. 26–28]. The lectures ask "how much should go in" and mention reduced capacity at holidays [L2 pp. 8, 28], but don't mention velocity in planning; the book sets capacity from last sprint's velocity ("yesterday's weather") [ES ch. 19, pp. 340–342]. L2's 4–8 h range is for 2–4-week sprints; don't apply it to one-week sprints.
 
 **Sprint execution** (Rubin ch. 20): [L4 slides 4–18]
 - Input: sprint goal and sprint backlog. Output: a potentially deployable increment, i.e. PBIs done per the DoD. Work = plan, design, implement, test, and communicate. (slide 6)
@@ -243,7 +243,7 @@ Pick the best-fitting row; if several fit, pick the higher. The time column is a
 | Changes during a sprint | L1 p. 23 (only between sprints) vs L2 p. 9 / L3 slide 3 (pragmatic discussion) | Clarify what kind of change is meant |
 | Timing of sprint planning | L2 p. 26 text vs diagram | "At the start/boundary of the sprint" |
 | Removing unfinished work | L2 p. 17 unspecified | Don't infer erasing work from records |
-| Points vs time | L1 p. 31, L2 p. 32 vs L2 p. 34 | Table is a lecture aid |
+| Points vs time | L1 p. 31, L2 p. 32 vs L2 p. 34; the book treats points as relative size, not time [ES ch. 7, p. 128] | Table is a lecture aid |
 | SAFe list incomplete | L3 slide 30 | Keep the seven supplied |
 | Displaced speaker notes | L3 slides 2–6 | Attribute separately |
 | Contact address | L1 `nicolai.kjaernes@grundergarasjen.no`; L2 `nicolai@gründergarasjen.no`; L3 `nicolai@grundergarasjen.no` | Verify before use |
@@ -265,6 +265,7 @@ Pick the best-fitting row; if several fit, pick the higher. The time column is a
 ## Change log
 
 - 2026-09-16, v1.0: Initial reference from L1, L2, L3.
+- 2026-12-17, v2.4: Source check for the reports (`docs/project/SourceCheck.md`): sprint planning no longer cites velocity to L1 p. 27 or L2 (neither mentions it); added ES pp. 340–342 and ES p. 128 to the points-vs-time conflict.
 - 2026-12-11, v2.3: Added RP (report writing and oral presentation): deadline 18 Dec, formal requirements, assessment criteria, report outlines, reflection notes, video; resolved the deadline conflict, added five more.
 - 2026-12-11, v2.2: Added LT (leveransetest slides, 9 Dec) and EX (example process report, git-ignored); new subsections in section 5; two conflicts in section 10.
 - 2026-11-30, v2.1: Added EXAM (exam brief H2026): weekly Dokumentasjon 1–3, final submission, exam form; new conflicts in section 10.

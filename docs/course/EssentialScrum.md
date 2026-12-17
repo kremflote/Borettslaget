@@ -3,7 +3,7 @@
 Job: let an agent find and read **only the chapter it needs**. The book is a gap-filler, not primary context.
 
 - Book: Kenneth S. Rubin, *Essential Scrum: A Practical Guide to the Most Popular Agile Process* (Addison-Wesley, 2012). Course textbook. [L1 p. 11]
-- File: `sources/Essential_Scrum_Rubin.pdf`, 499 PDF pages. Local only: it is copyrighted and kept out of git (see `.gitignore`). If missing, say so; do not answer "from the book" from memory.
+- File: `sources/Essential_Scrum_Rubin.pdf`, 498 PDF pages in the current copy (offset checked 17 Dec at chapters 1, 19, 22, 23). Local only: it is copyrighted and kept out of git (see `.gitignore`). If missing, say so; do not answer "from the book" from memory.
 - **PDF page = printed page + 45** (chapter 1 starts at PDF 46). Cite as `[ES ch. N, p. <printed page>]`.
 
 ## When to use it
